@@ -1,10 +1,10 @@
 ---
 title: Culto vespertino de adoración y estudio bíblico
-date: 2026-11-08T18:00:00-06:00
+date: 2026-11-15T18:00:00-06:00
 time: "18:00"
 location: Templo Gethsemaní
-sermonTitle: Dando lo mejor al Señor
-sermonPassage: Malaquías 1:6
+sermonTitle: Cuando Dios hace brillar su luz en el corazón
+sermonPassage: 2 Corintios 4:6
 preacher: Presb. Antonio Rodríguez Álvarez
 published: true
 elements:
@@ -12,26 +12,26 @@ elements:
     title: Preludio
   - label: Adoración
     title: Llamamiento a la adoración
-    detail: Salmo 98
+    detail: Salmo 96
   - label: Oración
     title: Oración de ofrecimiento
   - label: Adoración
-    title: Himno No. 37 “Al estar aquí”
+    title: Himno No. 51 “Porque tú eres bueno”
   - label: Palabra
     title: Lectura devocional
-    detail: Romanos 12:1-2
+    detail: Isaías 60
   - label: Oración
     title: Momentos de oración
   - label: Adoración
     title: Tiempo de alabanzas
   - label: Palabra
     title: Lectura bíblica
-    detail: Malaquías 1:6
+    detail: 2 Corintios 4:6
   - label: Palabra
-    title: Mensaje “Dando lo mejor al Señor”
+    title: Mensaje “Cuando Dios hace brillar su luz en el corazón”
     detail: Presb. Antonio Rodríguez Álvarez
   - label: Ofrendas
-    title: Himno No. 441 “El dador alegre”
+    title: Himno No. 436 “Padre, dueño y señor”
   - label: Comunidad
     title: Avisos
   - label: Envío
@@ -39,5 +39,5 @@ elements:
   - label: Envío
     title: Doxología No. 450 “Dios te bendiga”
   - label: Dirección
-    title: A.G. Efrén Haro Hernández
+    title: Diácono Roberto Gómez Valdez
 ---

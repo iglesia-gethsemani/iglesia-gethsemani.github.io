@@ -1,37 +1,37 @@
 ---
 title: Escuela Dominical Superior “Antioquía”
-date: 2026-11-08T10:30:00-06:00
+date: 2026-11-15T10:30:00-06:00
 time: "10:30"
 location: Templo Gethsemaní
 theme: Guerra de palabras
-sermonTitle: Clases 9 y 10 “Siguiendo al Rey por razones equivocadas”
-sermonPassage: Juan 6:25-59
+sermonTitle: Clases 11 y 12 “Hablando por el Rey” (partes I y II)
+sermonPassage: Mateo 28:16-20
 preacher: Hna. Gladis Hernández Solís
 published: true
 elements:
   - label: Adoración
     title: Llamamiento a la adoración
-    detail: Salmo 1
+    detail: Salmo 66:1-8
   - label: Oración
     title: Oración de ofrecimiento
   - label: Adoración
-    title: Himno No. 2 “A Dios sea la gloria”
+    title: Himno No. 79 “Con cánticos Señor”
   - label: Palabra
     title: Lectura devocional
-    detail: Isaías 29:13-16
+    detail: Juan 17:18-21
   - label: Adoración
-    title: Himno No. 30 “Sólo a ti, Dios y Señor”
+    title: Himno No. 173 “Qué me puede dar perdón”
   - label: Estudio
     title: Texto de estudio
-    detail: Juan 6:25-59
+    detail: Mateo 28:16-20
   - label: Estudio
     title: Guerra de palabras
-    detail: Clases 9 y 10 “Siguiendo al Rey por razones equivocadas” · Hna. Gladis Hernández Solís
+    detail: Clases 11 y 12 “Hablando por el Rey” (partes I y II) · Hna. Gladis Hernández Solís
   - label: Comunidad
     title: Avisos
   - label: Envío
     title: Bendición de la Escuela Dominical
     detail: 2 Pedro 3:18
   - label: Dirección
-    title: Diácono Roberto Gómez Valdez
+    title: Rubén Marcelo Gregorio
 ---

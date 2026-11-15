@@ -1,15 +1,15 @@
 {
-  "date": "2026-11-08",
-  "label": "2026 · Año 82 · N.º 46",
-  "pdf": "/docs/boletin/boletin-2026-11-08.pdf",
+  "date": "2026-11-15",
+  "label": "15 de noviembre de 2026",
+  "pdf": "/docs/boletin/boletin-2026-11-15.pdf",
   "panelWidth": 807,
   "panelHeight": 1870,
   "panels": {
-    "outsideLeft": "/images/bulletin/2026-11-08-outside-left.webp",
-    "outsideCenter": "/images/bulletin/2026-11-08-outside-center.webp",
-    "outsideRight": "/images/bulletin/2026-11-08-outside-right.webp",
-    "insideLeft": "/images/bulletin/2026-11-08-inside-left.webp",
-    "insideCenter": "/images/bulletin/2026-11-08-inside-center.webp",
-    "insideRight": "/images/bulletin/2026-11-08-inside-right.webp"
+    "outsideLeft": "/images/bulletin/2026-11-15-outside-left.webp",
+    "outsideCenter": "/images/bulletin/2026-11-15-outside-center.webp",
+    "outsideRight": "/images/bulletin/2026-11-15-outside-right.webp",
+    "insideLeft": "/images/bulletin/2026-11-15-inside-left.webp",
+    "insideCenter": "/images/bulletin/2026-11-15-inside-center.webp",
+    "insideRight": "/images/bulletin/2026-11-15-inside-right.webp"
   }
 }

@@ -14,11 +14,11 @@ const variants = [
     quality: 82,
   },
   {
-    input: 'public/images/sermons/amados-por-un-dios-soberano-malaquias-1.jpg',
+    input: 'public/images/sermons/la-gloria-de-dios-por-encima-de-nuestro-servicio-malaquias-2.jpg',
     outputs: [
-      ['public/images/optimized/amados-por-un-dios-soberano-malaquias-1-640.webp', 640],
-      ['public/images/optimized/amados-por-un-dios-soberano-malaquias-1-960.webp', 960],
-      ['public/images/optimized/amados-por-un-dios-soberano-malaquias-1-1280.webp', 1280],
+      ['public/images/optimized/la-gloria-de-dios-por-encima-de-nuestro-servicio-malaquias-2-640.webp', 640],
+      ['public/images/optimized/la-gloria-de-dios-por-encima-de-nuestro-servicio-malaquias-2-960.webp', 960],
+      ['public/images/optimized/la-gloria-de-dios-por-encima-de-nuestro-servicio-malaquias-2-1280.webp', 1280],
     ],
     quality: 86,
   },

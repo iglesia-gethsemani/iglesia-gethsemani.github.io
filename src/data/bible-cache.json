@@ -73,6 +73,20 @@
     "source": "RV1960",
     "externalUrl": "https://www.biblegateway.com/passage/?search=1%20Pedro%201%3A13-21&version=RVR1960"
   },
+  "scripture-2-corintios-4-6-6": {
+    "id": "scripture-2-corintios-4-6-6",
+    "kind": "scripture",
+    "title": "2 Corintios 4:6",
+    "subtitle": "Reina-Valera 1960",
+    "verses": [
+      {
+        "number": 6,
+        "text": "Porque Dios, que mandó que de las tinieblas resplandeciese la luz, es el que resplandeció en nuestros corazones, para iluminación del conocimiento de la gloria de Dios en la faz de Jesucristo."
+      }
+    ],
+    "source": "RV1960",
+    "provider": "bolls"
+  },
   "scripture-2-corintios-9-7-7": {
     "id": "scripture-2-corintios-9-7-7",
     "kind": "scripture",
@@ -99,9 +113,8 @@
         "text": "Antes bien, creced en la gracia y el conocimiento de nuestro Señor y Salvador Jesucristo. A él sea gloria ahora y hasta el día de la eternidad. Amén."
       }
     ],
-    "apiUrl": "https://api.midvash.com/v1/rvr1960/2-pedro/3/18",
     "source": "RV1960",
-    "externalUrl": "https://www.biblegateway.com/passage/?search=2%20Pedro%203%3A18&version=RVR1960"
+    "provider": "bolls"
   },
   "scripture-genesis-3-1-24": {
     "id": "scripture-genesis-3-1-24",
@@ -285,6 +298,186 @@
     "source": "RV1960",
     "externalUrl": "https://www.biblegateway.com/passage/?search=G%C3%A9nesis%2031%3A1-16&version=RVR1960"
   },
+  "scripture-isaias-60-all-": {
+    "id": "scripture-isaias-60-all-",
+    "kind": "scripture",
+    "title": "Isaías 60",
+    "subtitle": "Reina-Valera 1960",
+    "verses": [
+      {
+        "number": 1,
+        "text": "Levántate, resplandece; porque ha venido tu luz, y la gloria de Jehová ha nacido sobre ti."
+      },
+      {
+        "number": 2,
+        "text": "Porque he aquí que tinieblas cubrirán la tierra, y oscuridad las naciones; mas sobre ti amanecerá Jehová, y sobre ti será vista su gloria."
+      },
+      {
+        "number": 3,
+        "text": "Y andarán las naciones a tu luz, y los reyes al resplandor de tu nacimiento."
+      },
+      {
+        "number": 4,
+        "text": "Alza tus ojos alrededor y mira, todos éstos se han juntado, vinieron a ti; tus hijos vendrán de lejos, y tus hijas serán llevadas en brazos."
+      },
+      {
+        "number": 5,
+        "text": "Entonces verás, y resplandecerás; se maravillará y ensanchará tu corazón, porque se haya vuelto a ti la multitud del mar, y las riquezas de las naciones hayan venido a ti."
+      },
+      {
+        "number": 6,
+        "text": "Multitud de camellos te cubrirá; dromedarios de Madián y de Efa; vendrán todos los de Sabá; traerán oro e incienso, y publicarán alabanzas de Jehová."
+      },
+      {
+        "number": 7,
+        "text": "Todo el ganado de Cedar será juntado para ti; carneros de Nebaiot te serán servidos; serán ofrecidos con agrado sobre mi altar, y glorificaré la casa de mi gloria."
+      },
+      {
+        "number": 8,
+        "text": "¿Quiénes son éstos que vuelan como nubes, y como palomas a sus ventanas?"
+      },
+      {
+        "number": 9,
+        "text": "Ciertamente a mí esperarán los de la costa, y las naves de Tarsis desde el principio, para traer tus hijos de lejos, su plata y su oro con ellos, al nombre de Jehová tu Dios, y al Santo de Israel, que te ha glorificado."
+      },
+      {
+        "number": 10,
+        "text": "Y extranjeros edificarán tus muros, y sus reyes te servirán; porque en mi ira te castigué, mas en mi buena voluntad tendré de ti misericordia."
+      },
+      {
+        "number": 11,
+        "text": "Tus puertas estarán de continuo abiertas; no se cerrarán de día ni de noche, para que a ti sean traídas las riquezas de las naciones, y conducidos a ti sus reyes."
+      },
+      {
+        "number": 12,
+        "text": "Porque la nación o el reino que no te sirviere perecerá, y del todo será asolado."
+      },
+      {
+        "number": 13,
+        "text": "La gloria del Líbano vendrá a ti, cipreses, pinos y bojes juntamente, para decorar el lugar de mi santuario; y yo honraré el lugar de mis pies."
+      },
+      {
+        "number": 14,
+        "text": "Y vendrán a ti humillados los hijos de los que te afligieron, y a las pisadas de tus pies se encorvarán todos los que te escarnecían, y te llamarán Ciudad de Jehová, Sion del Santo de Israel."
+      },
+      {
+        "number": 15,
+        "text": "En vez de estar abandonada y aborrecida, tanto que nadie pasaba por ti, haré que seas una gloria eterna, el gozo de todos los siglos."
+      },
+      {
+        "number": 16,
+        "text": "Y mamarás la leche de las naciones, el pecho de los reyes mamarás; y conocerás que yo Jehová soy el Salvador tuyo y Redentor tuyo, el Fuerte de Jacob."
+      },
+      {
+        "number": 17,
+        "text": "En vez de bronce traeré oro, y por hierro plata, y por madera bronce, y en lugar de piedras hierro; y pondré paz por tu tributo, y justicia por tus opresores."
+      },
+      {
+        "number": 18,
+        "text": "Nunca más se oirá en tu tierra violencia, destrucción ni quebrantamiento en tu territorio, sino que a tus muros llamarás Salvación, y a tus puertas Alabanza."
+      },
+      {
+        "number": 19,
+        "text": "El sol nunca más te servirá de luz para el día, ni el resplandor de la luna te alumbrará, sino que Jehová te será por luz perpetua, y el Dios tuyo por tu gloria."
+      },
+      {
+        "number": 20,
+        "text": "No se pondrá jamás tu sol, ni menguará tu luna; porque Jehová te será por luz perpetua, y los días de tu luto serán acabados."
+      },
+      {
+        "number": 21,
+        "text": "Y tu pueblo, todos ellos serán justos, para siempre heredarán la tierra; renuevos de mi plantío, obra de mis manos, para glorificarme."
+      },
+      {
+        "number": 22,
+        "text": "El pequeño vendrá a ser mil, el menor, un pueblo fuerte. Yo Jehová, a su tiempo haré que esto sea cumplido pronto."
+      }
+    ],
+    "source": "RV1960",
+    "provider": "bolls"
+  },
+  "scripture-juan-1-1-18": {
+    "id": "scripture-juan-1-1-18",
+    "kind": "scripture",
+    "title": "Juan 1:1-18",
+    "subtitle": "Reina-Valera 1960",
+    "verses": [
+      {
+        "number": 1,
+        "text": "En el principio era el Verbo, y el Verbo era con Dios, y el Verbo era Dios."
+      },
+      {
+        "number": 2,
+        "text": "Este era en el principio con Dios."
+      },
+      {
+        "number": 3,
+        "text": "Todas las cosas por él fueron hechas, y sin él nada de lo que ha sido hecho, fue hecho."
+      },
+      {
+        "number": 4,
+        "text": "En él estaba la vida, y la vida era la luz de los hombres."
+      },
+      {
+        "number": 5,
+        "text": "La luz en las tinieblas resplandece, y las tinieblas no prevalecieron contra ella."
+      },
+      {
+        "number": 6,
+        "text": "Hubo un hombre enviado de Dios, el cual se llamaba Juan."
+      },
+      {
+        "number": 7,
+        "text": "Este vino por testimonio, para que diese testimonio de la luz, a fin de que todos creyesen por él."
+      },
+      {
+        "number": 8,
+        "text": "No era él la luz, sino para que diese testimonio de la luz."
+      },
+      {
+        "number": 9,
+        "text": "Aquella luz verdadera, que alumbra a todo hombre, venía a este mundo."
+      },
+      {
+        "number": 10,
+        "text": "En el mundo estaba, y el mundo por él fue hecho; pero el mundo no le conoció."
+      },
+      {
+        "number": 11,
+        "text": "A lo suyo vino, y los suyos no le recibieron."
+      },
+      {
+        "number": 12,
+        "text": "Mas a todos los que le recibieron, a los que creen en su nombre, les dio potestad de ser hechos hijos de Dios;"
+      },
+      {
+        "number": 13,
+        "text": "los cuales no son engendrados de sangre, ni de voluntad de carne, ni de voluntad de varón, sino de Dios."
+      },
+      {
+        "number": 14,
+        "text": "Y aquel Verbo fue hecho carne, y habitó entre nosotros (y vimos su gloria, gloria como del unigénito del Padre), lleno de gracia y de verdad."
+      },
+      {
+        "number": 15,
+        "text": "Juan dio testimonio de él, y clamó diciendo: Este es de quien yo decía: El que viene después de mí, es antes de mí; porque era primero que yo."
+      },
+      {
+        "number": 16,
+        "text": "Porque de su plenitud tomamos todos, y gracia sobre gracia."
+      },
+      {
+        "number": 17,
+        "text": "Pues la ley por medio de Moisés fue dada, pero la gracia y la verdad vinieron por medio de Jesucristo."
+      },
+      {
+        "number": 18,
+        "text": "A Dios nadie le vio jamás; el unigénito Hijo, que está en el seno del Padre, él le ha dado a conocer."
+      }
+    ],
+    "source": "RV1960",
+    "provider": "bolls"
+  },
   "scripture-levitico-19-1-2": {
     "id": "scripture-levitico-19-1-2",
     "kind": "scripture",
@@ -303,6 +496,78 @@
     "apiUrl": "https://api.midvash.com/v1/rvr1960/levitico/19/1-2",
     "source": "RV1960",
     "externalUrl": "https://www.biblegateway.com/passage/?search=Lev%C3%ADtico%2019%3A1-2&version=RVR1960"
+  },
+  "scripture-malaquias-2-2-9": {
+    "id": "scripture-malaquias-2-2-9",
+    "kind": "scripture",
+    "title": "Malaquías 2:2-9",
+    "subtitle": "Reina-Valera 1960",
+    "verses": [
+      {
+        "number": 2,
+        "text": "Si no oyereis, y si no decidís de corazón dar gloria a mi nombre, ha dicho Jehová de los ejércitos, enviaré maldición sobre vosotros, y maldeciré vuestras bendiciones; y aun las he maldecido, porque no os habéis decidido de corazón."
+      },
+      {
+        "number": 3,
+        "text": "He aquí, yo os dañaré la sementera, y os echaré al rostro el estiércol, el estiércol de vuestros animales sacrificados, y seréis arrojados juntamente con él."
+      },
+      {
+        "number": 4,
+        "text": "Y sabréis que yo os envié este mandamiento, para que fuese mi pacto con Leví, ha dicho Jehová de los ejércitos."
+      },
+      {
+        "number": 5,
+        "text": "Mi pacto con él fue de vida y de paz, las cuales cosas yo le di para que me temiera; y tuvo temor de mí, y delante de mi nombre estuvo humillado."
+      },
+      {
+        "number": 6,
+        "text": "La ley de verdad estuvo en su boca, e iniquidad no fue hallada en sus labios; en paz y en justicia anduvo conmigo, y a muchos hizo apartar de la iniquidad."
+      },
+      {
+        "number": 7,
+        "text": "Porque los labios del sacerdote han de guardar la sabiduría, y de su boca el pueblo buscará la ley; porque mensajero es de Jehová de los ejércitos."
+      },
+      {
+        "number": 8,
+        "text": "Mas vosotros os habéis apartado del camino; habéis hecho tropezar a muchos en la ley; habéis corrompido el pacto de Leví, dice Jehová de los ejércitos."
+      },
+      {
+        "number": 9,
+        "text": "Por tanto, yo también os he hecho viles y bajos ante todo el pueblo, así como vosotros no habéis guardado mis caminos, y en la ley hacéis acepción de personas."
+      }
+    ],
+    "source": "RV1960",
+    "provider": "bolls"
+  },
+  "scripture-mateo-28-16-20": {
+    "id": "scripture-mateo-28-16-20",
+    "kind": "scripture",
+    "title": "Mateo 28:16-20",
+    "subtitle": "Reina-Valera 1960",
+    "verses": [
+      {
+        "number": 16,
+        "text": "Pero los once discípulos se fueron a Galilea, al monte donde Jesús les había ordenado."
+      },
+      {
+        "number": 17,
+        "text": "Y cuando le vieron, le adoraron; pero algunos dudaban."
+      },
+      {
+        "number": 18,
+        "text": "Y Jesús se acercó y les habló diciendo: Toda potestad me es dada en el cielo y en la tierra."
+      },
+      {
+        "number": 19,
+        "text": "Por tanto, id, y haced discípulos a todas las naciones, bautizándolos en el nombre del Padre, y del Hijo, y del Espíritu Santo;"
+      },
+      {
+        "number": 20,
+        "text": "enseñándoles que guarden todas las cosas que os he mandado; y he aquí yo estoy con vosotros todos los días, hasta el fin del mundo. Amén."
+      }
+    ],
+    "source": "RV1960",
+    "provider": "bolls"
   },
   "scripture-romanos-8-28-39": {
     "id": "scripture-romanos-8-28-39",
@@ -362,6 +627,24 @@
     "apiUrl": "https://api.midvash.com/v1/rvr1960/romanos/8/28-39",
     "source": "RV1960",
     "externalUrl": "https://www.biblegateway.com/passage/?search=Romanos%208%3A28-39&version=RVR1960"
+  },
+  "scripture-salmos-116-12-13": {
+    "id": "scripture-salmos-116-12-13",
+    "kind": "scripture",
+    "title": "Salmo 116:12-13",
+    "subtitle": "Reina-Valera 1960",
+    "verses": [
+      {
+        "number": 12,
+        "text": "¿Qué pagaré a Jehová Por todos sus beneficios para conmigo?"
+      },
+      {
+        "number": 13,
+        "text": "Tomaré la copa de la salvación, E invocaré el nombre de Jehová."
+      }
+    ],
+    "source": "RV1960",
+    "provider": "bolls"
   },
   "scripture-salmos-121-all-": {
     "id": "scripture-salmos-121-all-",
@@ -445,31 +728,31 @@
     "verses": [
       {
         "number": 1,
-        "text": "Salmo de David. DE Jehová es la tierra y su plenitud; el mundo, y los que en él habitan."
+        "text": "De Jehová es la tierra y su plenitud; El mundo, y los que en él habitan."
       },
       {
         "number": 2,
-        "text": "Porque él la fundó sobre los mares, y afirmóla sobre los ríos."
+        "text": "Porque él la fundó sobre los mares, Y la afirmó sobre los ríos."
       },
       {
         "number": 3,
-        "text": "¿Quién subirá al monte de Jehová? ¿y quién estará en el lugar de su santidad?"
+        "text": "¿Quién subirá al monte de Jehová? ¿Y quién estará en su lugar santo?"
       },
       {
         "number": 4,
-        "text": "El limpio de manos, y puro de corazón: el que no ha elevado su alma á la vanidad, ni jurado con engaño."
+        "text": "El limpio de manos y puro de corazón; El que no ha elevado su alma a cosas vanas, Ni jurado con engaño."
       },
       {
         "number": 5,
-        "text": "El recibirá bendición de Jehová, y justicia del Dios de salud."
+        "text": "El recibirá bendición de Jehová, Y justicia del Dios de salvación."
       },
       {
         "number": 6,
-        "text": "Tal es la generación de los que le buscan, de los que buscan tu rostro, oh [Dios de] Jacob. (Selah.)"
+        "text": "Tal es la generación de los que le buscan, De los que buscan tu rostro, oh Dios de Jacob. Selah"
       },
       {
         "number": 7,
-        "text": "Alzad, oh puertas, vuestras cabezas, y alzaos vosotras, puertas eternas, y entrará el Rey de gloria."
+        "text": "Alzad, oh puertas, vuestras cabezas, Y alzaos vosotras, puertas eternas, Y entrará el Rey de gloria."
       },
       {
         "number": 8,
@@ -477,15 +760,118 @@
       },
       {
         "number": 9,
-        "text": "Alzad, oh puertas, vuestras cabezas, y alzaos vosotras, puertas eternas, y entrará el Rey de gloria."
+        "text": "Alzad, oh puertas, vuestras cabezas, Y alzaos vosotras, puertas eternas, Y entrará el Rey de gloria."
       },
       {
         "number": 10,
-        "text": "¿Quién es este Rey de gloria? Jehová de los ejércitos, él es el Rey de la gloria. (Selah.)"
+        "text": "¿Quién es este Rey de gloria? Jehová de los ejércitos, El es el Rey de la gloria. Selah"
       }
     ],
-    "apiUrl": "https://api.midvash.com/v1/rvr1960/salmos/24",
     "source": "RV1960",
-    "externalUrl": "https://www.biblegateway.com/passage/?search=Salmo%2024&version=RVR1960"
+    "provider": "bolls"
+  },
+  "scripture-salmos-66-1-8": {
+    "id": "scripture-salmos-66-1-8",
+    "kind": "scripture",
+    "title": "Salmo 66:1-8",
+    "subtitle": "Reina-Valera 1960",
+    "verses": [
+      {
+        "number": 1,
+        "text": "Aclamad a Dios con alegría, toda la tierra."
+      },
+      {
+        "number": 2,
+        "text": "Cantad la gloria de su nombre; Poned gloria en su alabanza."
+      },
+      {
+        "number": 3,
+        "text": "Decid a Dios: ¡Cuán asombrosas son tus obras! Por la grandeza de tu poder se someterán a ti tus enemigos."
+      },
+      {
+        "number": 4,
+        "text": "Toda la tierra te adorará, Y cantará a ti; Cantarán a tu nombre. Selah"
+      },
+      {
+        "number": 5,
+        "text": "Venid, y ved las obras de Dios, Temible en hechos sobre los hijos de los hombres."
+      },
+      {
+        "number": 6,
+        "text": "Volvió el mar en seco; Por el río pasaron a pie; Allí en él nos alegramos."
+      },
+      {
+        "number": 7,
+        "text": "El señorea con su poder para siempre; Sus ojos atalayan sobre las naciones; Los rebeldes no serán enaltecidos. Selah"
+      },
+      {
+        "number": 8,
+        "text": "Bendecid, pueblos, a nuestro Dios, Y haced oír la voz de su alabanza."
+      }
+    ],
+    "source": "RV1960",
+    "provider": "bolls"
+  },
+  "scripture-salmos-96-all-": {
+    "id": "scripture-salmos-96-all-",
+    "kind": "scripture",
+    "title": "Salmo 96",
+    "subtitle": "Reina-Valera 1960",
+    "verses": [
+      {
+        "number": 1,
+        "text": "Cantad a Jehová cántico nuevo; Cantad a Jehová, toda la tierra."
+      },
+      {
+        "number": 2,
+        "text": "Cantad a Jehová, bendecid su nombre; Anunciad de día en día su salvación."
+      },
+      {
+        "number": 3,
+        "text": "Proclamad entre las naciones su gloria, En todos los pueblos sus maravillas."
+      },
+      {
+        "number": 4,
+        "text": "Porque grande es Jehová, y digno de suprema alabanza; Temible sobre todos los dioses."
+      },
+      {
+        "number": 5,
+        "text": "Porque todos los dioses de los pueblos son ídolos; Pero Jehová hizo los cielos."
+      },
+      {
+        "number": 6,
+        "text": "Alabanza y magnificencia delante de él; Poder y gloria en su santuario."
+      },
+      {
+        "number": 7,
+        "text": "Tributad a Jehová, oh familias de los pueblos, Dad a Jehová la gloria y el poder."
+      },
+      {
+        "number": 8,
+        "text": "Dad a Jehová la honra debida a su nombre; Traed ofrendas, y venid a sus atrios."
+      },
+      {
+        "number": 9,
+        "text": "Adorad a Jehová en la hermosura de la santidad; Temed delante de él, toda la tierra."
+      },
+      {
+        "number": 10,
+        "text": "Decid entre las naciones: Jehová reina. También afirmó el mundo, no será conmovido; Juzgará a los pueblos en justicia."
+      },
+      {
+        "number": 11,
+        "text": "Alégrense los cielos, y gócese la tierra; Brame el mar y su plenitud."
+      },
+      {
+        "number": 12,
+        "text": "Regocíjese el campo, y todo lo que en él está; Entonces todos los árboles del bosque rebosarán de contento,"
+      },
+      {
+        "number": 13,
+        "text": "Delante de Jehová que vino; Porque vino a juzgar la tierra. Juzgará al mundo con justicia, Y a los pueblos con su verdad."
+      }
+    ],
+    "source": "RV1960",
+    "provider": "bolls"
   }
 }
