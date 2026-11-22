@@ -14,11 +14,11 @@ const variants = [
     quality: 82,
   },
   {
-    input: 'public/images/sermons/la-gloria-de-dios-por-encima-de-nuestro-servicio-malaquias-2.jpg',
+    input: 'public/images/sermons/fieles-a-dios-en-nuestras-relaciones-y-en-nuestros-compromisos-malaquias-2.jpg',
     outputs: [
-      ['public/images/optimized/la-gloria-de-dios-por-encima-de-nuestro-servicio-malaquias-2-640.webp', 640],
-      ['public/images/optimized/la-gloria-de-dios-por-encima-de-nuestro-servicio-malaquias-2-960.webp', 960],
-      ['public/images/optimized/la-gloria-de-dios-por-encima-de-nuestro-servicio-malaquias-2-1280.webp', 1280],
+      ['public/images/optimized/fieles-a-dios-en-nuestras-relaciones-y-en-nuestros-compromisos-malaquias-2-640.webp', 640],
+      ['public/images/optimized/fieles-a-dios-en-nuestras-relaciones-y-en-nuestros-compromisos-malaquias-2-960.webp', 960],
+      ['public/images/optimized/fieles-a-dios-en-nuestras-relaciones-y-en-nuestros-compromisos-malaquias-2-1280.webp', 1280],
     ],
     quality: 86,
   },
