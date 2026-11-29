@@ -116,6 +116,7 @@ class PublicacionTest(unittest.TestCase):
             self.assertEqual(letras["slug"], "2026-11-29-culto-12")
             self.assertEqual(letras["preacher"], "Pbro. Antonio Rodríguez Álvarez")
             self.assertEqual(letras["sermonTitle"], "Una iglesia bajo el examen de Dios")
+            self.assertEqual(list(letras["services"]), ["2026-11-29-culto-12"])
 
     def test_cumpleanos_e_imagen_si_se_proporcionan(self):
         if TRIPTICO is None:
@@ -148,6 +149,48 @@ class PublicacionTest(unittest.TestCase):
             self.assertIn("sermonImage:", culto)
             with __import__("PIL").Image.open(raiz / "salida/2026-11-29/banners/12-00.png") as banner:
                 self.assertEqual(banner.size, (1920, 1080))
+
+
+class LetrasVespertinoTest(unittest.TestCase):
+    def test_incluye_el_culto_de_las_18_si_esta(self):
+        import json
+        from datetime import date
+
+        from semana.modelos import Boletin, Orden
+        from semana.publicar import actualizar_letras
+
+        boletin = Boletin(
+            fecha=date(2026, 12, 6),
+            ordenes=[
+                Orden(time="10:30", title='Escuela Dominical Superior “Antioquía”', preacher="Hna. Gladis Hernández Solís"),
+                Orden(
+                    time="12:00",
+                    title="Solemne culto de adoración",
+                    sermon_title="Tema del mediodía",
+                    preacher="Pbro. Antonio Rodríguez Álvarez",
+                    director="A.G. Israel Galicia Reyes",
+                ),
+                Orden(
+                    time="18:00",
+                    title="Culto vespertino de adoración y estudio bíblico",
+                    sermon_title="Tema de la tarde",
+                    sermon_passage="Salmo 1",
+                    preacher="A.G. Rubén Marcelo Gregorio",
+                    director="Diáconos",
+                ),
+            ],
+            avisos=[],
+        )
+        with tempfile.TemporaryDirectory() as carpeta:
+            letras = actualizar_letras(Path(carpeta), boletin)
+            banner = json.loads((Path(carpeta) / "scripts/lyrics/banner.json").read_text(encoding="utf-8"))
+        self.assertEqual(letras["slug"], "2026-12-06-culto-12")
+        self.assertEqual(
+            letras["slugs"],
+            ["2026-12-06-culto-12", "2026-12-06-culto-vespertino"],
+        )
+        self.assertEqual(banner["services"]["2026-12-06-culto-vespertino"]["sermonTitle"], "Tema de la tarde")
+        self.assertNotIn("escuela", json.dumps(banner["services"]))
 
 
 class CumpleanosTest(unittest.TestCase):

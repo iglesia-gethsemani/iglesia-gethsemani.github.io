@@ -13,7 +13,6 @@ from __future__ import annotations
 
 import argparse
 import json
-import subprocess
 import sys
 import webbrowser
 from email import message_from_bytes
@@ -24,6 +23,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(RAIZ / "scripts"))
 
+from semana.github import publicar_en_github
 from semana.publicar import publicar, resumen  # noqa: E402
 
 CONFIG = RAIZ / "scripts" / "semana" / "config.local.json"
@@ -43,7 +43,7 @@ def main() -> None:
         )
         print(resumen(resultado))
         if not argumentos.sin_publicar:
-            print(_publicar_en_github(resultado))
+            print(publicar_en_github(RAIZ, resultado["boletin"]))
         return
     _servir()
 
@@ -90,7 +90,7 @@ class Solicitud(BaseHTTPRequestHandler):
         campos = _formulario(cuerpo, self.headers.get("Content-Type", ""))
         try:
             resultado, texto = _ejecutar(campos)
-            texto += "\n" + _publicar_en_github(resultado)
+            texto += "\n" + publicar_en_github(RAIZ, resultado["boletin"])
             estado = 200
         except Exception as error:
             texto = str(error)
@@ -151,41 +151,6 @@ def _formulario(cuerpo: bytes, content_type: str) -> dict:
         else:
             campos[nombre + "_texto" if nombre == "holyrics" else nombre] = datos.decode().strip()
     return campos
-
-
-def _publicar_en_github(resultado: dict) -> str:
-    boletin = resultado["boletin"]
-    rutas = [
-        "src/content/announcements",
-        "src/content/service-orders",
-        "src/data/bulletin.json",
-        "public/docs/boletin",
-        "public/images/bulletin",
-        "public/images/og/orden-del-culto.jpg",
-        "public/images/sermons",
-        "public/images/optimized",
-        "scripts/lyrics/banner.json",
-        "scripts/lyrics/last-service.json",
-    ]
-    subprocess.run(["git", "add", "--", *rutas], cwd=RAIZ, check=True)
-    cambios = subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=RAIZ)
-    if cambios.returncode == 0:
-        return "No había cambios nuevos para publicar."
-    mensaje = f"Publica el culto del {boletin.fecha.day} de {_mes(boletin.fecha.month)}."
-    hecho = subprocess.run(["git", "commit", "-m", mensaje], cwd=RAIZ, capture_output=True, text=True)
-    if hecho.returncode != 0:
-        return (hecho.stdout + hecho.stderr).strip()
-    subida = subprocess.run(["git", "push", "origin", "HEAD:main"], cwd=RAIZ, capture_output=True, text=True)
-    if subida.returncode != 0:
-        return (hecho.stdout + "\n" + subida.stdout + subida.stderr).strip()
-    return (hecho.stdout + "\n" + subida.stdout + subida.stderr).strip() + "\nLa página quedó en main y GitHub Pages la publicará."
-
-
-def _mes(numero: int) -> str:
-    return (
-        "enero", "febrero", "marzo", "abril", "mayo", "junio",
-        "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre",
-    )[numero - 1]
 
 
 def _pagina() -> str:

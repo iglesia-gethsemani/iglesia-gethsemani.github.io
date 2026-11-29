@@ -1,0 +1,84 @@
+('/Users/josue/Library/Mobile '
+ 'Documents/com~apple~CloudDocs/Documents/iglesia-gethsemani.github.io/build/pyinstaller/Publicar '
+ 'semana/Publicar semana',
+ False,
+ False,
+ True,
+ None,
+ None,
+ False,
+ False,
+ None,
+ True,
+ False,
+ 'arm64',
+ None,
+ None,
+ '/Users/josue/Library/Mobile '
+ 'Documents/com~apple~CloudDocs/Documents/iglesia-gethsemani.github.io/build/pyinstaller/Publicar '
+ 'semana/Publicar semana.pkg',
+ [('pyi-contents-directory _internal', '', 'OPTION'),
+  ('PYZ-00.pyz',
+   '/Users/josue/Library/Mobile '
+   'Documents/com~apple~CloudDocs/Documents/iglesia-gethsemani.github.io/build/pyinstaller/Publicar '
+   'semana/PYZ-00.pyz',
+   'PYZ'),
+  ('python3.13/lib-dynload/_struct.cpython-313-darwin.so',
+   '/opt/homebrew/Cellar/python@3.13/3.13.2/Frameworks/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/_struct.cpython-313-darwin.so',
+   'EXTENSION'),
+  ('python3.13/lib-dynload/zlib.cpython-313-darwin.so',
+   '/opt/homebrew/Cellar/python@3.13/3.13.2/Frameworks/Python.framework/Versions/3.13/lib/python3.13/lib-dynload/zlib.cpython-313-darwin.so',
+   'EXTENSION'),
+  ('struct',
+   '/Users/josue/Library/Mobile '
+   'Documents/com~apple~CloudDocs/Documents/iglesia-gethsemani.github.io/build/pyinstaller/Publicar '
+   'semana/localpycs/struct.pyc',
+   'PYMODULE'),
+  ('pyimod01_archive',
+   '/Users/josue/Library/Mobile '
+   'Documents/com~apple~CloudDocs/Documents/iglesia-gethsemani.github.io/build/pyinstaller/Publicar '
+   'semana/localpycs/pyimod01_archive.pyc',
+   'PYMODULE'),
+  ('pyimod02_importers',
+   '/Users/josue/Library/Mobile '
+   'Documents/com~apple~CloudDocs/Documents/iglesia-gethsemani.github.io/build/pyinstaller/Publicar '
+   'semana/localpycs/pyimod02_importers.pyc',
+   'PYMODULE'),
+  ('pyimod03_ctypes',
+   '/Users/josue/Library/Mobile '
+   'Documents/com~apple~CloudDocs/Documents/iglesia-gethsemani.github.io/build/pyinstaller/Publicar '
+   'semana/localpycs/pyimod03_ctypes.pyc',
+   'PYMODULE'),
+  ('pyiboot01_bootstrap',
+   '/Users/josue/Library/Mobile '
+   'Documents/com~apple~CloudDocs/Documents/iglesia-gethsemani.github.io/tmp/semana-venv/lib/python3.13/site-packages/PyInstaller/loader/pyiboot01_bootstrap.py',
+   'PYSOURCE'),
+  ('pyi_rth_inspect',
+   '/Users/josue/Library/Mobile '
+   'Documents/com~apple~CloudDocs/Documents/iglesia-gethsemani.github.io/tmp/semana-venv/lib/python3.13/site-packages/PyInstaller/hooks/rthooks/pyi_rth_inspect.py',
+   'PYSOURCE'),
+  ('pyi_rth_pkgutil',
+   '/Users/josue/Library/Mobile '
+   'Documents/com~apple~CloudDocs/Documents/iglesia-gethsemani.github.io/tmp/semana-venv/lib/python3.13/site-packages/PyInstaller/hooks/rthooks/pyi_rth_pkgutil.py',
+   'PYSOURCE'),
+  ('pyi_rth_multiprocessing',
+   '/Users/josue/Library/Mobile '
+   'Documents/com~apple~CloudDocs/Documents/iglesia-gethsemani.github.io/tmp/semana-venv/lib/python3.13/site-packages/PyInstaller/hooks/rthooks/pyi_rth_multiprocessing.py',
+   'PYSOURCE'),
+  ('pyi_rth__tkinter',
+   '/Users/josue/Library/Mobile '
+   'Documents/com~apple~CloudDocs/Documents/iglesia-gethsemani.github.io/tmp/semana-venv/lib/python3.13/site-packages/PyInstaller/hooks/rthooks/pyi_rth__tkinter.py',
+   'PYSOURCE'),
+  ('app_publicar',
+   '/Users/josue/Library/Mobile '
+   'Documents/com~apple~CloudDocs/Documents/iglesia-gethsemani.github.io/scripts/app_publicar.py',
+   'PYSOURCE')],
+ [],
+ False,
+ False,
+ 1795941845,
+ [('runw',
+   '/Users/josue/Library/Mobile '
+   'Documents/com~apple~CloudDocs/Documents/iglesia-gethsemani.github.io/tmp/semana-venv/lib/python3.13/site-packages/PyInstaller/bootloader/Darwin-64bit/runw',
+   'EXECUTABLE')],
+ '/opt/homebrew/Cellar/python@3.13/3.13.2/Frameworks/Python.framework/Versions/3.13/Python')

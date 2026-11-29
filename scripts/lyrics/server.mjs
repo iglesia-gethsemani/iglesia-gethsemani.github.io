@@ -111,17 +111,25 @@ async function saveBannerOverrides(data) {
   await writeFile(bannerPath, JSON.stringify(data, null, 2));
 }
 
-function applyBannerOverrides(service, overrides) {
-  if (!service || !overrides) return service;
+function bannerSource(service, overrides) {
+  if (!service || !overrides) return null;
+  const slug = String(service.slug || '').trim();
+  const table = overrides.services && typeof overrides.services === 'object' ? overrides.services : null;
+  if (table && slug && table[slug]) return table[slug];
   const overrideSlug = String(overrides.slug || '').trim();
-  const serviceSlug = String(service.slug || '').trim();
-  if (overrideSlug && serviceSlug && overrideSlug !== serviceSlug) return service;
+  if (overrideSlug && slug && overrideSlug !== slug) return null;
+  return overrides;
+}
+
+function applyBannerOverrides(service, overrides) {
+  const source = bannerSource(service, overrides);
+  if (!source) return service;
   for (const key of [
     'director', 'preacher', 'sermonTitle', 'sermonPassage',
     'waitingKicker', 'waitingTitle', 'waitingSub', 'title', 'dateLabel', 'announcementsText',
   ]) {
-    if (overrides[key] == null) continue;
-    const value = String(overrides[key]);
+    if (source[key] == null) continue;
+    const value = String(source[key]);
     if (key === 'announcementsText') {
       service[key] = value;
       continue;
@@ -129,6 +137,18 @@ function applyBannerOverrides(service, overrides) {
     if (value.trim() !== '') service[key] = value.trim();
   }
   return service;
+}
+
+function mergeBannerSave(prev, saved, slug) {
+  const services = { ...(prev.services || {}) };
+  if (slug) services[slug] = { ...(services[slug] || {}), ...saved, slug };
+  const keepTop = !prev.slug || prev.slug === slug;
+  return {
+    ...prev,
+    ...(keepTop ? saved : {}),
+    slug: prev.slug || slug,
+    services,
+  };
 }
 
 function parseAnnouncementMarkdown(raw) {
@@ -1123,11 +1143,7 @@ async function handleApi(req, res, url) {
     }
     refreshTicker();
     const prev = await loadBannerOverrides();
-    await saveBannerOverrides({
-      ...prev,
-      ...saved,
-      slug: state.service.slug || prev.slug,
-    });
+    await saveBannerOverrides(mergeBannerSave(prev, saved, state.service.slug || prev.slug));
   } else if (url.pathname === '/api/reload') {
     await loadCache();
     await ensureFullHymnal();
@@ -1332,11 +1348,7 @@ async function runPanelAction(action, params, body = {}) {
     }
     refreshTicker();
     const prev = await loadBannerOverrides();
-    await saveBannerOverrides({
-      ...prev,
-      ...saved,
-      slug: state.service.slug || prev.slug,
-    });
+    await saveBannerOverrides(mergeBannerSave(prev, saved, state.service.slug || prev.slug));
   } else {
     return false;
   }

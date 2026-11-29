@@ -51,11 +51,42 @@ def publicar(
 
 
 def actualizar_letras(raiz: Path, boletin: Boletin, recargar: bool = False) -> dict:
-    orden = _orden_para_letras(boletin)
-    slug = f"{boletin.fecha.isoformat()}-{orden.slug}"
+    ordenes = _ordenes_para_letras(boletin)
+    principal = next((orden for orden in ordenes if orden.time == "12:00"), ordenes[0])
+    slug = _slug(boletin, principal)
+    servicios = {_slug(boletin, orden): _ficha(orden, _slug(boletin, orden)) for orden in ordenes}
     carpeta = raiz / "scripts" / "lyrics"
     carpeta.mkdir(parents=True, exist_ok=True)
-    banner = {
+    banner = {**servicios[slug], "services": servicios}
+    (carpeta / "banner.json").write_text(json.dumps(banner, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (carpeta / "last-service.json").write_text(
+        json.dumps({"slug": slug, "day": date.today().isoformat()}, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    return {
+        "slug": slug,
+        "slugs": list(servicios),
+        "recarga": _recargar_obs(slug) if recargar else "sin recargar",
+    }
+
+
+def _ordenes_para_letras(boletin: Boletin) -> list[Orden]:
+    principales = [
+        orden
+        for orden in boletin.ordenes
+        if orden.time in {"12:00", "18:00"} or "vespertino" in orden.title.casefold()
+    ]
+    if principales:
+        return principales
+    return [boletin.ordenes[0]]
+
+
+def _slug(boletin: Boletin, orden: Orden) -> str:
+    return f"{boletin.fecha.isoformat()}-{orden.slug}"
+
+
+def _ficha(orden: Orden, slug: str) -> dict:
+    return {
         "slug": slug,
         "director": orden.director or "",
         "preacher": orden.preacher or "",
@@ -63,22 +94,6 @@ def actualizar_letras(raiz: Path, boletin: Boletin, recargar: bool = False) -> d
         "sermonPassage": orden.sermon_passage or "",
         "waitingTitle": "El culto comenzará en breve",
     }
-    (carpeta / "banner.json").write_text(json.dumps(banner, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    (carpeta / "last-service.json").write_text(
-        json.dumps({"slug": slug, "day": date.today().isoformat()}, ensure_ascii=False, indent=2) + "\n",
-        encoding="utf-8",
-    )
-    return {"slug": slug, "recarga": _recargar_obs(slug) if recargar else "sin recargar"}
-
-
-def _orden_para_letras(boletin: Boletin) -> Orden:
-    for orden in boletin.ordenes:
-        if orden.time == "12:00":
-            return orden
-    for orden in boletin.ordenes:
-        if "escuela" not in orden.title.casefold():
-            return orden
-    return boletin.ordenes[0]
 
 
 def _recargar_obs(slug: str) -> str:
@@ -102,7 +117,7 @@ def resumen(resultado: dict) -> str:
         f"Cumpleaños: {resultado['cumpleanos']}"
         + (f" ({resultado['sitio']['cumpleanos']})" if resultado["sitio"]["cumpleanos"] else ""),
         f"Imagen de la predicación: {'sí' if resultado['imagen'] else 'no se actualizó'}",
-        f"Letras de OBS: {resultado['letras']['slug']}. {resultado['letras']['recarga']}",
+        f"Letras de OBS: {', '.join(resultado['letras']['slugs'])}. {resultado['letras']['recarga']}",
     ]
     if resultado["holyrics"]:
         lineas.append(f"Copiado al repo de Holyrics: {resultado['holyrics']}")

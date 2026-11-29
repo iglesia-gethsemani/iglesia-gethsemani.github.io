@@ -1,0 +1,733 @@
+{'PIL/.dylibs/libXau.6.dylib': bytearray(b'\x8b<dS\xa8\x15Bb\xe4\xde\xed\x88'
+                                         b'\x0f}\xab\x1d\x86j\x03\x07'),
+ 'PIL/.dylibs/libavif.16.4.2.dylib': bytearray(b"'b$\xd4n\x84\x0bl\xccN\x10\x88"
+                                               b'k(3\xcb\xce\xe8\xa0\x97'),
+ 'PIL/.dylibs/libbrotlicommon.1.2.0.dylib': bytearray(b'\xba\x81\x94M'
+                                                      b'2\x8c\x18\xd8\xa8\xe482'
+                                                      b'\xeb-\\\xdd'
+                                                      b'\xf9\xe6\x1fb'),
+ 'PIL/.dylibs/libbrotlidec.1.2.0.dylib': bytearray(b'\xa7\xc4d\xd6\x82\x9b\xb6e'
+                                                   b'\x14lu-o\xa6\xdd^|\x82R*'),
+ 'PIL/.dylibs/libfreetype.6.dylib': bytearray(b'\xaa\xa1\xb3_\xdf#\xd4N'
+                                              b'\xaev\xc0\x16\x06\xf0\x9b\xe6'
+                                              b'\x1e\xec\xa8b'),
+ 'PIL/.dylibs/libharfbuzz.0.dylib': bytearray(b'\xb7K\xe9LA\xb6V\xd4\xe3xL\xcc'
+                                              b',\xa6,\xbc\xf5\x1b\xc4\x1c'),
+ 'PIL/.dylibs/libjpeg.62.4.0.dylib': bytearray(b'\xf7E }\xc6\xb4i\xe5)B\xc0('
+                                               b'\xbdF\xcaA\xb1\x8a\xdb\x81'),
+ 'PIL/.dylibs/liblcms2.2.dylib': bytearray(b'!\xa2\x92\x18R\xcd\xbfg'
+                                           b"\xb8<\x92\x15U'r`.\xec\xa7\x1a"),
+ 'PIL/.dylibs/liblzma.5.dylib': bytearray(b'#\x08\xd6u\x1d\x9c\xda\r\xfe}<\xe7'
+                                          b'Wu\xf29N\n\xa4_'),
+ 'PIL/.dylibs/libopenjp2.2.5.4.dylib': bytearray(b'\xd0\x87\xa0x\xb7Qjf'
+                                                 b'e;\x11\xef\xb0 \x02\xaf'
+                                                 b'\xa8\x05\x07='),
+ 'PIL/.dylibs/libpng16.16.dylib': bytearray(b'Y\xbeX\x04}1\x9cNo\xc9E\xbc'
+                                            b'F\x937\x0b\xe5A\n<'),
+ 'PIL/.dylibs/libsharpyuv.0.dylib': bytearray(b'\xa7\xfe\xcb\xc8\x9fX\x15\xfe'
+                                              b'\x95Y\x9b\xd7\xab\x93\x82\x0c'
+                                              b'\xe5j|\xe4'),
+ 'PIL/.dylibs/libtiff.6.dylib': bytearray(b'B\x0eV\x8c\xad\x17\x1b\x9e'
+                                          b'\xd2\xe6\x98\xdedy\xa6,'
+                                          b'\x92\xbc\xc3*'),
+ 'PIL/.dylibs/libwebp.7.dylib': bytearray(b'D\xbf\x95E71\x96\x97'
+                                          b'\xd9\xec\xbb\x90\xe3\xbe\xa6\xaa'
+                                          b'\xb8"\x8d\xcd'),
+ 'PIL/.dylibs/libwebpdemux.2.dylib': bytearray(b' e\xc5\x1c\xf8Y\xab\x84'
+                                               b'\xb1\xce\x08Q\xd3\x98\xea\xa7'
+                                               b'\xab>\xf4\x1f'),
+ 'PIL/.dylibs/libwebpmux.3.dylib': bytearray(b'\xdbZ5\xf4\xf1,\xdc\xcd'
+                                             b'\x02x\xe1\x12A\xa4\xaa\xad'
+                                             b'\xdc\xb1\xea\xe4'),
+ 'PIL/.dylibs/libxcb.1.1.0.dylib': bytearray(b"'\x02\xb58\xb6\xb6\x18\xd2"
+                                             b'\xd9.\x8e9So\xf3A\xa0\xd8y\x85'),
+ 'PIL/.dylibs/libz.1.3.1.zlib-ng.dylib': bytearray(b'o\xc0\xf7\xbd\x148+\xbf'
+                                                   b'\xbf\xc2.HV\xf5\xb3\x84'
+                                                   b'\x86\x9e\x0bV'),
+ 'PIL/__dot__dylibs/libXau.6.dylib': bytearray(b'\x8b<dS\xa8\x15Bb'
+                                               b'\xe4\xde\xed\x88\x0f}\xab\x1d'
+                                               b'\x86j\x03\x07'),
+ 'PIL/__dot__dylibs/libavif.16.4.2.dylib': bytearray(b"'b$\xd4n\x84\x0bl"
+                                                     b'\xccN\x10\x88k(3\xcb'
+                                                     b'\xce\xe8\xa0\x97'),
+ 'PIL/__dot__dylibs/libbrotlicommon.1.2.0.dylib': bytearray(b'\xba\x81\x94M'
+                                                            b'2\x8c\x18\xd8'
+                                                            b'\xa8\xe482'
+                                                            b'\xeb-\\\xdd'
+                                                            b'\xf9\xe6\x1fb'),
+ 'PIL/__dot__dylibs/libbrotlidec.1.2.0.dylib': bytearray(b'\xa7\xc4d\xd6'
+                                                         b'\x82\x9b\xb6e\x14lu-'
+                                                         b'o\xa6\xdd^|\x82R*'),
+ 'PIL/__dot__dylibs/libfreetype.6.dylib': bytearray(b'\xaa\xa1\xb3_\xdf#\xd4N'
+                                                    b'\xaev\xc0\x16'
+                                                    b'\x06\xf0\x9b\xe6'
+                                                    b'\x1e\xec\xa8b'),
+ 'PIL/__dot__dylibs/libharfbuzz.0.dylib': bytearray(b'\xb7K\xe9LA\xb6V\xd4'
+                                                    b'\xe3xL\xcc,\xa6,\xbc'
+                                                    b'\xf5\x1b\xc4\x1c'),
+ 'PIL/__dot__dylibs/libjpeg.62.4.0.dylib': bytearray(b'\xf7E }\xc6\xb4i\xe5'
+                                                     b')B\xc0(\xbdF\xcaA'
+                                                     b'\xb1\x8a\xdb\x81'),
+ 'PIL/__dot__dylibs/liblcms2.2.dylib': bytearray(b'!\xa2\x92\x18R\xcd\xbfg'
+                                                 b"\xb8<\x92\x15U'r`"
+                                                 b'.\xec\xa7\x1a'),
+ 'PIL/__dot__dylibs/liblzma.5.dylib': bytearray(b'#\x08\xd6u\x1d\x9c\xda\r'
+                                                b'\xfe}<\xe7Wu\xf29N\n\xa4_'),
+ 'PIL/__dot__dylibs/libopenjp2.2.5.4.dylib': bytearray(b'\xd0\x87\xa0x\xb7Qjf'
+                                                       b'e;\x11\xef'
+                                                       b'\xb0 \x02\xaf'
+                                                       b'\xa8\x05\x07='),
+ 'PIL/__dot__dylibs/libpng16.16.dylib': bytearray(b'Y\xbeX\x04}1\x9cNo\xc9E\xbc'
+                                                  b'F\x937\x0b\xe5A\n<'),
+ 'PIL/__dot__dylibs/libsharpyuv.0.dylib': bytearray(b'\xa7\xfe\xcb\xc8'
+                                                    b'\x9fX\x15\xfe'
+                                                    b'\x95Y\x9b\xd7'
+                                                    b'\xab\x93\x82\x0c'
+                                                    b'\xe5j|\xe4'),
+ 'PIL/__dot__dylibs/libtiff.6.dylib': bytearray(b'B\x0eV\x8c\xad\x17\x1b\x9e'
+                                                b'\xd2\xe6\x98\xdedy\xa6,'
+                                                b'\x92\xbc\xc3*'),
+ 'PIL/__dot__dylibs/libwebp.7.dylib': bytearray(b'D\xbf\x95E71\x96\x97'
+                                                b'\xd9\xec\xbb\x90'
+                                                b'\xe3\xbe\xa6\xaa\xb8"\x8d\xcd'),
+ 'PIL/__dot__dylibs/libwebpdemux.2.dylib': bytearray(b' e\xc5\x1c\xf8Y\xab\x84'
+                                                     b'\xb1\xce\x08Q'
+                                                     b'\xd3\x98\xea\xa7'
+                                                     b'\xab>\xf4\x1f'),
+ 'PIL/__dot__dylibs/libwebpmux.3.dylib': bytearray(b'\xdbZ5\xf4\xf1,\xdc\xcd'
+                                                   b'\x02x\xe1\x12A\xa4\xaa\xad'
+                                                   b'\xdc\xb1\xea\xe4'),
+ 'PIL/__dot__dylibs/libxcb.1.1.0.dylib': bytearray(b"'\x02\xb58\xb6\xb6\x18\xd2"
+                                                   b'\xd9.\x8e9So\xf3A'
+                                                   b'\xa0\xd8y\x85'),
+ 'PIL/__dot__dylibs/libz.1.3.1.zlib-ng.dylib': bytearray(b'o\xc0\xf7\xbd'
+                                                         b'\x148+\xbf\xbf\xc2.H'
+                                                         b'V\xf5\xb3\x84'
+                                                         b'\x86\x9e\x0bV'),
+ 'PIL/_avif.cpython-313-darwin.so': bytearray(b'\xa9\xd2j\xecEKCV3\xb9_\x0e'
+                                              b'\x88ff_\x11\x10\x18!'),
+ 'PIL/_imaging.cpython-313-darwin.so': bytearray(b'\x17\xa7\x1e\xbd'
+                                                 b'\xf8\xb0\xd3\xe3Bxv\x08'
+                                                 b',\xb3\xcb\x967/\x8cS'),
+ 'PIL/_imagingcms.cpython-313-darwin.so': bytearray(b'\x85\xc0u\xb3\xfe@^\xe5'
+                                                    b'\\\xc9M:\xf5\xaa\xc6\xb9'
+                                                    b'\x8aIkZ'),
+ 'PIL/_imagingft.cpython-313-darwin.so': bytearray(b'>\x81\x066\x03*s\xa1'
+                                                   b'~\x9f\xdbB\x9c\xca|\xaf'
+                                                   b'\xc8\xc5\x9d\xb1'),
+ 'PIL/_imagingmath.cpython-313-darwin.so': bytearray(b'\x81\x9b\x95q\xd0gk0'
+                                                     b'\xda\xd8\xb0\x03'
+                                                     b'`\xc1\x0b\xdc'
+                                                     b'\xday\xf1\xc4'),
+ 'PIL/_imagingmorph.cpython-313-darwin.so': bytearray(b'adV\x18\xadt$\xff'
+                                                      b'\xef\xf4\xd6f'
+                                                      b'\xc4\x93\r>'
+                                                      b'\xcd\xc3\n\xae'),
+ 'PIL/_imagingtk.cpython-313-darwin.so': bytearray(b'\xb5w\xe8\xf1'
+                                                   b'\x05\x03\xca\xda'
+                                                   b'O\xbe\x9f\x8d\xaa:\xf5\x87'
+                                                   b'fTw*'),
+ 'PIL/_webp.cpython-313-darwin.so': bytearray(b'\x8e\xa8\x0f\xf9\xcb\xa6Z\x94'
+                                              b'\xb0O\xf2\x07\xd8\x0e\x06W'
+                                              b'\xf0\xc9\xecS'),
+ 'Python.framework/Versions/3.13/Python': bytearray(b'\xd89\xff\xf3'
+                                                    b'\x1c`\xea\x81'
+                                                    b'\xf5\x19\xbb\xfb'
+                                                    b'\x89\x1c\xf1\r'
+                                                    b'\xc4\x1e\xdb@'),
+ '_tkinter.cpython-313-darwin.so': bytearray(b'9p\x03\xfah\xb7W<'
+                                             b'\xa8\x91\xc4\x10\x80\xeb\x95\xad'
+                                             b'\x1a\xa8Gi'),
+ 'libcrypto.3.dylib': bytearray(b'8\xf2EW\xd8\x86KT\x07wK\x0c\xe1\xac\xe9\x05'
+                                b'j\xe3\xa0\xff'),
+ 'libmpdec.4.dylib': bytearray(b'\xf7e#\x8d\x9cQ{\xfb\x97b\xe5\xfb'
+                               b'\xa0\x10\x87\x8cB\xe1\xd5t'),
+ 'libssl.3.dylib': bytearray(b'\xfc\x9d\r\x80\xf8\x82\xb0om\x15\xfc\xbbxZ<h'
+                             b'W]\xecf'),
+ 'libtcl9.0.dylib': bytearray(b'$[a6\xac\\\x94jrZ\xe9l\xbb7d\xc4'
+                              b'\x19\xda\xab\xb0'),
+ 'libtcl9tk9.0.dylib': bytearray(b'\x8a75V\x9f\xbe\xd44\x88I|v\xa4\xdf!\xab'
+                                 b'/\x8a\xcb\x17'),
+ 'libtommath.1.dylib': bytearray(b'\xbe\xa5Z\x07iI\xba\xecA+\x84[\xee*\xacw'
+                                 b'\x08y\xae<'),
+ 'numpy/_core/_multiarray_tests.cpython-313-darwin.so': bytearray(b'* \x85\xb6'
+                                                                  b'\x9b&\x82W'
+                                                                  b'0\xddrL'
+                                                                  b'\xc2\xb7f\x85'
+                                                                  b'V\x8f\x1dx'),
+ 'numpy/_core/_multiarray_umath.cpython-313-darwin.so': bytearray(b'h\xd4@\xf0'
+                                                                  b' U\xa7}'
+                                                                  b'@k\xa73'
+                                                                  b'w\x19v\x11'
+                                                                  b'\xc3\xe4\xa7\xf8'),
+ 'numpy/fft/_pocketfft_umath.cpython-313-darwin.so': bytearray(b'X\x887\xd2'
+                                                               b'\xb1rw\x19'
+                                                               b'\xe8D\xf6A'
+                                                               b'^\x93\x9e\xc7'
+                                                               b'\xe39\xba\n'),
+ 'numpy/linalg/_umath_linalg.cpython-313-darwin.so': bytearray(b'\xeb\xa4\xd0\xa0'
+                                                               b'n\xb9\x13w'
+                                                               b'2\x02\x1e\r'
+                                                               b'\x98Y\xc1\xe9'
+                                                               b'2\n\x92\x90'),
+ 'numpy/random/_bounded_integers.cpython-313-darwin.so': bytearray(b'\xdeb5Y'
+                                                                   b'J\x05\xdcm'
+                                                                   b'\xa0\xa5\x1e\x19'
+                                                                   b'\xf8\x06\xa1#'
+                                                                   b'\xe0cwg'),
+ 'numpy/random/_common.cpython-313-darwin.so': bytearray(b'\xb0\xac\xb2\x1b'
+                                                         b'\x1ea\xf0\x86'
+                                                         b'\xc1b\x97#B\\\xb8W'
+                                                         b'\xca<+X'),
+ 'numpy/random/_generator.cpython-313-darwin.so': bytearray(b'\xafd\xa9%'
+                                                            b'\xc1Z\xad\xd8'
+                                                            b'\xfbt\xb5i'
+                                                            b'\x94\x13(\x98'
+                                                            b'\xfd\xa8o\xcb'),
+ 'numpy/random/_mt19937.cpython-313-darwin.so': bytearray(b'd\xf0G\xe1'
+                                                          b'\xf9R@\xf1'
+                                                          b'Z*\x88\x1d'
+                                                          b'\x88z\xd5\x0c'
+                                                          b'\x9adB#'),
+ 'numpy/random/_pcg64.cpython-313-darwin.so': bytearray(b'\x7f`@\xf3'
+                                                        b'\xd0\xa8\x0f\xf4'
+                                                        b'\xa3\xc0<\xcfd\x11v6'
+                                                        b'\xc3\xc8<\\'),
+ 'numpy/random/_philox.cpython-313-darwin.so': bytearray(b'\x8eR\x93\x88'
+                                                         b'F\x91\x101\x8c S@'
+                                                         b'Xg\xab\x95'
+                                                         b'\x1f\xd3\\\x82'),
+ 'numpy/random/_sfc64.cpython-313-darwin.so': bytearray(b'aG\x10Xxq\x98l'
+                                                        b'\xc3f\x10\xebZ3\r\xe7'
+                                                        b'\xa5\x11\x8bz'),
+ 'numpy/random/bit_generator.cpython-313-darwin.so': bytearray(b'i\x8f\x86T'
+                                                               b'\xf1\x94!\xb0'
+                                                               b'\x19\xf9D\xe2'
+                                                               b'\x18,\xa3\xfe'
+                                                               b'9,D\xa5'),
+ 'numpy/random/mtrand.cpython-313-darwin.so': bytearray(b'4\xe2\x0793T\\y'
+                                                        b'/\xe8\xad7\x0c\xd4N!'
+                                                        b'\xa36\x1c\r'),
+ 'onnxruntime/capi/libonnxruntime.1.32.0.dylib': bytearray(b'\xca\xc9\xa4\xe8'
+                                                           b'+\x85W!\xe4\x145='
+                                                           b'`P\xe1\xa4'
+                                                           b'\x98\xceI\n'),
+ 'onnxruntime/capi/onnxruntime_pybind11_state.so': bytearray(b';6$\xa2'
+                                                             b'\x01LG\xd5'
+                                                             b'\x1bY\x10\xf9'
+                                                             b't\xa3u\xc4'
+                                                             b'\x82e\xccF'),
+ 'psutil/_psutil_osx.abi3.so': bytearray(b'G\x96Qw\xf2\xa7\xfa\x01\x8b\xac(\x1e'
+                                         b'\xb1\x18\x82\x8dZg\x05c'),
+ 'pymupdf/_extra.so': bytearray(b'\x8c\xb7\x01\x06\xe2\x0e\xdc\x0el\xe4\xbcC'
+                                b'(\xaeUR\xd249&'),
+ 'pymupdf/_features.so': bytearray(b'\xf7^y\xdbT[3+\x88\xed\x92\xe0Y7\xd5*'
+                                   b'1\xd6\xda\x85'),
+ 'pymupdf/_mupdf.so': bytearray(b'\x9f\xbc\x1b\xf7\x1f\xa2\x0eq\x85\xe2\x85\xe8'
+                                b'jHQ\x0b\xa1X\xce\xc2'),
+ 'pymupdf/_tgif.so': bytearray(b'Tf`%_:a\xf0@Pa\xa0\x85\x97\x91T{}\xeb\xd4'),
+ 'pymupdf/libmupdf.dylib': bytearray(b'\xf8\xf7e^\xe2\x02v\xb4W\xa8\x9eK\x14Rp"'
+                                     b'\xfa3\x96\x81'),
+ 'pymupdf/libmupdfcpp.so': bytearray(b'\x03\x99\xa6\x85\xae\xf5\x8f\x9d'
+                                     b'\x04\xa6XIP\xd8\x94\xef/\xa0\x81\x1f'),
+ 'python3.13/lib-dynload/_asyncio.cpython-313-darwin.so': bytearray(b'\x03Z\xfc\x06'
+                                                                    b'\xb0\xe8\x8a\xf9'
+                                                                    b',\xa73('
+                                                                    b'\xc2\x07@\x12'
+                                                                    b'F\xff\xe6e'),
+ 'python3.13/lib-dynload/_bisect.cpython-313-darwin.so': bytearray(b'\xaa\xa4\xf3u'
+                                                                   b'\xac\xd5\xc9\xbe'
+                                                                   b'\xe4\xb1{U'
+                                                                   b'"\xa6:\x04'
+                                                                   b'kid\x08'),
+ 'python3.13/lib-dynload/_blake2.cpython-313-darwin.so': bytearray(b'a\x1e\xd0\x0c'
+                                                                   b'Dqr\x84'
+                                                                   b'nd\xf8\xd6'
+                                                                   b'\x87\xf1\x9c\xe9'
+                                                                   b'\xfb\xdc"u'),
+ 'python3.13/lib-dynload/_bz2.cpython-313-darwin.so': bytearray(b'\x08\xa2+\xd6'
+                                                                b'\x8c\x1a\x9a\xf9'
+                                                                b'!\xb4`v'
+                                                                b'*\xd9\xfe,'
+                                                                b'\xce\x12\xdc\x97'),
+ 'python3.13/lib-dynload/_codecs_cn.cpython-313-darwin.so': bytearray(b'9\xfcvz'
+                                                                      b'w\xac\xcc\xe8'
+                                                                      b']\x1d\xe4P'
+                                                                      b'\xe3kT\xa7'
+                                                                      b'\xf6\xfb\xce\xc1'),
+ 'python3.13/lib-dynload/_codecs_hk.cpython-313-darwin.so': bytearray(b'\x182\xb4\xfa'
+                                                                      b'\x18o\x9ah'
+                                                                      b'\xc4{\x1c\xf8'
+                                                                      b'pW\xe2V'
+                                                                      b'(\xc7Q\x86'),
+ 'python3.13/lib-dynload/_codecs_iso2022.cpython-313-darwin.so': bytearray(b'\xe1KW\x14'
+                                                                           b'P0\x1e\xe8'
+                                                                           b'E\xc0^\x86'
+                                                                           b'\xcd!\xca\xdb'
+                                                                           b'\x7f\xe4\xf7)'),
+ 'python3.13/lib-dynload/_codecs_jp.cpython-313-darwin.so': bytearray(b'F\x8c\x8a\xdd'
+                                                                      b'\xa8L\x90\xea'
+                                                                      b'\x93n\xd2\x0e'
+                                                                      b'NHWG'
+                                                                      b'\xf9\xafE\xb2'),
+ 'python3.13/lib-dynload/_codecs_kr.cpython-313-darwin.so': bytearray(b'\xe9\xe5H\x04'
+                                                                      b'U\xbc\xfe\xb4'
+                                                                      b'\xfb\xbc\xc5\x12'
+                                                                      b'\xa0\xaa\xd9\xef'
+                                                                      b'V\xe2\x88B'),
+ 'python3.13/lib-dynload/_codecs_tw.cpython-313-darwin.so': bytearray(b'\xd1\x11\xf9i'
+                                                                      b'\x02\xa73\xbd'
+                                                                      b' T\xa3\xee'
+                                                                      b'\x0f\x7f\xbbD'
+                                                                      b'|h\x1d\xd0'),
+ 'python3.13/lib-dynload/_contextvars.cpython-313-darwin.so': bytearray(b'8XH\xa5'
+                                                                        b'u\xe6|\xe4'
+                                                                        b'\xd7Z\xf4\x01'
+                                                                        b'\x0b\xffT\x8b'
+                                                                        b'\x05\x04!t'),
+ 'python3.13/lib-dynload/_csv.cpython-313-darwin.so': bytearray(b'*\xbc8\xe2'
+                                                                b'\x1bv=^'
+                                                                b'p\x04\x96d'
+                                                                b'~\\>\xd8'
+                                                                b'6\xfd\x8f\xaf'),
+ 'python3.13/lib-dynload/_ctypes.cpython-313-darwin.so': bytearray(b'\xcf*{\x06'
+                                                                   b'2\x90\x83\x17'
+                                                                   b'\xa1/\x7fV'
+                                                                   b'\xf7H\nu'
+                                                                   b"\t\x9c'<"),
+ 'python3.13/lib-dynload/_datetime.cpython-313-darwin.so': bytearray(b'E\xc8\xac\xca'
+                                                                     b'\xb1L\x1e\xfa'
+                                                                     b'\x13,~\xb6'
+                                                                     b'>\x10\x0b4'
+                                                                     b'r\x10\xecy'),
+ 'python3.13/lib-dynload/_decimal.cpython-313-darwin.so': bytearray(b'6\xa8jr'
+                                                                    b'b\xc04\xe0'
+                                                                    b'\xb9z\xb6O'
+                                                                    b'ms\x0c\xc6'
+                                                                    b'\x07\x83\x1c/'),
+ 'python3.13/lib-dynload/_elementtree.cpython-313-darwin.so': bytearray(b'\xac\x95\xd1\x9c'
+                                                                        b'v\xb5\x1e\xa3'
+                                                                        b':\xe2^\x14'
+                                                                        b'y?L0'
+                                                                        b'\xc4\x9aH\xec'),
+ 'python3.13/lib-dynload/_hashlib.cpython-313-darwin.so': bytearray(b'4\xf1\x0b\x9f'
+                                                                    b'\x8b\x94D\xa5'
+                                                                    b'U\xd8qU'
+                                                                    b'\xf2\x82fU'
+                                                                    b'\xe3/\xd5\x11'),
+ 'python3.13/lib-dynload/_heapq.cpython-313-darwin.so': bytearray(b'\xab\xa3\x01\xa8'
+                                                                  b'\xc2m Z'
+                                                                  b'S\x80P\x16'
+                                                                  b'F\xcf`\x8e'
+                                                                  b'\xe2\x98U\xa1'),
+ 'python3.13/lib-dynload/_json.cpython-313-darwin.so': bytearray(b'6\xb4c\xb5'
+                                                                 b'\xd28\r\xc1'
+                                                                 b'\xa0}\x8d3'
+                                                                 b'oh\xf2X'
+                                                                 b'\xb6\x92\xaf\x02'),
+ 'python3.13/lib-dynload/_lzma.cpython-313-darwin.so': bytearray(b'\xc2.\xeeY'
+                                                                 b'\xc7?\x12\xae'
+                                                                 b'\x9d\xdd\x1f\x99'
+                                                                 b'\xd4o\xe7\xef'
+                                                                 b'\x19\x1e\xd7\x15'),
+ 'python3.13/lib-dynload/_md5.cpython-313-darwin.so': bytearray(b'\xc6p\xe3o'
+                                                                b'\xf8\x95\xcc\x15'
+                                                                b'\x86\x8f8_'
+                                                                b'B\xa6\xc5\x9a'
+                                                                b'/oF\xcb'),
+ 'python3.13/lib-dynload/_multibytecodec.cpython-313-darwin.so': bytearray(b'+8b\\'
+                                                                           b'\x9e\xd3\xe0\x82'
+                                                                           b'\x1b\xaaz?'
+                                                                           b'\xa5n\xaa\x92'
+                                                                           b'\x9d>\x15\xdd'),
+ 'python3.13/lib-dynload/_multiprocessing.cpython-313-darwin.so': bytearray(b'\xa9*\xe7\xfe'
+                                                                            b'\x87\xc4a\x93'
+                                                                            b'\x87\xe7\xfd\xc6'
+                                                                            b'\xa4\x96\xd5M'
+                                                                            b'\xee\xd6\xeb\x9a'),
+ 'python3.13/lib-dynload/_opcode.cpython-313-darwin.so': bytearray(b'n\x7f\x80\xbd'
+                                                                   b'\xb3q\x18\xc4'
+                                                                   b'Rv/\xa8'
+                                                                   b'$\xb0\xcd\x15'
+                                                                   b'V(\xc8!'),
+ 'python3.13/lib-dynload/_pickle.cpython-313-darwin.so': bytearray(b'\xf6\xfcDT'
+                                                                   b'\xff\xfc\x11&'
+                                                                   b'\x8ci)\xfc'
+                                                                   b'\xea\xd8\xc9\xbf'
+                                                                   b'\x83\x9c\xed^'),
+ 'python3.13/lib-dynload/_posixshmem.cpython-313-darwin.so': bytearray(b'\x0c\xa3O.'
+                                                                       b'\xba`D\xed'
+                                                                       b'\x01\x83\xaf\x1c'
+                                                                       b'(\x0b+\n'
+                                                                       b'>\x94\xcfl'),
+ 'python3.13/lib-dynload/_posixsubprocess.cpython-313-darwin.so': bytearray(b'\xc7\x1cx\xee'
+                                                                            b',\xc7\x15\xd7'
+                                                                            b'\xe2\\c{'
+                                                                            b'\xca\x07\xb1\xea'
+                                                                            b'\xf9\xfa\xeb~'),
+ 'python3.13/lib-dynload/_queue.cpython-313-darwin.so': bytearray(b'\xdfR\xcdc'
+                                                                  b'4\x83\xaci'
+                                                                  b'\x86\x03^\xed'
+                                                                  b'\xcc"M\xbb'
+                                                                  b'q\xb9\xa7.'),
+ 'python3.13/lib-dynload/_random.cpython-313-darwin.so': bytearray(b'\x84\xa9r='
+                                                                   b'\xcd\xa3LB'
+                                                                   b'p\xec\xb6.'
+                                                                   b'y\xcf\x15\xc2'
+                                                                   b';\xc91,'),
+ 'python3.13/lib-dynload/_scproxy.cpython-313-darwin.so': bytearray(b'\x01\x033\x18'
+                                                                    b'\x84\xb4Z~'
+                                                                    b'\x94\xa9D\x1f'
+                                                                    b'\xd0O\xd2\x17'
+                                                                    b'\xa6\x80\x81W'),
+ 'python3.13/lib-dynload/_sha1.cpython-313-darwin.so': bytearray(b'\xc5\x83A\xea'
+                                                                 b']\xd4\xea\xf1'
+                                                                 b'\xe0\xd7\xd6\xc5'
+                                                                 b'\x06\x8c\xb6\xe4'
+                                                                 b'\xc9\xea\xa9\x97'),
+ 'python3.13/lib-dynload/_sha2.cpython-313-darwin.so': bytearray(b'\x98$R`'
+                                                                 b'9%\x1bf'
+                                                                 b'\xaas\xcf\x19'
+                                                                 b'k\xa8j\x12'
+                                                                 b'/\xf0\xcb\xb6'),
+ 'python3.13/lib-dynload/_sha3.cpython-313-darwin.so': bytearray(b'\x86\x1d\xb2;'
+                                                                 b'g:\xd1\x0e'
+                                                                 b'\xe2/\n\x0e'
+                                                                 b'\x1e\x10\xc1*'
+                                                                 b'\xca\x9e6\xae'),
+ 'python3.13/lib-dynload/_socket.cpython-313-darwin.so': bytearray(b'\x1f\xf1\xf9\xf7'
+                                                                   b'\xffs><'
+                                                                   b'S\xbc\xc4J'
+                                                                   b'\x16&\xbf\xae'
+                                                                   b'\xb9\xa2\xf47'),
+ 'python3.13/lib-dynload/_ssl.cpython-313-darwin.so': bytearray(b'P\xb3\xee\xc9'
+                                                                b'\x15\xda{i'
+                                                                b'\xe1\xff\xb7;'
+                                                                b']\x0f$o'
+                                                                b'\xa6gZ\xf6'),
+ 'python3.13/lib-dynload/_statistics.cpython-313-darwin.so': bytearray(b'A\x949N'
+                                                                       b'M\xf2\xbaD'
+                                                                       b'2O\x13\x96'
+                                                                       b'\xa1\x03LB'
+                                                                       b'\x0c\xd1\x91\xf8'),
+ 'python3.13/lib-dynload/_struct.cpython-313-darwin.so': bytearray(b"E\xa2'W"
+                                                                   b'\x86\xd0\xc7\x18'
+                                                                   b'\xf2\xcf\x81\xf5'
+                                                                   b'w\xb7k\xcb'
+                                                                   b'\x93R"\x17'),
+ 'python3.13/lib-dynload/array.cpython-313-darwin.so': bytearray(b']\xe8MW'
+                                                                 b'\xe3\x86\xd0\xd5'
+                                                                 b' \xdc\t\x19'
+                                                                 b'\xec\xca\xfd\xcb'
+                                                                 b'\xb6M\xedL'),
+ 'python3.13/lib-dynload/binascii.cpython-313-darwin.so': bytearray(b']\xab\xa0O'
+                                                                    b'\x191w\x01'
+                                                                    b'wh\x96\xab'
+                                                                    b'\xd0\xdf\x9fS'
+                                                                    b'L\r\xafg'),
+ 'python3.13/lib-dynload/fcntl.cpython-313-darwin.so': bytearray(b'\x89\xde\x12\xa9'
+                                                                 b'/0Xv\x7fVrc'
+                                                                 b'\x84\xb6wD'
+                                                                 b'\xe4\xe59a'),
+ 'python3.13/lib-dynload/grp.cpython-313-darwin.so': bytearray(b'\xe3\xa0\xb7\x8c'
+                                                               b'sj\x18\xaa'
+                                                               b'\xbd\x0b(\xd4'
+                                                               b'\xf8\xc7\x99<'
+                                                               b'\xc2\x7f8N'),
+ 'python3.13/lib-dynload/math.cpython-313-darwin.so': bytearray(b'\xfb\xaaK\x17'
+                                                                b'\xe7\x0f\xf2\xb2'
+                                                                b'\xa0e(\x0f'
+                                                                b'\x12\xfa\xacC'
+                                                                b'b\x90L\xde'),
+ 'python3.13/lib-dynload/mmap.cpython-313-darwin.so': bytearray(b'\xaez;\xad'
+                                                                b'\xe8^\xb2\xaa'
+                                                                b'\xfe\xe5\x1cP'
+                                                                b'\x04w\x99q'
+                                                                b'\xb4[xT'),
+ 'python3.13/lib-dynload/pyexpat.cpython-313-darwin.so': bytearray(b'>\x83\xf6\xcd'
+                                                                   b'\x0f\xa5;;'
+                                                                   b'\xad\x1fF\xb5'
+                                                                   b'd5_\xfe'
+                                                                   b'\xb7\xe7\x9c\xac'),
+ 'python3.13/lib-dynload/readline.cpython-313-darwin.so': bytearray(b'\x8adJQ'
+                                                                    b'\xd9\x96\xe0;'
+                                                                    b'\x1b\x1ad}'
+                                                                    b'\x7f[\xfci'
+                                                                    b'h(]\xc2'),
+ 'python3.13/lib-dynload/resource.cpython-313-darwin.so': bytearray(b'\x17\x99\xf2\xca'
+                                                                    b'\x15\xc3\xca\x91'
+                                                                    b'\xd1}\xf6\t'
+                                                                    b'e\x10\xda\t'
+                                                                    b'@\xb9\xad\x07'),
+ 'python3.13/lib-dynload/select.cpython-313-darwin.so': bytearray(b'\x8dM\xef8'
+                                                                  b'\x19\x98*z'
+                                                                  b'5\x90\x82m'
+                                                                  b'\x03Y\xce{'
+                                                                  b'\xbdt\xbfW'),
+ 'python3.13/lib-dynload/termios.cpython-313-darwin.so': bytearray(b'\x98^+\xc4'
+                                                                   b'6\xc8J\xdf'
+                                                                   b'\x9c\xbe\x0b\xca'
+                                                                   b'\xe1y+\x93'
+                                                                   b'\xf6\xb8\x1d\xef'),
+ 'python3.13/lib-dynload/unicodedata.cpython-313-darwin.so': bytearray(b'M\xc4\xef\xec'
+                                                                       b'\x05\xc1D\xdc'
+                                                                       b'\xcbttg'
+                                                                       b'\x13z\xff\x9c'
+                                                                       b'\x18\xf7\r\x9a'),
+ 'python3.13/lib-dynload/zlib.cpython-313-darwin.so': bytearray(b'm\x08\x03J'
+                                                                b'y\xbb\xe0\xfc'
+                                                                b'\xfa\x86\x85\x1e'
+                                                                b'B\x85\xd9\xba'
+                                                                b'\xc0\xf2\x19z'),
+ 'python3__dot__13/lib-dynload/_asyncio.cpython-313-darwin.so': bytearray(b'\x03Z\xfc\x06'
+                                                                          b'\xb0\xe8\x8a\xf9'
+                                                                          b',\xa73('
+                                                                          b'\xc2\x07@\x12'
+                                                                          b'F\xff\xe6e'),
+ 'python3__dot__13/lib-dynload/_bisect.cpython-313-darwin.so': bytearray(b'\xaa\xa4\xf3u'
+                                                                         b'\xac\xd5\xc9\xbe'
+                                                                         b'\xe4\xb1{U'
+                                                                         b'"\xa6:\x04'
+                                                                         b'kid\x08'),
+ 'python3__dot__13/lib-dynload/_blake2.cpython-313-darwin.so': bytearray(b'a\x1e\xd0\x0c'
+                                                                         b'Dqr\x84'
+                                                                         b'nd\xf8\xd6'
+                                                                         b'\x87\xf1\x9c\xe9'
+                                                                         b'\xfb\xdc"u'),
+ 'python3__dot__13/lib-dynload/_bz2.cpython-313-darwin.so': bytearray(b'\x08\xa2+\xd6'
+                                                                      b'\x8c\x1a\x9a\xf9'
+                                                                      b'!\xb4`v'
+                                                                      b'*\xd9\xfe,'
+                                                                      b'\xce\x12\xdc\x97'),
+ 'python3__dot__13/lib-dynload/_codecs_cn.cpython-313-darwin.so': bytearray(b'9\xfcvz'
+                                                                            b'w\xac\xcc\xe8'
+                                                                            b']\x1d\xe4P'
+                                                                            b'\xe3kT\xa7'
+                                                                            b'\xf6\xfb\xce\xc1'),
+ 'python3__dot__13/lib-dynload/_codecs_hk.cpython-313-darwin.so': bytearray(b'\x182\xb4\xfa'
+                                                                            b'\x18o\x9ah'
+                                                                            b'\xc4{\x1c\xf8'
+                                                                            b'pW\xe2V'
+                                                                            b'(\xc7Q\x86'),
+ 'python3__dot__13/lib-dynload/_codecs_iso2022.cpython-313-darwin.so': bytearray(b'\xe1KW\x14'
+                                                                                 b'P0\x1e\xe8'
+                                                                                 b'E\xc0^\x86'
+                                                                                 b'\xcd!\xca\xdb'
+                                                                                 b'\x7f\xe4\xf7)'),
+ 'python3__dot__13/lib-dynload/_codecs_jp.cpython-313-darwin.so': bytearray(b'F\x8c\x8a\xdd'
+                                                                            b'\xa8L\x90\xea'
+                                                                            b'\x93n\xd2\x0e'
+                                                                            b'NHWG'
+                                                                            b'\xf9\xafE\xb2'),
+ 'python3__dot__13/lib-dynload/_codecs_kr.cpython-313-darwin.so': bytearray(b'\xe9\xe5H\x04'
+                                                                            b'U\xbc\xfe\xb4'
+                                                                            b'\xfb\xbc\xc5\x12'
+                                                                            b'\xa0\xaa\xd9\xef'
+                                                                            b'V\xe2\x88B'),
+ 'python3__dot__13/lib-dynload/_codecs_tw.cpython-313-darwin.so': bytearray(b'\xd1\x11\xf9i'
+                                                                            b'\x02\xa73\xbd'
+                                                                            b' T\xa3\xee'
+                                                                            b'\x0f\x7f\xbbD'
+                                                                            b'|h\x1d\xd0'),
+ 'python3__dot__13/lib-dynload/_contextvars.cpython-313-darwin.so': bytearray(b'8XH\xa5'
+                                                                              b'u\xe6|\xe4'
+                                                                              b'\xd7Z\xf4\x01'
+                                                                              b'\x0b\xffT\x8b'
+                                                                              b'\x05\x04!t'),
+ 'python3__dot__13/lib-dynload/_csv.cpython-313-darwin.so': bytearray(b'*\xbc8\xe2'
+                                                                      b'\x1bv=^'
+                                                                      b'p\x04\x96d'
+                                                                      b'~\\>\xd8'
+                                                                      b'6\xfd\x8f\xaf'),
+ 'python3__dot__13/lib-dynload/_ctypes.cpython-313-darwin.so': bytearray(b'\xcf*{\x06'
+                                                                         b'2\x90\x83\x17'
+                                                                         b'\xa1/\x7fV'
+                                                                         b'\xf7H\nu'
+                                                                         b"\t\x9c'<"),
+ 'python3__dot__13/lib-dynload/_datetime.cpython-313-darwin.so': bytearray(b'E\xc8\xac\xca'
+                                                                           b'\xb1L\x1e\xfa'
+                                                                           b'\x13,~\xb6'
+                                                                           b'>\x10\x0b4'
+                                                                           b'r\x10\xecy'),
+ 'python3__dot__13/lib-dynload/_decimal.cpython-313-darwin.so': bytearray(b'6\xa8jr'
+                                                                          b'b\xc04\xe0'
+                                                                          b'\xb9z\xb6O'
+                                                                          b'ms\x0c\xc6'
+                                                                          b'\x07\x83\x1c/'),
+ 'python3__dot__13/lib-dynload/_elementtree.cpython-313-darwin.so': bytearray(b'\xac\x95\xd1\x9c'
+                                                                              b'v\xb5\x1e\xa3'
+                                                                              b':\xe2^\x14'
+                                                                              b'y?L0'
+                                                                              b'\xc4\x9aH\xec'),
+ 'python3__dot__13/lib-dynload/_hashlib.cpython-313-darwin.so': bytearray(b'4\xf1\x0b\x9f'
+                                                                          b'\x8b\x94D\xa5'
+                                                                          b'U\xd8qU'
+                                                                          b'\xf2\x82fU'
+                                                                          b'\xe3/\xd5\x11'),
+ 'python3__dot__13/lib-dynload/_heapq.cpython-313-darwin.so': bytearray(b'\xab\xa3\x01\xa8'
+                                                                        b'\xc2m Z'
+                                                                        b'S\x80P\x16'
+                                                                        b'F\xcf`\x8e'
+                                                                        b'\xe2\x98U\xa1'),
+ 'python3__dot__13/lib-dynload/_json.cpython-313-darwin.so': bytearray(b'6\xb4c\xb5'
+                                                                       b'\xd28\r\xc1'
+                                                                       b'\xa0}\x8d3'
+                                                                       b'oh\xf2X'
+                                                                       b'\xb6\x92\xaf\x02'),
+ 'python3__dot__13/lib-dynload/_lzma.cpython-313-darwin.so': bytearray(b'\xc2.\xeeY'
+                                                                       b'\xc7?\x12\xae'
+                                                                       b'\x9d\xdd\x1f\x99'
+                                                                       b'\xd4o\xe7\xef'
+                                                                       b'\x19\x1e\xd7\x15'),
+ 'python3__dot__13/lib-dynload/_md5.cpython-313-darwin.so': bytearray(b'\xc6p\xe3o'
+                                                                      b'\xf8\x95\xcc\x15'
+                                                                      b'\x86\x8f8_'
+                                                                      b'B\xa6\xc5\x9a'
+                                                                      b'/oF\xcb'),
+ 'python3__dot__13/lib-dynload/_multibytecodec.cpython-313-darwin.so': bytearray(b'+8b\\'
+                                                                                 b'\x9e\xd3\xe0\x82'
+                                                                                 b'\x1b\xaaz?'
+                                                                                 b'\xa5n\xaa\x92'
+                                                                                 b'\x9d>\x15\xdd'),
+ 'python3__dot__13/lib-dynload/_multiprocessing.cpython-313-darwin.so': bytearray(b'\xa9*\xe7\xfe'
+                                                                                  b'\x87\xc4a\x93'
+                                                                                  b'\x87\xe7\xfd\xc6'
+                                                                                  b'\xa4\x96\xd5M'
+                                                                                  b'\xee\xd6\xeb\x9a'),
+ 'python3__dot__13/lib-dynload/_opcode.cpython-313-darwin.so': bytearray(b'n\x7f\x80\xbd'
+                                                                         b'\xb3q\x18\xc4'
+                                                                         b'Rv/\xa8'
+                                                                         b'$\xb0\xcd\x15'
+                                                                         b'V(\xc8!'),
+ 'python3__dot__13/lib-dynload/_pickle.cpython-313-darwin.so': bytearray(b'\xf6\xfcDT'
+                                                                         b'\xff\xfc\x11&'
+                                                                         b'\x8ci)\xfc'
+                                                                         b'\xea\xd8\xc9\xbf'
+                                                                         b'\x83\x9c\xed^'),
+ 'python3__dot__13/lib-dynload/_posixshmem.cpython-313-darwin.so': bytearray(b'\x0c\xa3O.'
+                                                                             b'\xba`D\xed'
+                                                                             b'\x01\x83\xaf\x1c'
+                                                                             b'(\x0b+\n'
+                                                                             b'>\x94\xcfl'),
+ 'python3__dot__13/lib-dynload/_posixsubprocess.cpython-313-darwin.so': bytearray(b'\xc7\x1cx\xee'
+                                                                                  b',\xc7\x15\xd7'
+                                                                                  b'\xe2\\c{'
+                                                                                  b'\xca\x07\xb1\xea'
+                                                                                  b'\xf9\xfa\xeb~'),
+ 'python3__dot__13/lib-dynload/_queue.cpython-313-darwin.so': bytearray(b'\xdfR\xcdc'
+                                                                        b'4\x83\xaci'
+                                                                        b'\x86\x03^\xed'
+                                                                        b'\xcc"M\xbb'
+                                                                        b'q\xb9\xa7.'),
+ 'python3__dot__13/lib-dynload/_random.cpython-313-darwin.so': bytearray(b'\x84\xa9r='
+                                                                         b'\xcd\xa3LB'
+                                                                         b'p\xec\xb6.'
+                                                                         b'y\xcf\x15\xc2'
+                                                                         b';\xc91,'),
+ 'python3__dot__13/lib-dynload/_scproxy.cpython-313-darwin.so': bytearray(b'\x01\x033\x18'
+                                                                          b'\x84\xb4Z~'
+                                                                          b'\x94\xa9D\x1f'
+                                                                          b'\xd0O\xd2\x17'
+                                                                          b'\xa6\x80\x81W'),
+ 'python3__dot__13/lib-dynload/_sha1.cpython-313-darwin.so': bytearray(b'\xc5\x83A\xea'
+                                                                       b']\xd4\xea\xf1'
+                                                                       b'\xe0\xd7\xd6\xc5'
+                                                                       b'\x06\x8c\xb6\xe4'
+                                                                       b'\xc9\xea\xa9\x97'),
+ 'python3__dot__13/lib-dynload/_sha2.cpython-313-darwin.so': bytearray(b'\x98$R`'
+                                                                       b'9%\x1bf'
+                                                                       b'\xaas\xcf\x19'
+                                                                       b'k\xa8j\x12'
+                                                                       b'/\xf0\xcb\xb6'),
+ 'python3__dot__13/lib-dynload/_sha3.cpython-313-darwin.so': bytearray(b'\x86\x1d\xb2;'
+                                                                       b'g:\xd1\x0e'
+                                                                       b'\xe2/\n\x0e'
+                                                                       b'\x1e\x10\xc1*'
+                                                                       b'\xca\x9e6\xae'),
+ 'python3__dot__13/lib-dynload/_socket.cpython-313-darwin.so': bytearray(b'\x1f\xf1\xf9\xf7'
+                                                                         b'\xffs><'
+                                                                         b'S\xbc\xc4J'
+                                                                         b'\x16&\xbf\xae'
+                                                                         b'\xb9\xa2\xf47'),
+ 'python3__dot__13/lib-dynload/_ssl.cpython-313-darwin.so': bytearray(b'P\xb3\xee\xc9'
+                                                                      b'\x15\xda{i'
+                                                                      b'\xe1\xff\xb7;'
+                                                                      b']\x0f$o'
+                                                                      b'\xa6gZ\xf6'),
+ 'python3__dot__13/lib-dynload/_statistics.cpython-313-darwin.so': bytearray(b'A\x949N'
+                                                                             b'M\xf2\xbaD'
+                                                                             b'2O\x13\x96'
+                                                                             b'\xa1\x03LB'
+                                                                             b'\x0c\xd1\x91\xf8'),
+ 'python3__dot__13/lib-dynload/_struct.cpython-313-darwin.so': bytearray(b"E\xa2'W"
+                                                                         b'\x86\xd0\xc7\x18'
+                                                                         b'\xf2\xcf\x81\xf5'
+                                                                         b'w\xb7k\xcb'
+                                                                         b'\x93R"\x17'),
+ 'python3__dot__13/lib-dynload/array.cpython-313-darwin.so': bytearray(b']\xe8MW'
+                                                                       b'\xe3\x86\xd0\xd5'
+                                                                       b' \xdc\t\x19'
+                                                                       b'\xec\xca\xfd\xcb'
+                                                                       b'\xb6M\xedL'),
+ 'python3__dot__13/lib-dynload/binascii.cpython-313-darwin.so': bytearray(b']\xab\xa0O'
+                                                                          b'\x191w\x01'
+                                                                          b'wh\x96\xab'
+                                                                          b'\xd0\xdf\x9fS'
+                                                                          b'L\r\xafg'),
+ 'python3__dot__13/lib-dynload/fcntl.cpython-313-darwin.so': bytearray(b'\x89\xde\x12\xa9'
+                                                                       b'/0Xv'
+                                                                       b'\x7fVrc'
+                                                                       b'\x84\xb6wD'
+                                                                       b'\xe4\xe59a'),
+ 'python3__dot__13/lib-dynload/grp.cpython-313-darwin.so': bytearray(b'\xe3\xa0\xb7\x8c'
+                                                                     b'sj\x18\xaa'
+                                                                     b'\xbd\x0b(\xd4'
+                                                                     b'\xf8\xc7\x99<'
+                                                                     b'\xc2\x7f8N'),
+ 'python3__dot__13/lib-dynload/math.cpython-313-darwin.so': bytearray(b'\xfb\xaaK\x17'
+                                                                      b'\xe7\x0f\xf2\xb2'
+                                                                      b'\xa0e(\x0f'
+                                                                      b'\x12\xfa\xacC'
+                                                                      b'b\x90L\xde'),
+ 'python3__dot__13/lib-dynload/mmap.cpython-313-darwin.so': bytearray(b'\xaez;\xad'
+                                                                      b'\xe8^\xb2\xaa'
+                                                                      b'\xfe\xe5\x1cP'
+                                                                      b'\x04w\x99q'
+                                                                      b'\xb4[xT'),
+ 'python3__dot__13/lib-dynload/pyexpat.cpython-313-darwin.so': bytearray(b'>\x83\xf6\xcd'
+                                                                         b'\x0f\xa5;;'
+                                                                         b'\xad\x1fF\xb5'
+                                                                         b'd5_\xfe'
+                                                                         b'\xb7\xe7\x9c\xac'),
+ 'python3__dot__13/lib-dynload/readline.cpython-313-darwin.so': bytearray(b'\x8adJQ'
+                                                                          b'\xd9\x96\xe0;'
+                                                                          b'\x1b\x1ad}'
+                                                                          b'\x7f[\xfci'
+                                                                          b'h(]\xc2'),
+ 'python3__dot__13/lib-dynload/resource.cpython-313-darwin.so': bytearray(b'\x17\x99\xf2\xca'
+                                                                          b'\x15\xc3\xca\x91'
+                                                                          b'\xd1}\xf6\t'
+                                                                          b'e\x10\xda\t'
+                                                                          b'@\xb9\xad\x07'),
+ 'python3__dot__13/lib-dynload/select.cpython-313-darwin.so': bytearray(b'\x8dM\xef8'
+                                                                        b'\x19\x98*z'
+                                                                        b'5\x90\x82m'
+                                                                        b'\x03Y\xce{'
+                                                                        b'\xbdt\xbfW'),
+ 'python3__dot__13/lib-dynload/termios.cpython-313-darwin.so': bytearray(b'\x98^+\xc4'
+                                                                         b'6\xc8J\xdf'
+                                                                         b'\x9c\xbe\x0b\xca'
+                                                                         b'\xe1y+\x93'
+                                                                         b'\xf6\xb8\x1d\xef'),
+ 'python3__dot__13/lib-dynload/unicodedata.cpython-313-darwin.so': bytearray(b'M\xc4\xef\xec'
+                                                                             b'\x05\xc1D\xdc'
+                                                                             b'\xcbttg'
+                                                                             b'\x13z\xff\x9c'
+                                                                             b'\x18\xf7\r\x9a'),
+ 'python3__dot__13/lib-dynload/zlib.cpython-313-darwin.so': bytearray(b'm\x08\x03J'
+                                                                      b'y\xbb\xe0\xfc'
+                                                                      b'\xfa\x86\x85\x1e'
+                                                                      b'B\x85\xd9\xba'
+                                                                      b'\xc0\xf2\x19z'),
+ 'yaml/_yaml.cpython-313-darwin.so': bytearray(b'\xe7h\xe2\x07\x0e\xcd\xba\x0c'
+                                               b'K&N\xef\x85j\xc8g\x18\xa1u\xb8')}
