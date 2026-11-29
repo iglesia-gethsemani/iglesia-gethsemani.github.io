@@ -159,7 +159,7 @@ const announcementItems = latestAnnouncements?.data.items.slice(0, 4) ?? [];
         <ul class="announcement-list">
           {announcementItems.map((item) => (
             <li>
-              <span class="announcement-when">{item.when ?? 'Esta semana'}</span>
+              <span class="announcement-when">{item.when ?? ''}</span>
               <div>
                 <strong>{item.title}</strong>
                 {item.detail && <p>{item.detail}</p>}

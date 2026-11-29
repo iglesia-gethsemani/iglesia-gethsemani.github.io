@@ -23,6 +23,15 @@ const variants = [
     quality: 86,
   },
   {
+    input: 'public/images/sermons/una-iglesia-bajo-el-examen-de-dios-malaquias-3.jpg',
+    outputs: [
+      ['public/images/optimized/una-iglesia-bajo-el-examen-de-dios-malaquias-3-640.webp', 640],
+      ['public/images/optimized/una-iglesia-bajo-el-examen-de-dios-malaquias-3-960.webp', 960],
+      ['public/images/optimized/una-iglesia-bajo-el-examen-de-dios-malaquias-3-1280.webp', 1280],
+    ],
+    quality: 86,
+  },
+  {
     input: 'public/images/sociedad-redencion-gratuita.png',
     outputs: [
       ['public/images/optimized/sociedad-redencion-gratuita-480.webp', 480],
