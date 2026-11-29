@@ -10,3 +10,7 @@ tmp/
 # Variables locales
 .env
 .env.*
+scripts/semana/config.local.json
+salida/
+__pycache__/
+*.pyc

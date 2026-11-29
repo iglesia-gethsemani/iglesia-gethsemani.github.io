@@ -1,0 +1,152 @@
+import tempfile
+import unittest
+from datetime import date
+from pathlib import Path
+
+import pymupdf
+
+from semana.parse_cumpleanos import leer_cumpleanos
+from semana.parse_triptico import leer_boletin
+
+TRIPTICO = Path(
+    "/home/ubuntu/.cursor/projects/agent-repos-iglesia-gethsemani-github-io/uploads/2026-11-29_0c80.pdf"
+)
+
+
+class TripticoTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.boletin = leer_boletin(str(TRIPTICO))
+
+    def test_fecha_y_ordenes(self):
+        self.assertEqual(self.boletin.fecha, date(2026, 11, 29))
+        horas = [orden.time for orden in self.boletin.ordenes]
+        self.assertEqual(horas, ["10:30", "12:00"])
+
+    def test_culto_de_las_doce(self):
+        culto = next(orden for orden in self.boletin.ordenes if orden.time == "12:00")
+        self.assertEqual(culto.title, "Solemne culto de adoración")
+        self.assertIn("Salmo 47:1", culto.theme or "")
+        self.assertEqual(culto.sermon_title, "Una iglesia bajo el examen de Dios")
+        self.assertEqual(culto.sermon_passage, "Malaquías 3:1-5")
+        self.assertEqual(culto.preacher, "Pbro. Antonio Rodríguez Álvarez")
+        self.assertEqual(culto.director, "A.G. Israel Galicia Reyes")
+        titulos = [elemento.title for elemento in culto.elements]
+        self.assertIn("Himno No. 704 “Te exaltaré mi Dios, mi Rey”", titulos)
+        self.assertIn("Preludio", titulos)
+        self.assertTrue(any(elemento.title.startswith("Doxología No. 432") for elemento in culto.elements))
+
+    def test_escuela(self):
+        escuela = next(orden for orden in self.boletin.ordenes if orden.time == "10:30")
+        self.assertIn("Antioquía", escuela.title)
+        self.assertEqual(escuela.sermon_passage, "Hebreos 3:7-10")
+        self.assertIn("Ciudadanos que necesitan ayuda", escuela.sermon_title or "")
+        self.assertEqual(escuela.preacher, "Hna. Gladis Hernández Solís")
+        self.assertEqual(escuela.director, "A.G. Rubén Marcelo Gregorio")
+        self.assertEqual(escuela.theme, "Guerra de palabras")
+
+    def test_avisos_sin_esta_semana_ni_peticiones(self):
+        titulos = [aviso.title for aviso in self.boletin.avisos]
+        self.assertIn("Reunión Congregacional 2026", titulos)
+        self.assertIn("Sin culto vespertino", titulos)
+        self.assertIn("Santa Cena y venta de pozole", titulos)
+        self.assertIn("Tarde navideña", titulos)
+        self.assertIn("Participación del Departamento Infantil", titulos)
+        self.assertTrue(all(aviso.when != "Esta semana" for aviso in self.boletin.avisos))
+        self.assertTrue(all("peticion" not in aviso.title.casefold() for aviso in self.boletin.avisos))
+        reunion = next(aviso for aviso in self.boletin.avisos if "Congregacional" in aviso.title)
+        self.assertEqual(reunion.when, "29 de noviembre")
+        self.assertIn("terminar", reunion.detail or "")
+
+    def test_flores_y_cumpleanos_de_la_semana(self):
+        self.assertIsNotNone(self.boletin.flores)
+        self.assertEqual(self.boletin.flores.family, "Paloma Flores y Karla Santiago")
+        self.assertIn("Sak Hidai", self.boletin.flores.note or "")
+        self.assertEqual(self.boletin.flores.reference, "1 Samuel 1:27")
+        nombres = [nombre for _, nombre in self.boletin.cumpleanos_semana]
+        self.assertIn("Juana González Chávez", nombres)
+        self.assertIn("Luis Pérez Rojas", nombres)
+
+
+class PublicacionTest(unittest.TestCase):
+    def test_escribe_sitio_y_obs_sin_tocar_cumpleanos_ni_imagen(self):
+        from semana.publicar import publicar
+
+        with tempfile.TemporaryDirectory() as carpeta:
+            raiz = Path(carpeta)
+            avisos = raiz / "src/content/announcements"
+            avisos.mkdir(parents=True)
+            (avisos / "2026-11-01.md").write_text(
+                "---\ndate: 2026-11-01T12:00:00-06:00\npublished: true\nitems: []\nbirthdays:\n"
+                "  month: noviembre\n  people:\n    - day: 3\n      name: Itzel Guadalupe Aguilera Infante\n"
+                "  verse: Versículo de prueba.\n  reference: Romanos 15:13\n---\n",
+                encoding="utf-8",
+            )
+            holy = raiz / "repo-holyrics"
+            resultado = publicar(raiz, TRIPTICO, holyrics=holy, salida=raiz / "salida")
+            aviso = (raiz / "src/content/announcements/2026-11-29.md").read_text(encoding="utf-8")
+            culto = (raiz / "src/content/service-orders/2026-11-29-culto-12.md").read_text(encoding="utf-8")
+            self.assertIn("month: noviembre", aviso)
+            self.assertIn("Itzel Guadalupe Aguilera Infante", aviso)
+            self.assertNotIn("prayerRequests", aviso)
+            self.assertNotIn("Esta semana", aviso)
+            self.assertNotIn("sermonImage", culto)
+            self.assertIn("Una iglesia bajo el examen de Dios", culto)
+            self.assertIn("A.G. Israel Galicia Reyes", culto)
+            self.assertIn("Culto de Acción de Gracias", aviso)
+            banner = raiz / "salida/2026-11-29/banners/10-30.png"
+            self.assertTrue(banner.exists())
+            with __import__("PIL").Image.open(banner) as imagen:
+                self.assertEqual(imagen.size, (1920, 1080))
+            self.assertIn("---", (raiz / "salida/2026-11-29/orden-12-00.txt").read_text(encoding="utf-8"))
+            self.assertTrue((holy / "semanas/2026-11-29/orden-12-00.txt").exists())
+            self.assertEqual(resultado["cumpleanos"], "sin cambios")
+
+    def test_cumpleanos_e_imagen_si_se_proporcionan(self):
+        from semana.publicar import publicar
+
+        with tempfile.TemporaryDirectory() as carpeta:
+            raiz = Path(carpeta)
+            (raiz / "src/content/announcements").mkdir(parents=True)
+            (raiz / "src/content/announcements/2026-11-01.md").write_text(
+                "---\nbirthdays:\n  month: noviembre\n  people:\n    - day: 3\n      name: Itzel Guadalupe Aguilera Infante\n"
+                "  verse: Versículo de prueba.\n  reference: Romanos 15:13\n---\n",
+                encoding="utf-8",
+            )
+            correo = raiz / "correo.pdf"
+            documento = pymupdf.open()
+            pagina = documento.new_page()
+            pagina.insert_text((72, 72), "Cumpleaños de diciembre\n12: Belem Sarai Rodea Miranda\n")
+            documento.save(correo)
+            documento.close()
+            imagen = Path(
+                "/home/ubuntu/.cursor/projects/agent-repos-iglesia-gethsemani-github-io/assets/07d41625-1204-4cf2-af10-d76ceb90beb0.png"
+            )
+            publicar(raiz, TRIPTICO, imagen=imagen, cumpleanos_pdf=correo, salida=raiz / "salida")
+            aviso = (raiz / "src/content/announcements/2026-11-29.md").read_text(encoding="utf-8")
+            culto = (raiz / "src/content/service-orders/2026-11-29-culto-12.md").read_text(encoding="utf-8")
+            self.assertIn("month: diciembre", aviso)
+            self.assertIn("Belem Sarai Rodea Miranda", aviso)
+            self.assertNotIn("Itzel Guadalupe", aviso)
+            self.assertIn("Versículo de prueba.", aviso)
+            self.assertIn("sermonImage:", culto)
+            self.assertTrue((raiz / "salida/2026-11-29/banners/12-00.png").stat().st_size > 10000)
+
+
+class CumpleanosTest(unittest.TestCase):
+    def test_pdf_del_correo(self):
+        with tempfile.TemporaryDirectory() as carpeta:
+            ruta = Path(carpeta) / "correo.pdf"
+            documento = pymupdf.open()
+            pagina = documento.new_page()
+            pagina.insert_text((72, 72), "Cumpleaños de diciembre\n3: Ana López Pérez\n24 - Juan Carlos Méndez\n")
+            documento.save(ruta)
+            documento.close()
+            lista = leer_cumpleanos(str(ruta))
+        self.assertEqual(lista.month, "diciembre")
+        self.assertEqual(lista.people[0], (3, "Ana López Pérez"))
+        self.assertEqual(lista.people[1][0], 24)
+
+
+if __name__ == "__main__":
+    unittest.main()
