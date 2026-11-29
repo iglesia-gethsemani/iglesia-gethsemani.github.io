@@ -207,6 +207,18 @@ class CumpleanosTest(unittest.TestCase):
         self.assertEqual(lista.people[0], (3, "Ana López Pérez"))
         self.assertEqual(lista.people[1][0], 24)
 
+    def test_txt_del_mes(self):
+        with tempfile.TemporaryDirectory() as carpeta:
+            ruta = Path(carpeta) / "diciembre.txt"
+            ruta.write_text(
+                "Cumpleaños de diciembre\n3: Ana López Pérez\n12 Ana María Soto Díaz\n",
+                encoding="utf-8",
+            )
+            lista = leer_cumpleanos(str(ruta))
+        self.assertEqual(lista.month, "diciembre")
+        self.assertEqual(lista.people[0], (3, "Ana López Pérez"))
+        self.assertEqual(lista.people[1], (12, "Ana María Soto Díaz"))
+
 
 if __name__ == "__main__":
     unittest.main()

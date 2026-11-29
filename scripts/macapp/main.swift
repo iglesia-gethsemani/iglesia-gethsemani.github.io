@@ -52,7 +52,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         ayuda.preferredMaxLayoutWidth = 500
 
         let filaTriptico = fila("Tríptico", "PDF del boletín", tripticoName) { [weak self] in self?.elegirTriptico() }
-        let filaCumple = fila("Cumpleaños del mes", "Opcional", cumpleanosName) { [weak self] in self?.elegirCumpleanos() }
+        let filaCumple = fila("Cumpleaños del mes", "PDF o texto, solo si cambia el mes", cumpleanosName) { [weak self] in self?.elegirCumpleanos() }
         let filaImagen = fila("Imagen de la predicación", "Opcional", imagenName) { [weak self] in self?.elegirImagen() }
 
         status.stringValue = "Elige el tríptico y pulsa Publicar."
@@ -142,7 +142,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     }
 
     private func elegirTriptico() { elegir([.pdf]) { self.triptico = $0; self.tripticoName.stringValue = $0.lastPathComponent } }
-    private func elegirCumpleanos() { elegir([.pdf]) { self.cumpleanos = $0; self.cumpleanosName.stringValue = $0.lastPathComponent } }
+    private func elegirCumpleanos() { elegir([.pdf, .plainText]) { self.cumpleanos = $0; self.cumpleanosName.stringValue = $0.lastPathComponent } }
     private func elegirImagen() {
         elegir([.jpeg, .png, .webP]) { self.imagen = $0; self.imagenName.stringValue = $0.lastPathComponent }
     }

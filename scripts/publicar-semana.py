@@ -51,7 +51,7 @@ def main() -> None:
 def _argumentos() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Publica el boletín semanal en el sitio y en Holyrics/OBS.")
     parser.add_argument("--triptico", help="PDF del tríptico. Si se omite, abre la página para hacerlo con un clic.")
-    parser.add_argument("--cumpleanos", help="PDF del correo con los cumpleaños del mes. Si se omite, no se tocan.")
+    parser.add_argument("--cumpleanos", help="PDF o TXT con los cumpleaños del mes. Si se omite, no se tocan.")
     parser.add_argument("--imagen", help="Imagen de la predicación. Si se omite, el culto queda sin imagen.")
     parser.add_argument("--holyrics", help="Carpeta extra donde copiar banners. OBS se actualiza solo.")
     parser.add_argument("--sin-publicar", action="store_true", help="No hace commit ni push. Solo deja los archivos.")
@@ -120,7 +120,9 @@ def _ejecutar(campos: dict) -> tuple[dict, str]:
         imagen.write_bytes(campos["imagen"])
     cumpleanos = None
     if campos.get("cumpleanos"):
-        cumpleanos = temporal / "cumpleanos.pdf"
+        nombre = str(campos.get("cumpleanos_nombre") or "cumpleanos.pdf")
+        sufijo = ".txt" if nombre.lower().endswith(".txt") else ".pdf"
+        cumpleanos = temporal / f"cumpleanos{sufijo}"
         cumpleanos.write_bytes(campos["cumpleanos"])
     holyrics = campos.get("holyrics_texto") or None
     if holyrics:
@@ -148,6 +150,7 @@ def _formulario(cuerpo: bytes, content_type: str) -> dict:
         if archivo:
             if datos:
                 campos[nombre] = datos
+                campos[f"{nombre}_nombre"] = archivo
         else:
             campos[nombre + "_texto" if nombre == "holyrics" else nombre] = datos.decode().strip()
     return campos
@@ -181,7 +184,7 @@ def _pagina() -> str:
       <label for="triptico">PDF del tríptico</label>
       <input id="triptico" name="triptico" type="file" accept="application/pdf" required />
       <label for="cumpleanos">PDF del correo de cumpleaños del mes</label>
-      <input id="cumpleanos" name="cumpleanos" type="file" accept="application/pdf" />
+      <input id="cumpleanos" name="cumpleanos" type="file" accept="application/pdf,text/plain,.txt" />
       <label for="imagen">Imagen de la predicación</label>
       <input id="imagen" name="imagen" type="file" accept="image/jpeg,image/png,image/webp" />
       <button type="submit">Publicar en la página y en OBS</button>

@@ -81,7 +81,7 @@ def abrir() -> None:
         ttk.Button(bloque, text="Elegir…", style="Elegir.TButton", command=elegir).pack(side="right", padx=(16, 0))
 
     fila("Tríptico", "PDF del boletín. Es obligatorio.", triptico, [("PDF", "*.pdf")])
-    fila("Cumpleaños del mes", "Solo cuando cambia el mes.", cumpleanos, [("PDF", "*.pdf")])
+    fila("Cumpleaños del mes", "PDF o texto. Solo cuando cambia el mes.", cumpleanos, [("PDF o texto", "*.pdf *.txt")])
     fila("Imagen de la predicación", "Solo si hay una imagen nueva.", imagen, [("Imagen", "*.jpg *.jpeg *.png *.webp")])
 
     salida = tk.Text(
@@ -137,7 +137,7 @@ def abrir() -> None:
                     raiz,
                     Path(triptico.get()),
                     ruta_opcional(imagen.get(), (".jpg", ".jpeg", ".png", ".webp")),
-                    ruta_opcional(cumpleanos.get(), (".pdf",)),
+                    ruta_opcional(cumpleanos.get(), (".pdf", ".txt")),
                     recargar_obs=True,
                 )
                 texto = resumen(resultado) + "\n\n" + publicar_en_github(raiz, resultado["boletin"])

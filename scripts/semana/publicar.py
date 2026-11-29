@@ -27,7 +27,7 @@ def publicar(
     vigente = cumpleanos_vigentes(raiz)
     if cumpleanos_pdf:
         cumpleanos = leer_cumpleanos(str(cumpleanos_pdf), vigente)
-        origen_cumpleanos = "pdf"
+        origen_cumpleanos = "archivo"
     else:
         cumpleanos = vigente
         origen_cumpleanos = "sin cambios" if vigente else "no había lista"
