@@ -8,14 +8,22 @@ import pymupdf
 from semana.parse_cumpleanos import leer_cumpleanos
 from semana.parse_triptico import leer_boletin
 
-TRIPTICO = Path(
-    "/home/ubuntu/.cursor/projects/agent-repos-iglesia-gethsemani-github-io/uploads/2026-11-29_0c80.pdf"
-)
+def _triptico() -> Path | None:
+    candidatos = [
+        Path("/home/ubuntu/.cursor/projects/agent-repos-iglesia-gethsemani-github-io/uploads/2026-11-29_0c80.pdf"),
+        Path.home() / "Desktop" / "2026-11-29.pdf",
+    ]
+    return next((ruta for ruta in candidatos if ruta.exists()), None)
+
+
+TRIPTICO = _triptico()
 
 
 class TripticoTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
+        if TRIPTICO is None:
+            raise unittest.SkipTest("No está el PDF del 29 de noviembre")
         cls.boletin = leer_boletin(str(TRIPTICO))
 
     def test_fecha_y_ordenes(self):
@@ -70,6 +78,8 @@ class TripticoTest(unittest.TestCase):
 
 class PublicacionTest(unittest.TestCase):
     def test_escribe_sitio_y_obs_sin_tocar_cumpleanos_ni_imagen(self):
+        if TRIPTICO is None:
+            self.skipTest("No está el PDF del 29 de noviembre")
         from semana.publicar import publicar
 
         with tempfile.TemporaryDirectory() as carpeta:
@@ -101,8 +111,15 @@ class PublicacionTest(unittest.TestCase):
             self.assertIn("---", (raiz / "salida/2026-11-29/orden-12-00.txt").read_text(encoding="utf-8"))
             self.assertTrue((holy / "semanas/2026-11-29/orden-12-00.txt").exists())
             self.assertEqual(resultado["cumpleanos"], "sin cambios")
+            import json
+            letras = json.loads((raiz / "scripts/lyrics/banner.json").read_text(encoding="utf-8"))
+            self.assertEqual(letras["slug"], "2026-11-29-culto-12")
+            self.assertEqual(letras["preacher"], "Pbro. Antonio Rodríguez Álvarez")
+            self.assertEqual(letras["sermonTitle"], "Una iglesia bajo el examen de Dios")
 
     def test_cumpleanos_e_imagen_si_se_proporcionan(self):
+        if TRIPTICO is None:
+            self.skipTest("No está el PDF del 29 de noviembre")
         from semana.publicar import publicar
 
         with tempfile.TemporaryDirectory() as carpeta:
@@ -119,9 +136,8 @@ class PublicacionTest(unittest.TestCase):
             pagina.insert_text((72, 72), "Cumpleaños de diciembre\n12: Belem Sarai Rodea Miranda\n")
             documento.save(correo)
             documento.close()
-            imagen = Path(
-                "/home/ubuntu/.cursor/projects/agent-repos-iglesia-gethsemani-github-io/assets/07d41625-1204-4cf2-af10-d76ceb90beb0.png"
-            )
+            imagen = raiz / "predicacion.png"
+            __import__("PIL").Image.new("RGB", (800, 450), (30, 40, 36)).save(imagen)
             publicar(raiz, TRIPTICO, imagen=imagen, cumpleanos_pdf=correo, salida=raiz / "salida")
             aviso = (raiz / "src/content/announcements/2026-11-29.md").read_text(encoding="utf-8")
             culto = (raiz / "src/content/service-orders/2026-11-29-culto-12.md").read_text(encoding="utf-8")
@@ -130,7 +146,8 @@ class PublicacionTest(unittest.TestCase):
             self.assertNotIn("Itzel Guadalupe", aviso)
             self.assertIn("Versículo de prueba.", aviso)
             self.assertIn("sermonImage:", culto)
-            self.assertTrue((raiz / "salida/2026-11-29/banners/12-00.png").stat().st_size > 10000)
+            with __import__("PIL").Image.open(raiz / "salida/2026-11-29/banners/12-00.png") as banner:
+                self.assertEqual(banner.size, (1920, 1080))
 
 
 class CumpleanosTest(unittest.TestCase):

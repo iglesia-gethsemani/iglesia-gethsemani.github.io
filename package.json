@@ -10,6 +10,8 @@
     "cache:readings": "node scripts/cache-service-readings.mjs",
     "optimize:assets": "node scripts/optimize-mobile-assets.mjs",
     "og:orden": "node scripts/generate-og-orden.mjs",
+    "lyrics": "node scripts/lyrics/server.mjs",
+    "culto": "node scripts/sync-hymnal-cache.mjs && node scripts/lyrics/server.mjs",
     "preview": "astro preview",
     "check": "astro check"
   },

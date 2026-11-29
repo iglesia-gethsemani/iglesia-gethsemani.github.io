@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Publica el tríptico en el sitio y prepara los órdenes y banners de Holyrics/OBS.
+"""Publica el tríptico en la página y en las letras de OBS.
 
-Sin argumentos abre una página local. El botón Publicar hace el trabajo de la semana.
+Sin argumentos abre una página local. El botón hace commit, push a main
+y recarga el servidor de letras.
 
     python3 scripts/publicar-semana.py
     python3 scripts/publicar-semana.py --triptico boletin.pdf --imagen predicacion.jpg
@@ -11,7 +12,6 @@ Sin argumentos abre una página local. El botón Publicar hace el trabajo de la 
 from __future__ import annotations
 
 import argparse
-import html
 import json
 import subprocess
 import sys
@@ -39,10 +39,11 @@ def main() -> None:
             Path(argumentos.imagen) if argumentos.imagen else None,
             Path(argumentos.cumpleanos) if argumentos.cumpleanos else None,
             Path(argumentos.holyrics) if argumentos.holyrics else None,
+            recargar_obs=True,
         )
         print(resumen(resultado))
-        if argumentos.commit:
-            print(_commit(resultado))
+        if not argumentos.sin_publicar:
+            print(_publicar_en_github(resultado))
         return
     _servir()
 
@@ -52,8 +53,8 @@ def _argumentos() -> argparse.Namespace:
     parser.add_argument("--triptico", help="PDF del tríptico. Si se omite, abre la página para hacerlo con un clic.")
     parser.add_argument("--cumpleanos", help="PDF del correo con los cumpleaños del mes. Si se omite, no se tocan.")
     parser.add_argument("--imagen", help="Imagen de la predicación. Si se omite, el culto queda sin imagen.")
-    parser.add_argument("--holyrics", help="Carpeta del repo de Holyrics. Copia ahí la semana.")
-    parser.add_argument("--commit", action="store_true", help="Crea un commit local con los archivos del sitio. No lo sube.")
+    parser.add_argument("--holyrics", help="Carpeta extra donde copiar banners. OBS se actualiza solo.")
+    parser.add_argument("--sin-publicar", action="store_true", help="No hace commit ni push. Solo deja los archivos.")
     return parser.parse_args()
 
 
@@ -73,7 +74,7 @@ class Solicitud(BaseHTTPRequestHandler):
         if self.path != "/":
             self.send_error(404)
             return
-        cuerpo = _pagina(_holyrics_recordado()).encode()
+        cuerpo = _pagina().encode()
         self.send_response(200)
         self.send_header("Content-Type", "text/html; charset=utf-8")
         self.send_header("Content-Length", str(len(cuerpo)))
@@ -89,8 +90,7 @@ class Solicitud(BaseHTTPRequestHandler):
         campos = _formulario(cuerpo, self.headers.get("Content-Type", ""))
         try:
             resultado, texto = _ejecutar(campos)
-            if campos.get("commit") == "1":
-                texto += "\n" + _commit(resultado)
+            texto += "\n" + _publicar_en_github(resultado)
             estado = 200
         except Exception as error:
             texto = str(error)
@@ -131,6 +131,7 @@ def _ejecutar(campos: dict) -> tuple[dict, str]:
         imagen,
         cumpleanos,
         Path(holyrics) if holyrics else None,
+        recargar_obs=True,
     )
     return resultado, resumen(resultado)
 
@@ -152,16 +153,7 @@ def _formulario(cuerpo: bytes, content_type: str) -> dict:
     return campos
 
 
-def _holyrics_recordado() -> str:
-    if not CONFIG.exists():
-        return ""
-    try:
-        return json.loads(CONFIG.read_text(encoding="utf-8")).get("holyrics", "")
-    except json.JSONDecodeError:
-        return ""
-
-
-def _commit(resultado: dict) -> str:
+def _publicar_en_github(resultado: dict) -> str:
     boletin = resultado["boletin"]
     rutas = [
         "src/content/announcements",
@@ -172,13 +164,21 @@ def _commit(resultado: dict) -> str:
         "public/images/og/orden-del-culto.jpg",
         "public/images/sermons",
         "public/images/optimized",
+        "scripts/lyrics/banner.json",
+        "scripts/lyrics/last-service.json",
     ]
     subprocess.run(["git", "add", "--", *rutas], cwd=RAIZ, check=True)
+    cambios = subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=RAIZ)
+    if cambios.returncode == 0:
+        return "No había cambios nuevos para publicar."
     mensaje = f"Publica el culto del {boletin.fecha.day} de {_mes(boletin.fecha.month)}."
     hecho = subprocess.run(["git", "commit", "-m", mensaje], cwd=RAIZ, capture_output=True, text=True)
     if hecho.returncode != 0:
-        return hecho.stdout + hecho.stderr
-    return hecho.stdout.strip()
+        return (hecho.stdout + hecho.stderr).strip()
+    subida = subprocess.run(["git", "push", "origin", "HEAD:main"], cwd=RAIZ, capture_output=True, text=True)
+    if subida.returncode != 0:
+        return (hecho.stdout + "\n" + subida.stdout + subida.stderr).strip()
+    return (hecho.stdout + "\n" + subida.stdout + subida.stderr).strip() + "\nLa página quedó en main y GitHub Pages la publicará."
 
 
 def _mes(numero: int) -> str:
@@ -188,7 +188,7 @@ def _mes(numero: int) -> str:
     )[numero - 1]
 
 
-def _pagina(holyrics: str) -> str:
+def _pagina() -> str:
     return f"""<!DOCTYPE html>
 <html lang="es">
 <head>
@@ -211,7 +211,7 @@ def _pagina(holyrics: str) -> str:
   <main>
     <p class="lead">Iglesia Gethsemaní</p>
     <h1>Publicar la semana</h1>
-    <p>El tríptico actualiza los órdenes, los avisos, las flores y el boletín. Los cumpleaños del mes y la imagen de la predicación solo cambian si los adjuntas.</p>
+    <p>Publicar escribe el culto en la página, lo sube a <strong>main</strong> para que GitHub Pages lo publique, y recarga las letras y los rótulos de OBS.</p>
     <form id="forma">
       <label for="triptico">PDF del tríptico</label>
       <input id="triptico" name="triptico" type="file" accept="application/pdf" required />
@@ -219,10 +219,7 @@ def _pagina(holyrics: str) -> str:
       <input id="cumpleanos" name="cumpleanos" type="file" accept="application/pdf" />
       <label for="imagen">Imagen de la predicación</label>
       <input id="imagen" name="imagen" type="file" accept="image/jpeg,image/png,image/webp" />
-      <label for="holyrics">Carpeta del repo de Holyrics</label>
-      <input id="holyrics" name="holyrics" type="text" value="{html.escape(holyrics, quote=True)}" placeholder="/ruta/al/repo/holyrics" />
-      <label class="check"><input name="commit" type="checkbox" value="1" /> Crear el commit local del sitio</label>
-      <button type="submit">Publicar</button>
+      <button type="submit">Publicar en la página y en OBS</button>
     </form>
     <pre id="salida">Aquí verás el resultado.</pre>
   </main>

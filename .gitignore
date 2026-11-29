@@ -12,5 +12,6 @@ tmp/
 .env.*
 scripts/semana/config.local.json
 salida/
+scripts/lyrics/public/bible-loop.mp4
 __pycache__/
 *.pyc

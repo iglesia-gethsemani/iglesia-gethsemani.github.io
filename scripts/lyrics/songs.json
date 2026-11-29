@@ -1,0 +1,156 @@
+[
+  {
+    "id": "song-dios-esta-aqui",
+    "title": "Dios está aquí",
+    "stanzas": [
+      {
+        "name": "1",
+        "lines": [
+          "Dios está aquí, tan cierto como el aire que respiro,",
+          "tan cierto como la mañana se levanta el sol,",
+          "tan cierto como que le canto y me puede oír."
+        ]
+      },
+      {
+        "name": "1 (bis)",
+        "lines": [
+          "Dios está aquí, tan cierto como el aire que respiro,",
+          "tan cierto como la mañana se levanta el sol,",
+          "tan cierto como que le canto y me puede oír."
+        ]
+      },
+      {
+        "name": "2",
+        "lines": [
+          "Lo puedes sentir a tu lado en este mismo instante,",
+          "lo puedes llevar muy dentro de tu corazón,",
+          "lo puedes sentir en ese problema que tienes;",
+          "Jesús está aquí y, si quieres, lo puedes seguir."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "song-vine-a-alabar-a-dios",
+    "title": "Vine a alabar a Dios",
+    "stanzas": [
+      {
+        "name": "1",
+        "lines": [
+          "Vine a alabar a Dios, vine a alabar a Dios,",
+          "vine a alabar su santo nombre, vine a alabar a Dios."
+        ]
+      },
+      {
+        "name": "1 (bis)",
+        "lines": [
+          "Vine a alabar a Dios, vine a alabar a Dios,",
+          "vine a alabar su santo nombre, vine a alabar a Dios."
+        ]
+      },
+      {
+        "name": "2",
+        "lines": [
+          "Él vino a mi vida un día muy especial,",
+          "entró en mi corazón, me mostró un camino mejor,",
+          "y esa es la razón por la que canto hoy:",
+          "vine a alabar a Dios."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "song-quiero-cantar-una-linda-cancion",
+    "title": "Quiero cantar una linda canción",
+    "stanzas": [
+      {
+        "name": "1",
+        "lines": [
+          "Quiero cantar una linda canción",
+          "de un hombre que me transformó;",
+          "quiero cantar una linda canción",
+          "de Aquel que mi vida cambió."
+        ]
+      },
+      {
+        "name": "2",
+        "lines": [
+          "Es mi amigo Jesús, es mi amigo Jesús,",
+          "Él es Dios, Él es Rey, es amor y verdad.",
+          "Sólo en Él encontré esa paz que busqué,",
+          "sólo en Él encontré la felicidad."
+        ]
+      },
+      {
+        "name": "3",
+        "lines": [
+          "Cuando Jesús a mi vida llegó,",
+          "esa paz y ese gozo me dio;",
+          "quiero que sepas que tú también",
+          "puedes gozar siempre de su amor."
+        ]
+      },
+      {
+        "name": "4",
+        "lines": [
+          "Si creyeres en Él, si confiares también,",
+          "su amor te dará y con Él vivirás.",
+          "Como yo cantarás esta linda canción",
+          "y amor llevarás a la humanidad."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "song-he-de-confiar-en-jesus",
+    "title": "He de confiar en Jesús",
+    "stanzas": [
+      {
+        "name": "1",
+        "lines": [
+          "He de confiar en Jesús en mi vida, sí;",
+          "he de confiar en Jesús, pues me dio un cantar.",
+          "Aunque las nubes aquí me ensombrecerán,",
+          "si voy confiando en Jesús, Él me sostendrá.",
+          "Gran amigo es Él, ¡oh, qué amigo tan fiel!",
+          "Hasta el final contaré con Él.",
+          "Aunque las nubes aquí me ensombrecerán,",
+          "si voy confiando en Jesús, Él me sostendrá."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "song-mi-dios-es-real",
+    "title": "Mi Dios es real",
+    "stanzas": [
+      {
+        "name": "1",
+        "lines": [
+          "Hay cosas que no comprenderé;",
+          "es mi Jesús que mora en mí,",
+          "pero sí sé y es verdad que mi",
+          "Dios es real porque lo siento en mi corazón."
+        ]
+      },
+      {
+        "name": "Coro",
+        "lines": [
+          "Mi Dios es real, real en mi ser;",
+          "me ha lavado con su sangre carmesí.",
+          "Su dulce amor es para mí;",
+          "sí, mi Dios es real porque lo siento en mi ser."
+        ]
+      },
+      {
+        "name": "2",
+        "lines": [
+          "Yo no comprendí cómo me sentí",
+          "cuando Jesús me perdonó,",
+          "pero sí sé y es verdad que mi Dios",
+          "es real porque lo siento en mi ser."
+        ]
+      }
+    ]
+  }
+]

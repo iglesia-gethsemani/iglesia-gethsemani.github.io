@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Banner Gethsemaní</title>
+    <style>
+      html, body {
+        margin: 0;
+        width: 1920px;
+        height: 214px;
+        overflow: hidden;
+        background: transparent !important;
+        font-family: "Avenir Next", "Segoe UI", sans-serif;
+        color: #fff;
+      }
+      body.countdown { height: 1080px; width: 1920px; }
+      #bar {
+        position: absolute;
+        inset: 0;
+        background: rgba(10, 25, 47, 0.95);
+        border-top: 3px solid #f0c14b;
+        display: flex;
+        align-items: center;
+        gap: 24px;
+        padding: 16px 40px 16px 28px;
+        box-sizing: border-box;
+      }
+      #logo {
+        height: 118px;
+        width: auto;
+        max-width: 118px;
+        flex: 0 0 auto;
+        object-fit: contain;
+      }
+      #copy {
+        min-width: 0;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 6px;
+      }
+      #kicker {
+        font-size: 16px;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: #f0c14b;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      #headline {
+        font-size: 36px;
+        font-weight: 650;
+        line-height: 1.18;
+        text-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+        overflow: hidden;
+      }
+      #sub {
+        font-size: 20px;
+        color: #d7e3f5;
+        font-weight: 500;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      body.info #headline,
+      body.info #sub { display: none; }
+      #marquee {
+        display: none;
+        overflow: hidden;
+        width: 100%;
+        mask-image: linear-gradient(to right, transparent, #000 24px, #000 calc(100% - 24px), transparent);
+      }
+      body.info #marquee { display: block; }
+      #ticker {
+        display: inline-flex;
+        white-space: nowrap;
+        will-change: transform;
+        font-size: 32px;
+        font-weight: 650;
+        line-height: 1.2;
+        text-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+      }
+      #ticker span {
+        padding-right: 96px;
+      }
+      #timer {
+        display: none;
+        position: absolute;
+        top: 48px;
+        right: 56px;
+        min-width: 200px;
+        padding: 12px 24px 14px;
+        background: rgba(10, 25, 47, 0.95);
+        border-top: 3px solid #f0c14b;
+        border-radius: 4px;
+        font-size: 56px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        color: #f0c14b;
+        text-align: center;
+        font-variant-numeric: tabular-nums;
+        text-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+      }
+      #timer .lbl {
+        display: block;
+        font-size: 13px;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: #9fb0c8;
+        margin-bottom: 2px;
+        font-weight: 700;
+      }
+      body.countdown #bar { display: none; }
+      body.countdown #timer { display: block; }
+      body.countdown #timer.paused { color: #d7e3f5; }
+      body.lyrics-live #bar { display: none !important; }
+    </style>
+  </head>
+  <body>
+    <div id="bar">
+      <img id="logo" alt="" src="/logo.png?v=6" />
+      <div id="copy">
+        <div id="kicker">Iglesia Presbiteriana Reformada Gethsemaní</div>
+        <div id="headline">El culto comenzará en breve</div>
+        <div id="marquee">
+          <div id="ticker">
+            <span></span><span></span>
+          </div>
+        </div>
+        <div id="sub"></div>
+      </div>
+    </div>
+    <div id="timer"><span class="lbl">Inicia en</span><span id="clock">2:00</span></div>
+    <script>
+      const kind = new URLSearchParams(location.search).get("kind") || "info";
+      if (kind === "countdown") document.body.classList.add("countdown");
+      if (kind === "info") document.body.classList.add("info");
+
+      const kicker = document.getElementById("kicker");
+      const headline = document.getElementById("headline");
+      const sub = document.getElementById("sub");
+      const timer = document.getElementById("timer");
+      const clock = document.getElementById("clock");
+      const ticker = document.getElementById("ticker");
+      const tickerSpans = ticker.querySelectorAll("span");
+      const logo = document.getElementById("logo");
+      logo.addEventListener("error", () => { logo.style.display = "none"; });
+
+      function fmt(ms) {
+        const s = Math.max(0, Math.ceil(ms / 1000));
+        return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
+      }
+
+      function fit(el, maxH, maxSize, minSize) {
+        el.style.fontSize = maxSize + "px";
+        if (el.scrollHeight <= maxH) return;
+        let lo = minSize;
+        let hi = maxSize;
+        let best = minSize;
+        while (lo <= hi) {
+          const mid = Math.floor((lo + hi) / 2);
+          el.style.fontSize = mid + "px";
+          if (el.scrollHeight <= maxH) {
+            best = mid;
+            lo = mid + 1;
+          } else hi = mid - 1;
+        }
+        el.style.fontSize = best + "px";
+      }
+
+      let lastTicker = "";
+      function setTicker(text) {
+        const line = (text || "El culto comenzará en breve").replace(/\s+/g, " ").trim();
+        if (line === lastTicker) return;
+        lastTicker = line;
+        tickerSpans.forEach((el) => { el.textContent = line; });
+        ticker.style.animation = "none";
+        void ticker.offsetWidth;
+        const width = tickerSpans[0].getBoundingClientRect().width || 1200;
+        const seconds = Math.max(18, Math.round(width / 70));
+        ticker.style.animation = `info-scroll ${seconds}s linear infinite`;
+      }
+
+      function paintCountdown(cd) {
+        const left = Number(cd && cd.remainingMs);
+        clock.textContent = fmt(Number.isFinite(left) ? left : 120000);
+        timer.classList.toggle("paused", !cd || !cd.running);
+      }
+
+      function fill(state) {
+        document.body.classList.toggle("lyrics-live", state.blank === false);
+        const svc = state.service || {};
+        const date = svc.dateLabel || "";
+        if (kind === "dirige") {
+          kicker.textContent = "Dirige";
+          headline.textContent = svc.director || "Dirección del culto";
+          sub.textContent = [svc.title, date].filter(Boolean).join(" · ");
+        } else if (kind === "predicador") {
+          kicker.textContent = "Predicador";
+          headline.textContent = svc.preacher || "Predicación";
+          sub.textContent = [svc.sermonTitle, svc.sermonPassage].filter(Boolean).join(" · ");
+        } else if (kind === "tema") {
+          kicker.textContent = "Sermón";
+          headline.textContent = svc.sermonTitle || svc.title || "Tema";
+          sub.textContent = [svc.sermonPassage, svc.preacher].filter(Boolean).join(" · ");
+        } else if (kind === "countdown") {
+          paintCountdown(state.countdown || state);
+          return;
+        } else {
+          kicker.textContent = svc.waitingKicker || "Iglesia Presbiteriana Reformada Gethsemaní";
+          const lines = (svc.announcements || []).filter(Boolean);
+          setTicker(svc.ticker || lines.join("    ·    ") || svc.waitingTitle || "El culto comenzará en breve");
+          return;
+        }
+        fit(headline, kind === "tema" ? 96 : 78, 38, 22);
+      }
+
+      function pull() {
+        fetch("/api/state")
+          .then((r) => r.json())
+          .then(fill)
+          .catch(() => {});
+      }
+
+      const style = document.createElement("style");
+      style.textContent = `
+        @keyframes info-scroll {
+          from { transform: translateX(0); }
+          to { transform: translateX(-50%); }
+        }
+      `;
+      document.head.appendChild(style);
+
+      if (kind === "countdown") {
+        const tick = () => {
+          fetch("/api/countdown")
+            .then((r) => r.json())
+            .then(paintCountdown)
+            .catch(() => {});
+        };
+        tick();
+        setInterval(tick, 250);
+      } else {
+        pull();
+        setInterval(pull, 1000);
+      }
+    </script>
+  </body>
+</html>
