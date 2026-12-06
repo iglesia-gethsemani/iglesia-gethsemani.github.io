@@ -3,6 +3,8 @@ from __future__ import annotations
 import re
 import unicodedata
 
+from .referencias import corregir_rango_doble_dos_puntos, normalizar_referencia, parece_referencia_biblica
+
 MESES = {
     "enero": 1,
     "febrero": 2,
@@ -23,6 +25,7 @@ DIAS = ("lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "doming
 
 def limpiar(texto: str) -> str:
     texto = texto.replace("«", "“").replace("»", "”")
+    texto = corregir_rango_doble_dos_puntos(texto)
     texto = re.sub(r"(\d)\s+:\s*", r"\1:", texto)
     texto = re.sub(r"(\d):\s+", r"\1:", texto)
     texto = re.sub(r"\s+", " ", texto).strip()
@@ -49,11 +52,15 @@ def titulo_servicio(texto: str) -> str:
 
 
 def parece_referencia(texto: str) -> bool:
-    return bool(re.search(r"\d+:\d+", texto)) and len(texto) < 80
+    if len(texto) > 120:
+        return False
+    if normalizar_referencia(texto.strip()):
+        return True
+    return bool(re.fullmatch(r"\d+:\d+", texto.strip()))
 
 
 _NUEVO_RENGLON = re.compile(
-    r"^(?:·|•|Preludio|Llamamiento|Oración|Himno|Lectura|Saludos|Mensaje|Texto|Estudio|Avisos|Bendición|Doxología|DIRIGE|AVISOS|DICIEMBRE|CUMPLEAÑOS|NUESTROS|LAS FLORES|BOLETÍN|Maestra\b|Maestro\b)",
+    r"^(?:·|•|Preludio|Llamamiento|Oración|Himno|Lectura|Saludos|Mensaje|Texto|Estudio|Avisos|Bendición|Doxología|Dirige\b|DIRIGE|AVISOS|DICIEMBRE|CUMPLEA|NUESTROS|LAS FLORES|BOLETÍN|Maestra\b|Maestro\b)",
     re.IGNORECASE,
 )
 _CAMPO_NUEVO = re.compile(r"^(?:En |Por |Cuauhtémoc|Tel\.)")
@@ -76,7 +83,10 @@ def unir_renglones(renglones: list[str]) -> list[str]:
 def _continua(anterior: str, pieza: str) -> bool:
     if re.fullmatch(r"\d{1,2}:\d{2}", anterior) or re.fullmatch(r"\d{1,2}:\d{2}", pieza):
         return False
-    if _NUEVO_RENGLON.match(pieza) or _NUEVO_RENGLON.match(sin_acentos(pieza)) or _CAMPO_NUEVO.match(pieza):
+    clave = sin_acentos(pieza).casefold()
+    if _NUEVO_RENGLON.match(pieza) or _NUEVO_RENGLON.match(clave) or _CAMPO_NUEVO.match(pieza):
+        return False
+    if clave.startswith("cumplean"):
         return False
     if pieza[:1].islower() or anterior.endswith((",", ";", "—", "–")):
         return True
@@ -86,11 +96,26 @@ def _continua(anterior: str, pieza: str) -> bool:
         return True
     if anterior.upper() == anterior or re.search(r"\bpor$", anterior, re.IGNORECASE):
         return False
+    if anterior.rstrip().endswith(":") and parece_referencia(pieza):
+        return True
     if (
-        not re.search(r"[.!?…:”»]$", anterior)
+        not re.search(r"[.!?…:”»\"]$", anterior)
         and pieza[:1].isupper()
         and pieza.upper() != pieza
+        and "," not in pieza
+        and len(pieza.split()) <= 3
         and len(pieza) <= 40
     ):
         return True
     return False
+
+
+def normalizar_detalle_referencia(texto: str | None) -> str | None:
+    if not texto:
+        return None
+    partes = [limpiar(p) for p in re.split(r"\s*·\s*", texto) if p.strip()]
+    normalizadas = []
+    for parte in partes:
+        canon = normalizar_referencia(parte)
+        normalizadas.append(canon if canon else parte)
+    return " · ".join(normalizadas)

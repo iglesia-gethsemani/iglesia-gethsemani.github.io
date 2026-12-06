@@ -6,10 +6,26 @@ from datetime import date
 import pymupdf
 
 from .modelos import Aviso, Boletin, Elemento, Flores, Orden
-from .texto import DIAS, MESES, MES_POR_NUMERO, limpiar, parece_referencia, sin_acentos, titulo_servicio, unir_renglones
+from .referencias import (
+    extraer_referencia,
+    extraer_referencia_final,
+    normalizar_referencia,
+    separar_cita_y_referencia,
+)
+from .texto import (
+    DIAS,
+    MESES,
+    MES_POR_NUMERO,
+    limpiar,
+    normalizar_detalle_referencia,
+    parece_referencia,
+    sin_acentos,
+    titulo_servicio,
+    unir_renglones,
+)
 
 INICIO_ELEMENTO = re.compile(
-    r"^(?:·|•)?\s*(Preludio|Llamamiento|Oración|Himno|Lectura|Saludos|Mensaje|Texto|Estudio|Avisos|Bendición|Doxología)\b",
+    r"^(?:·|•)\s*(Preludio|Llamamiento|Oración|Himno|Lectura|Saludos|Mensaje|Texto|Estudio|Avisos|Bendición|Doxología)\b",
     re.IGNORECASE,
 )
 
@@ -32,9 +48,9 @@ def leer_boletin(ruta: str) -> Boletin:
         for columna in columnas:
             if _es_orden(columna):
                 ordenes.append(_orden(columna))
-            elif _contiene(columna, "LAS FLORES"):
+            if any("LAS FLORES" in sin_acentos(linea).upper() for linea in columna):
                 flores = _flores(columna)
-            elif _contiene(columna, "AVISOS"):
+            if _contiene(columna, "AVISOS"):
                 avisos, cumpleanos = _avisos(columna, fecha)
     ordenes.sort(key=lambda orden: orden.time)
     if not ordenes:
@@ -90,7 +106,19 @@ def _orden(columna: list[str]) -> Orden:
     for linea in columna[1:]:
         if sin_acentos(linea).upper().startswith("NUESTROS SERVICIOS"):
             break
-        if fase == "titulo" and not INICIO_ELEMENTO.match(linea) and linea.upper() == linea and len(linea) < 40:
+        if (
+            fase == "titulo"
+            and not linea.startswith(("·", "•"))
+            and linea.upper() == linea
+            and len(linea) < 48
+            and (
+                not INICIO_ELEMENTO.match(linea)
+                or (
+                    titulo_lineas
+                    and re.search(r"\b(Y|DE|DEL|LA|EL)$", sin_acentos(titulo_lineas[-1]).upper())
+                )
+            )
+        ):
             titulo_lineas.append(linea)
             continue
         if fase == "titulo":
@@ -112,7 +140,7 @@ def _orden(columna: list[str]) -> Orden:
             elemento.detail = elemento.detail.replace(" · serie: Guerra de palabras", "")
     return Orden(
         time=hora,
-        title=titulo_servicio(" ".join(titulo_lineas)) or "Orden del culto",
+        title=titulo_servicio(" ".join(titulo_lineas).replace("  ", " ")) or "Orden del culto",
         theme=tema,
         sermon_title=sermon_title,
         sermon_passage=sermon_passage,
@@ -129,11 +157,21 @@ def _elementos(cuerpo: list[str]) -> tuple[list[Elemento], str | None, str | Non
     indice = 0
     while indice < len(cuerpo):
         linea = cuerpo[indice]
-        if sin_acentos(linea).upper() == "DIRIGE":
-            if indice + 1 < len(cuerpo):
+        clave = sin_acentos(linea).casefold()
+        if clave == "dirige" or clave.startswith("dirige:"):
+            if clave.startswith("dirige:"):
+                director = re.sub(r"^Dirige:\s*", "", linea, flags=re.IGNORECASE).strip()
+            elif indice + 1 < len(cuerpo):
                 director = cuerpo[indice + 1]
+            indice += 1
+            while indice < len(cuerpo):
+                if _es_seccion_extra(cuerpo[indice]):
+                    break
+                indice += 1
             break
-        if INICIO_ELEMENTO.match(linea):
+        if _es_seccion_extra(linea):
+            break
+        if re.match(r"^(?:·|•)\s*\S", linea):
             piezas.append([linea.lstrip("·• ").strip()])
         elif piezas:
             piezas[-1].append(linea)
@@ -148,13 +186,39 @@ def _elementos(cuerpo: list[str]) -> tuple[list[Elemento], str | None, str | Non
     return elementos, director, predicador
 
 
+def _es_seccion_extra(linea: str) -> bool:
+    clave = sin_acentos(linea).casefold()
+    return clave.startswith("cumplean") or clave.startswith("nuestros servicios")
+
+
+def _unir_resto_referencia(resto: list[str]) -> list[str]:
+    if len(resto) < 2:
+        return resto
+    unido: list[str] = []
+    indice = 0
+    while indice < len(resto):
+        linea = resto[indice]
+        if (
+            unido
+            and re.fullmatch(r"\d+[a-z]?", linea.strip())
+            and re.search(r"\d\s*$", unido[-1])
+        ):
+            unido[-1] = f"{unido[-1]}:{linea.strip()}"
+        else:
+            unido.append(linea)
+        indice += 1
+    return unido
+
+
 def _partir_elemento(pieza: list[str]) -> tuple[str, str | None, str | None]:
-    cabeza = _normalizar_encabezado(pieza[0])
-    resto = pieza[1:]
+    bruta = limpiar(pieza[0].lstrip("·• "))
+    etiqueta, despues_bruto = _dividir_etiqueta(bruta)
+    cabeza = _normalizar_encabezado(etiqueta)
+    resto = _unir_resto_referencia(pieza[1:])
     predicador = None
-    if resto and _es_persona(resto[0]) and cabeza.casefold().startswith("mensaje"):
+    if resto and _es_persona(resto[0]) and sin_acentos(cabeza).casefold().startswith("mensaje"):
         predicador = resto[0]
-        resto = resto[1:]
+        resto = [predicador]
     limpio = []
     for linea in resto:
         if re.match(r"Maestr[oa]\s*:", linea, re.IGNORECASE):
@@ -162,13 +226,9 @@ def _partir_elemento(pieza: list[str]) -> tuple[str, str | None, str | None]:
         else:
             limpio.append(linea)
     resto = limpio
-    detalle = " ".join(resto).strip() or None
-    if ":" in cabeza and not re.match(r"(?:himno|doxolog)", sin_acentos(cabeza), re.IGNORECASE):
-        nombre, despues = cabeza.split(":", 1)
-        despues = despues.strip()
-        if despues:
-            detalle = despues if not detalle else f"{despues} {detalle}"
-        cabeza = nombre.strip()
+    detalle_partes = [p for p in [despues_bruto, *resto] if p and p.strip()]
+    detalle = " ".join(detalle_partes).strip() or None
+    cabeza, detalle = _ajustar_cabeza_y_detalle(cabeza, detalle)
     if cabeza.casefold().startswith("mensaje") and detalle:
         citado = re.search(r"“([^”]+)”", detalle)
         if citado:
@@ -190,7 +250,59 @@ def _partir_elemento(pieza: list[str]) -> tuple[str, str | None, str | None]:
         detalle = None
     if detalle:
         detalle = re.sub(r"\s+", " ", detalle).strip(" .")
+        detalle = normalizar_detalle_referencia(detalle)
     return cabeza, detalle or None, predicador
+
+
+def _dividir_etiqueta(cabeza: str) -> tuple[str, str | None]:
+    if re.match(r"(?:himno|doxolog)", sin_acentos(cabeza), re.IGNORECASE):
+        return cabeza, None
+    coincidencia = re.match(r"^(.+?)(?<!\d):\s*(.+)$", cabeza, re.DOTALL)
+    if not coincidencia:
+        return cabeza, None
+    return coincidencia.group(1).strip(), coincidencia.group(2).strip() or None
+
+
+def _ajustar_cabeza_y_detalle(cabeza: str, detalle: str | None) -> tuple[str, str | None]:
+    base = sin_acentos(cabeza).casefold()
+    texto = (detalle or "").strip()
+    bloque = f"{cabeza} {texto}".strip()
+
+    if "“" in cabeza and ("consagr" in base or base.startswith("texto para")):
+        cabeza = re.sub(r"\s*“.*$", "", cabeza).strip()
+
+    texto = re.sub(r"\s*Dirige:.*$", "", texto, flags=re.IGNORECASE).strip()
+    texto = re.sub(r"\s*CUMPLEA.*$", "", texto, flags=re.IGNORECASE).strip()
+
+    if "consagr" in base:
+        referencia = extraer_referencia_final(bloque) or extraer_referencia(texto)
+        return _titulo_texto_liturgico(cabeza), referencia
+
+    if base.startswith("bendicion"):
+        _, referencia = separar_cita_y_referencia(texto or bloque)
+        if referencia:
+            cabeza = "Bendición pastoral" if "pastoral" in base else "Bendición"
+            return cabeza, referencia
+
+    if base.startswith("lectura") and texto:
+        canon = normalizar_referencia(texto.strip())
+        if canon and canon == texto.strip():
+            return cabeza, canon
+
+    if texto and " · " not in texto:
+        canon = normalizar_referencia(texto.strip())
+        if canon and canon == texto.strip():
+            return cabeza, canon
+
+    return cabeza, texto or None
+
+
+def _titulo_texto_liturgico(cabeza: str) -> str:
+    if cabeza.casefold().startswith("texto para consagr"):
+        return "Texto para consagración"
+    if "confesion" in sin_acentos(cabeza).casefold():
+        return "Texto para confesión de pecados"
+    return cabeza
 
 
 def _normalizar_encabezado(texto: str) -> str:
@@ -201,6 +313,7 @@ def _normalizar_encabezado(texto: str) -> str:
     texto = re.sub(r"\s+:", ":", texto)
     texto = re.sub(r"(\d)\s+:", r"\1:", texto)
     texto = re.sub(r"“\s*", "“", texto)
+    texto = texto.replace("Coro SION", "Coro Sión").replace("Coro Sion", "Coro Sión")
     texto = texto.replace("Lectura Devocional", "Lectura devocional")
     texto = texto.replace("Lectura Bíblica", "Lectura bíblica")
     texto = texto.replace("Bendición Pastoral", "Bendición pastoral")
@@ -232,9 +345,11 @@ def _etiqueta(titulo: str) -> str:
         return "Estudio"
     if base.startswith("oracion"):
         return "Oración"
-    if "saludo" in base or base.startswith("avisos"):
+    if "saludo" in base or base.startswith("avisos") or "santa cena" in base:
         return "Comunidad"
-    if base.startswith("himno") or "llamamiento" in base:
+    if "momento" in base and "oracion" in base:
+        return "Oración"
+    if base.startswith("himno") or "llamamiento" in base or "alabanza" in base or base.startswith("participacion"):
         return "Adoración"
     return "Adoración"
 
@@ -248,7 +363,7 @@ def _predicacion(elementos: list[Elemento], predicador: str | None) -> tuple[str
             citado = re.search(r"“([^”]+)”", elemento.title)
             sermon = citado.group(1) if citado else elemento.title
         elif base.startswith("lectura biblica") and elemento.detail:
-            pasaje = elemento.detail
+            pasaje = normalizar_referencia(elemento.detail) or elemento.detail
         elif base == "texto de estudio" and elemento.detail and not pasaje:
             pasaje = elemento.detail
         elif base == "estudio" and elemento.detail and not sermon:
@@ -287,16 +402,20 @@ def _flores(columna: list[str]) -> Flores | None:
     if not resto:
         return None
     familia = resto[0]
-    nota = None
-    versiculo = None
-    referencia = None
     cuerpo = resto[1:]
-    if cuerpo and cuerpo[0].casefold().startswith("en "):
-        nota = cuerpo.pop(0)
-    if cuerpo and parece_referencia(cuerpo[-1]):
-        referencia = cuerpo.pop()
-    if cuerpo:
-        versiculo = " ".join(cuerpo).strip("“”")
+    referencia = None
+    if cuerpo and (parece_referencia(cuerpo[-1]) or extraer_referencia(cuerpo[-1])):
+        bruta = cuerpo.pop()
+        referencia = normalizar_referencia(bruta) or extraer_referencia(bruta) or bruta
+    notas: list[str] = []
+    versos: list[str] = []
+    for linea in cuerpo:
+        if linea[:1] in "\"“«" or versos:
+            versos.append(linea.strip("“”\"«»"))
+        else:
+            notas.append(linea)
+    nota = " ".join(notas).strip() or None
+    versiculo = " ".join(versos).strip("“”\"«»") or None
     return Flores(familia, nota, versiculo, referencia)
 
 
@@ -308,6 +427,8 @@ def _avisos(columna: list[str], fecha: date) -> tuple[list[Aviso], list[tuple[in
     viñetas: list[tuple[str, int]] = []
     for linea in columna:
         clave = sin_acentos(linea).upper()
+        if "LAS FLORES" in clave or clave.startswith("FUERON OFRENDADAS"):
+            break
         if clave.startswith("AVISOS"):
             seccion = "avisos"
             continue

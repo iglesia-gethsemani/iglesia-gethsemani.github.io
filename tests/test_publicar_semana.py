@@ -18,6 +18,8 @@ def _triptico() -> Path | None:
 
 TRIPTICO = _triptico()
 
+TRIPTICO_DIC = Path(__file__).resolve().parents[1] / "public/docs/boletin/boletin-2026-12-06.pdf"
+
 
 class TripticoTest(unittest.TestCase):
     @classmethod
@@ -191,6 +193,68 @@ class LetrasVespertinoTest(unittest.TestCase):
         )
         self.assertEqual(banner["services"]["2026-12-06-culto-vespertino"]["sermonTitle"], "Tema de la tarde")
         self.assertNotIn("escuela", json.dumps(banner["services"]))
+
+
+class TripticoDiciembreTest(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        if not TRIPTICO_DIC.exists():
+            raise unittest.SkipTest("No está el PDF del 6 de diciembre")
+        cls.boletin = leer_boletin(str(TRIPTICO_DIC))
+
+    def test_referencias_y_consagracion(self):
+        culto = next(orden for orden in self.boletin.ordenes if orden.time == "12:00")
+        self.assertEqual(culto.sermon_passage, "Malaquías 3:6-12")
+        lectura = next(e for e in culto.elements if e.title == "Lectura bíblica")
+        self.assertEqual(lectura.detail, "Malaquías 3:6-12")
+        consagracion = next(e for e in culto.elements if "consagración" in e.title.casefold())
+        self.assertEqual(consagracion.title, "Texto para consagración")
+        self.assertEqual(consagracion.detail, "2 Corintios 9:7")
+        confesion = next(e for e in culto.elements if "confesion" in sin_acentos(e.title).casefold())
+        self.assertEqual(confesion.detail, "Isaías 53:4-6")
+        titulos = [e.title for e in culto.elements]
+        self.assertIn("Santa Cena", titulos)
+        self.assertIn("Ofrenda de misericordia", titulos)
+        mensaje = next(e for e in culto.elements if e.title.startswith("Mensaje"))
+        self.assertEqual(mensaje.detail, "Pbro. Antonio Rodríguez Álvarez")
+
+    def test_escuela_separa_puntos_y_bendicion(self):
+        escuela = next(orden for orden in self.boletin.ordenes if orden.time == "10:30")
+        lectura = next(e for e in escuela.elements if e.title == "Lectura devocional")
+        self.assertEqual(lectura.detail, "Ezequiel 33:7-9")
+        self.assertTrue(any(e.title.startswith("Tiempo de alabanzas") for e in escuela.elements))
+        bendicion = next(e for e in escuela.elements if e.title == "Bendición")
+        self.assertEqual(bendicion.detail, "2 Pedro 3:18")
+        self.assertNotIn("creced", bendicion.detail or "")
+        self.assertEqual(escuela.director, "Ruben Marcelo Gregorio")
+        self.assertEqual(escuela.sermon_title, 'Clase 16 “Confrontación Bíblica”')
+
+    def test_vespertino_y_flores(self):
+        tarde = next(orden for orden in self.boletin.ordenes if orden.time == "18:00")
+        self.assertEqual(tarde.title, "Culto vespertino de adoración y estudio bíblico")
+        self.assertFalse(any(e.title.upper() == "ESTUDIO BÍBLICO" for e in tarde.elements))
+        saludos = next(e for e in tarde.elements if e.title.startswith("Saludos"))
+        self.assertIsNone(saludos.detail)
+        self.assertTrue(any(e.title == "Momentos de oración" for e in tarde.elements))
+        self.assertTrue(any(e.title.startswith("Tiempo de alabanzas") for e in tarde.elements))
+        mensaje = next(e for e in tarde.elements if e.title.startswith("Mensaje"))
+        self.assertEqual(mensaje.detail, "Pbro. Antonio Rodríguez Álvarez")
+        doxologia = next(e for e in tarde.elements if e.title.startswith("Doxología"))
+        self.assertIsNone(doxologia.detail)
+        self.assertEqual(tarde.director, "A.G. Efrén Haro Hernández")
+        self.assertTrue(all("cumplea" not in (e.detail or "").casefold() and "cumplea" not in e.title.casefold() for e in tarde.elements))
+        self.assertIsNotNone(self.boletin.flores)
+        self.assertEqual(self.boletin.flores.family, "Edith, Israel y Emilio Galicia")
+        self.assertIn("gracia", (self.boletin.flores.note or "").casefold())
+        self.assertIn("Jehová", self.boletin.flores.verse or "")
+        self.assertEqual(self.boletin.flores.reference, "Josué 24:15c")
+
+
+def sin_acentos(texto: str) -> str:
+    import unicodedata
+
+    normal = unicodedata.normalize("NFD", texto)
+    return "".join(c for c in normal if unicodedata.category(c) != "Mn")
 
 
 class CumpleanosTest(unittest.TestCase):

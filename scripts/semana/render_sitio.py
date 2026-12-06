@@ -15,6 +15,18 @@ from .modelos import Boletin, Cumpleanos, Orden
 ANCHO_SERMON = 1280
 
 
+def _valor_yaml(texto: str) -> str:
+    texto = texto.strip()
+    if len(texto) >= 2 and texto[0] == "'" and texto[-1] == "'":
+        texto = texto[1:-1].replace("''", "'").strip()
+        if len(texto) >= 2 and texto[0] == "'" and texto[-1] == "'":
+            return _valor_yaml(texto)
+        return texto
+    if len(texto) >= 2 and texto[0] == '"' and texto[-1] == '"':
+        return texto[1:-1].strip()
+    return texto
+
+
 def cumpleanos_vigentes(raiz: Path) -> Cumpleanos | None:
     carpeta = raiz / "src/content/announcements"
     if not carpeta.exists():
@@ -27,7 +39,7 @@ def cumpleanos_vigentes(raiz: Path) -> Cumpleanos | None:
         return None
     bloque = texto.split("birthdays:", 1)[1]
     mes = re.search(r"month:\s*(\S+)", bloque)
-    personas = [(int(dia), nombre.strip()) for dia, nombre in re.findall(r"-\s*day:\s*(\d+)\s*\n\s*name:\s*(.+)", bloque)]
+    personas = [(int(dia), _valor_yaml(nombre)) for dia, nombre in re.findall(r"-\s*day:\s*(\d+)\s*\n\s*name:\s*(.+)", bloque)]
     versiculo = re.search(r"verse:\s*(.+)", bloque)
     referencia = re.search(r"reference:\s*(.+)", bloque)
     if not mes or not personas:
@@ -35,8 +47,8 @@ def cumpleanos_vigentes(raiz: Path) -> Cumpleanos | None:
     return Cumpleanos(
         month=mes.group(1),
         people=personas,
-        verse=versiculo.group(1).strip() if versiculo else None,
-        reference=referencia.group(1).strip() if referencia else None,
+        verse=_valor_yaml(versiculo.group(1)) if versiculo else None,
+        reference=_valor_yaml(referencia.group(1)) if referencia else None,
     )
 
 

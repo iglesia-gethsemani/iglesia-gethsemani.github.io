@@ -114,14 +114,17 @@ export function parseBibleReference(text: string): ParsedBibleRef | null {
   const cleaned = text
     .replace(/^["“«]\s*/, '')
     .replace(/\s*["”»]\s*$/, '')
+    .replace(/(\d+)\s*:\s*(\d+)\s*:\s*(\d+)/g, '$1:$2-$3')
     .trim();
 
   // "… — Salmo 27:1" al final de un tema
-  const dashed = cleaned.match(/[—–-]\s*((?:\d\s*)?[A-Za-záéíóúüñÁÉÍÓÚÜÑ.]+\s+\d+(?::\d+(?:\s*-\s*\d+)?)?)\s*$/);
+  const dashed = cleaned.match(
+    /[—–-]\s*((?:\d\s*)?[A-Za-záéíóúüñÁÉÍÓÚÜÑ.]+\s+\d+(?::\d+(?:\s*-\s*\d+)?)?[a-z]?)\s*$/,
+  );
   const candidate = dashed?.[1] ?? cleaned;
 
   const match = candidate.match(
-    /^((?:\d\s*)?[A-Za-záéíóúüñÁÉÍÓÚÜÑ.]+(?:\s+[A-Za-záéíóúüñÁÉÍÓÚÜÑ.]+)?)\s+(\d+)(?:\s*:\s*(\d+)(?:\s*-\s*(\d+))?)?\s*$/u,
+    /^((?:\d\s*)?[A-Za-záéíóúüñÁÉÍÓÚÜÑ.]+(?:\s+[A-Za-záéíóúüñÁÉÍÓÚÜÑ.]+)?)\s+(\d+)(?:\s*:\s*(\d+)(?:\s*-\s*(\d+))?)?([a-z])?\s*$/u,
   );
   if (!match) return null;
 
@@ -131,11 +134,10 @@ export function parseBibleReference(text: string): ParsedBibleRef | null {
   const chapter = Number(match[2]);
   const verseStart = match[3] ? Number(match[3]) : undefined;
   const verseEnd = match[4] ? Number(match[4]) : verseStart;
-
   if (!Number.isFinite(chapter) || chapter < 1) return null;
 
   return {
-    reference: candidate.trim(),
+    reference: match[0].trim(),
     bookSlug,
     chapter,
     verseStart,
