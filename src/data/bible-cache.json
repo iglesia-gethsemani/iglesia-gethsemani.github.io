@@ -149,6 +149,56 @@
     "source": "RV1960",
     "provider": "bolls"
   },
+  "scripture-2-corintios-13-1-10": {
+    "id": "scripture-2-corintios-13-1-10",
+    "kind": "scripture",
+    "title": "2 Corintios 13:1-10",
+    "subtitle": "Reina-Valera 1960",
+    "verses": [
+      {
+        "number": 1,
+        "text": "Esta es la tercera vez que voy a vosotros. Por boca de dos o de tres testigos se decidirá todo asunto."
+      },
+      {
+        "number": 2,
+        "text": "He dicho antes, y ahora digo otra vez como si estuviera presente, y ahora ausente lo escribo a los que antes pecaron, y a todos los demás, que si voy otra vez, no seré indulgente;"
+      },
+      {
+        "number": 3,
+        "text": "pues buscáis una prueba de que habla Cristo en mí, el cual no es débil para con vosotros, sino que es poderoso en vosotros."
+      },
+      {
+        "number": 4,
+        "text": "Porque aunque fue crucificado en debilidad, vive por el poder de Dios. Pues también nosotros somos débiles en él, pero viviremos con él por el poder de Dios para con vosotros."
+      },
+      {
+        "number": 5,
+        "text": "Examinaos a vosotros mismos si estáis en la fe; probaos a vosotros mismos. ¿O no os conocéis a vosotros mismos, que Jesucristo está en vosotros, a menos que estéis reprobados?"
+      },
+      {
+        "number": 6,
+        "text": "Mas espero que conoceréis que nosotros no estamos reprobados."
+      },
+      {
+        "number": 7,
+        "text": "Y oramos a Dios que ninguna cosa mala hagáis; no para que nosotros aparezcamos aprobados, sino para que vosotros hagáis lo bueno, aunque nosotros seamos como reprobados."
+      },
+      {
+        "number": 8,
+        "text": "Porque nada podemos contra la verdad, sino por la verdad."
+      },
+      {
+        "number": 9,
+        "text": "Por lo cual nos gozamos de que seamos nosotros débiles, y que vosotros estéis fuertes; y aun oramos por vuestra perfección."
+      },
+      {
+        "number": 10,
+        "text": "Por esto os escribo estando ausente, para no usar de severidad cuando esté presente, conforme a la autoridad que el Señor me ha dado para edificación, y no para destrucción."
+      }
+    ],
+    "source": "RV1960",
+    "provider": "bolls"
+  },
   "scripture-2-corintios-9-7-7": {
     "id": "scripture-2-corintios-9-7-7",
     "kind": "scripture",
@@ -160,9 +210,8 @@
         "text": "Cada uno dé como propuso en su corazón: no con tristeza, ni por necesidad, porque Dios ama al dador alegre."
       }
     ],
-    "apiUrl": "https://api.midvash.com/v1/rvr1960/2-corintios/9/7",
     "source": "RV1960",
-    "externalUrl": "https://www.biblegateway.com/passage/?search=2%20Corintios%209%3A7&version=RVR1960"
+    "provider": "bolls"
   },
   "scripture-2-pedro-3-18-18": {
     "id": "scripture-2-pedro-3-18-18",
@@ -303,6 +352,140 @@
       {
         "number": 28,
         "text": "Habitaréis en la tierra que di a vuestros padres, y vosotros me seréis por pueblo, y yo seré a vosotros por Dios."
+      }
+    ],
+    "source": "RV1960",
+    "provider": "bolls"
+  },
+  "scripture-genesis-1-all-": {
+    "id": "scripture-genesis-1-all-",
+    "kind": "scripture",
+    "title": "Génesis 1",
+    "subtitle": "Reina-Valera 1960",
+    "verses": [
+      {
+        "number": 1,
+        "text": "En el principio creó Dios los cielos y la tierra."
+      },
+      {
+        "number": 2,
+        "text": "Y la tierra estaba desordenada y vacía, y las tinieblas estaban sobre la faz del abismo, y el Espíritu de Dios se movía sobre la faz de las aguas."
+      },
+      {
+        "number": 3,
+        "text": "Y dijo Dios: Sea la luz; y fue la luz."
+      },
+      {
+        "number": 4,
+        "text": "Y vio Dios que la luz era buena; y separó Dios la luz de las tinieblas."
+      },
+      {
+        "number": 5,
+        "text": "Y llamó Dios a la luz Día, y a las tinieblas llamó Noche. Y fue la tarde y la mañana un día."
+      },
+      {
+        "number": 6,
+        "text": "Luego dijo Dios: Haya expansión en medio de las aguas, y separe las aguas de las aguas."
+      },
+      {
+        "number": 7,
+        "text": "E hizo Dios la expansión, y separó las aguas que estaban debajo de la expansión, de las aguas que estaban sobre la expansión. Y fue así."
+      },
+      {
+        "number": 8,
+        "text": "Y llamó Dios a la expansión Cielos. Y fue la tarde y la mañana el día segundo."
+      },
+      {
+        "number": 9,
+        "text": "Dijo también Dios: Júntense las aguas que están debajo de los cielos en un lugar, y descúbrase lo seco. Y fue así."
+      },
+      {
+        "number": 10,
+        "text": "Y llamó Dios a lo seco Tierra, y a la reunión de las aguas llamó Mares. Y vio Dios que era bueno."
+      },
+      {
+        "number": 11,
+        "text": "Después dijo Dios: Produzca la tierra hierba verde, hierba que dé semilla; árbol de fruto que dé fruto según su género, que su semilla esté en él, sobre la tierra. Y fue así."
+      },
+      {
+        "number": 12,
+        "text": "Produjo, pues, la tierra hierba verde, hierba que da semilla según su naturaleza, y árbol que da fruto, cuya semilla está en él, según su género. Y vio Dios que era bueno."
+      },
+      {
+        "number": 13,
+        "text": "Y fue la tarde y la mañana el día tercero."
+      },
+      {
+        "number": 14,
+        "text": "Dijo luego Dios: Haya lumbreras en la expansión de los cielos para separar el día de la noche; y sirvan de señales para las estaciones, para días y años,"
+      },
+      {
+        "number": 15,
+        "text": "y sean por lumbreras en la expansión de los cielos para alumbrar sobre la tierra. Y fue así."
+      },
+      {
+        "number": 16,
+        "text": "E hizo Dios las dos grandes lumbreras; la lumbrera mayor para que señorease en el día, y la lumbrera menor para que señorease en la noche; hizo también las estrellas."
+      },
+      {
+        "number": 17,
+        "text": "Y las puso Dios en la expansión de los cielos para alumbrar sobre la tierra,"
+      },
+      {
+        "number": 18,
+        "text": "y para señorear en el día y en la noche, y para separar la luz de las tinieblas. Y vio Dios que era bueno."
+      },
+      {
+        "number": 19,
+        "text": "Y fue la tarde y la mañana el día cuarto."
+      },
+      {
+        "number": 20,
+        "text": "Dijo Dios: Produzcan las aguas seres vivientes, y aves que vuelen sobre la tierra, en la abierta expansión de los cielos."
+      },
+      {
+        "number": 21,
+        "text": "Y creó Dios los grandes monstruos marinos, y todo ser viviente que se mueve, que las aguas produjeron según su género, y toda ave alada según su especie. Y vio Dios que era bueno."
+      },
+      {
+        "number": 22,
+        "text": "Y Dios los bendijo, diciendo: Fructificad y multiplicaos, y llenad las aguas en los mares, y multiplíquense las aves en la tierra."
+      },
+      {
+        "number": 23,
+        "text": "Y fue la tarde y la mañana el día quinto."
+      },
+      {
+        "number": 24,
+        "text": "Luego dijo Dios: Produzca la tierra seres vivientes según su género, bestias y serpientes y animales de la tierra según su especie. Y fue así."
+      },
+      {
+        "number": 25,
+        "text": "E hizo Dios animales de la tierra según su género, y ganado según su género, y todo animal que se arrastra sobre la tierra según su especie. Y vio Dios que era bueno."
+      },
+      {
+        "number": 26,
+        "text": "Entonces dijo Dios: Hagamos al hombre a nuestra imagen, conforme a nuestra semejanza; y señoree en los peces del mar, en las aves de los cielos, en las bestias, en toda la tierra, y en todo animal que se arrastra sobre la tierra."
+      },
+      {
+        "number": 27,
+        "text": "Y creó Dios al hombre a su imagen, a imagen de Dios lo creó; varón y hembra los creó."
+      },
+      {
+        "number": 28,
+        "text": "Y los bendijo Dios, y les dijo: Fructificad y multiplicaos; llenad la tierra, y sojuzgadla, y señoread en los peces del mar, en las aves de los cielos, y en todas las bestias que se mueven sobre la tierra."
+      },
+      {
+        "number": 29,
+        "text": "Y dijo Dios: He aquí que os he dado toda planta que da semilla, que está sobre toda la tierra, y todo árbol en que hay fruto y que da semilla; os serán para comer."
+      },
+      {
+        "number": 30,
+        "text": "Y a toda bestia de la tierra, y a todas las aves de los cielos, y a todo lo que se arrastra sobre la tierra, en que hay vida, toda planta verde les será para comer. Y fue así."
+      },
+      {
+        "number": 31,
+        "text": "Y vio Dios todo lo que había hecho, y he aquí que era bueno en gran manera. Y fue la tarde y la mañana el día sexto."
       }
     ],
     "source": "RV1960",
@@ -490,6 +673,66 @@
     "source": "RV1960",
     "externalUrl": "https://www.biblegateway.com/passage/?search=G%C3%A9nesis%2031%3A1-16&version=RVR1960"
   },
+  "scripture-isaias-53-4-6": {
+    "id": "scripture-isaias-53-4-6",
+    "kind": "scripture",
+    "title": "Isaías 53:4-6",
+    "subtitle": "Reina-Valera 1960",
+    "verses": [
+      {
+        "number": 4,
+        "text": "Ciertamente llevó él nuestras enfermedades, y sufrió nuestros dolores; y nosotros le tuvimos por azotado, por herido de Dios y abatido."
+      },
+      {
+        "number": 5,
+        "text": "Mas él herido fue por nuestras rebeliones, molido por nuestros pecados; el castigo de nuestra paz fue sobre él, y por su llaga fuimos nosotros curados."
+      },
+      {
+        "number": 6,
+        "text": "Todos nosotros nos descarriamos como ovejas, cada cual se apartó por su camino; mas Jehová cargó en él el pecado de todos nosotros."
+      }
+    ],
+    "source": "RV1960",
+    "provider": "bolls"
+  },
+  "scripture-isaias-55-1-7": {
+    "id": "scripture-isaias-55-1-7",
+    "kind": "scripture",
+    "title": "Isaías 55:1-7",
+    "subtitle": "Reina-Valera 1960",
+    "verses": [
+      {
+        "number": 1,
+        "text": "A todos los sedientos: Venid a las aguas; y los que no tienen dinero, venid, comprad y comed. Venid, comprad sin dinero y sin precio, vino y leche."
+      },
+      {
+        "number": 2,
+        "text": "¿Por qué gastáis el dinero en lo que no es pan, y vuestro trabajo en lo que no sacia? Oídme atentamente, y comed del bien, y se deleitará vuestra alma con grosura."
+      },
+      {
+        "number": 3,
+        "text": "Inclinad vuestro oído, y venid a mí; oíd, y vivirá vuestra alma; y haré con vosotros pacto eterno, las misericordias firmes a David."
+      },
+      {
+        "number": 4,
+        "text": "He aquí que yo lo di por testigo a los pueblos, por jefe y por maestro a las naciones."
+      },
+      {
+        "number": 5,
+        "text": "He aquí, llamarás a gente que no conociste, y gentes que no te conocieron correrán a ti, por causa de Jehová tu Dios, y del Santo de Israel que te ha honrado."
+      },
+      {
+        "number": 6,
+        "text": "Buscad a Jehová mientras puede ser hallado, llamadle en tanto que está cercano."
+      },
+      {
+        "number": 7,
+        "text": "Deje el impío su camino, y el hombre inicuo sus pensamientos, y vuélvase a Jehová, el cual tendrá de él misericordia, y al Dios nuestro, el cual será amplio en perdonar."
+      }
+    ],
+    "source": "RV1960",
+    "provider": "bolls"
+  },
   "scripture-levitico-19-1-2": {
     "id": "scripture-levitico-19-1-2",
     "kind": "scripture",
@@ -508,6 +751,72 @@
     "apiUrl": "https://api.midvash.com/v1/rvr1960/levitico/19/1-2",
     "source": "RV1960",
     "externalUrl": "https://www.biblegateway.com/passage/?search=Lev%C3%ADtico%2019%3A1-2&version=RVR1960"
+  },
+  "scripture-malaquias-1-all-": {
+    "id": "scripture-malaquias-1-all-",
+    "kind": "scripture",
+    "title": "Malaquías 1",
+    "subtitle": "Reina-Valera 1960",
+    "verses": [
+      {
+        "number": 1,
+        "text": "Profecía de la palabra de Jehová contra Israel, por medio de Malaquías."
+      },
+      {
+        "number": 2,
+        "text": "Yo os he amado, dice Jehová; y dijisteis: ¿En qué nos amaste? ¿No era Esaú hermano de Jacob? dice Jehová. Y amé a Jacob,"
+      },
+      {
+        "number": 3,
+        "text": "y a Esaú aborrecí, y convertí sus montes en desolación, y abandoné su heredad para los chacales del desierto."
+      },
+      {
+        "number": 4,
+        "text": "Cuando Edom dijere: Nos hemos empobrecido, pero volveremos a edificar lo arruinado; así ha dicho Jehová de los ejércitos: Ellos edificarán, y yo destruiré; y les llamarán territorio de impiedad, y pueblo contra el cual Jehová está indignado para siempre."
+      },
+      {
+        "number": 5,
+        "text": "Y vuestros ojos lo verán, y diréis: Sea Jehová engrandecido más allá de los límites de Israel."
+      },
+      {
+        "number": 6,
+        "text": "El hijo honra al padre, y el siervo a su señor. Si, pues, soy yo padre, ¿dónde está mi honra? y si soy señor, ¿dónde está mi temor? dice Jehová de los ejércitos a vosotros, oh sacerdotes, que menospreciáis mi nombre. Y decís: ¿En qué hemos menospreciado tu nombre?"
+      },
+      {
+        "number": 7,
+        "text": "En que ofrecéis sobre mi altar pan inmundo. Y dijisteis: ¿En qué te hemos deshonrado? En que pensáis que la mesa de Jehová es despreciable."
+      },
+      {
+        "number": 8,
+        "text": "Y cuando ofrecéis el animal ciego para el sacrificio, ¿no es malo? Asimismo cuando ofrecéis el cojo o el enfermo, ¿no es malo? Preséntalo, pues, a tu príncipe; ¿acaso se agradará de ti, o le serás acepto? dice Jehová de los ejércitos."
+      },
+      {
+        "number": 9,
+        "text": "Ahora, pues, orad por el favor de Dios, para que tenga piedad de nosotros. Pero ¿cómo podéis agradarle, si hacéis estas cosas? dice Jehová de los ejércitos."
+      },
+      {
+        "number": 10,
+        "text": "¿Quién también hay de vosotros que cierre las puertas o alumbre mi altar de balde? Yo no tengo complacencia en vosotros, dice Jehová de los ejércitos, ni de vuestra mano aceptaré ofrenda."
+      },
+      {
+        "number": 11,
+        "text": "Porque desde donde el sol nace hasta donde se pone, es grande mi nombre entre las naciones; y en todo lugar se ofrece a mi nombre incienso y ofrenda limpia, porque grande es mi nombre entre las naciones, dice Jehová de los ejércitos."
+      },
+      {
+        "number": 12,
+        "text": "Y vosotros lo habéis profanado cuando decís: Inmunda es la mesa de Jehová, y cuando decís que su alimento es despreciable."
+      },
+      {
+        "number": 13,
+        "text": "Habéis además dicho: ¡Oh, qué fastidio es esto! y me despreciáis, dice Jehová de los ejércitos; y trajisteis lo hurtado, o cojo, o enfermo, y presentasteis ofrenda. ¿Aceptaré yo eso de vuestra mano? dice Jehová."
+      },
+      {
+        "number": 14,
+        "text": "Maldito el que engaña, el que teniendo machos en su rebaño, promete, y sacrifica a Jehová lo dañado. Porque yo soy Gran Rey, dice Jehová de los ejércitos, y mi nombre es temible entre las naciones."
+      }
+    ],
+    "source": "RV1960",
+    "provider": "bolls"
   },
   "scripture-malaquias-2-10-16": {
     "id": "scripture-malaquias-2-10-16",
@@ -542,6 +851,170 @@
       {
         "number": 16,
         "text": "Porque Jehová Dios de Israel ha dicho que él aborrece el repudio, y al que cubre de iniquidad su vestido, dijo Jehová de los ejércitos. Guardaos, pues, en vuestro espíritu, y no seáis desleales."
+      }
+    ],
+    "source": "RV1960",
+    "provider": "bolls"
+  },
+  "scripture-malaquias-3-1-5": {
+    "id": "scripture-malaquias-3-1-5",
+    "kind": "scripture",
+    "title": "Malaquías 3:1-5",
+    "subtitle": "Reina-Valera 1960",
+    "verses": [
+      {
+        "number": 1,
+        "text": "He aquí, yo envío mi mensajero, el cual preparará el camino delante de mí; y vendrá súbitamente a su templo el Señor a quien vosotros buscáis, y el ángel del pacto, a quien deseáis vosotros. He aquí viene, ha dicho Jehová de los ejércitos."
+      },
+      {
+        "number": 2,
+        "text": "¿Y quién podrá soportar el tiempo de su venida? ¿o quién podrá estar en pie cuando él se manifieste? Porque él es como fuego purificador, y como jabón de lavadores."
+      },
+      {
+        "number": 3,
+        "text": "Y se sentará para afinar y limpiar la plata; porque limpiará a los hijos de Leví, los afinará como a oro y como a plata, y traerán a Jehová ofrenda en justicia."
+      },
+      {
+        "number": 4,
+        "text": "Y será grata a Jehová la ofrenda de Judá y de Jerusalén, como en los días pasados, y como en los años antiguos."
+      },
+      {
+        "number": 5,
+        "text": "Y vendré a vosotros para juicio; y seré pronto testigo contra los hechiceros y adúlteros, contra los que juran mentira, y los que defraudan en su salario al jornalero, a la viuda y al huérfano, y los que hacen injusticia al extranjero, no teniendo temor de mí, dice Jehová de los ejércitos."
+      }
+    ],
+    "source": "RV1960",
+    "provider": "bolls"
+  },
+  "scripture-malaquias-3-6-12": {
+    "id": "scripture-malaquias-3-6-12",
+    "kind": "scripture",
+    "title": "Malaquías 3:6-12",
+    "subtitle": "Reina-Valera 1960",
+    "verses": [
+      {
+        "number": 6,
+        "text": "Porque yo Jehová no cambio; por esto, hijos de Jacob, no habéis sido consumidos."
+      },
+      {
+        "number": 7,
+        "text": "Desde los días de vuestros padres os habéis apartado de mis leyes, y no las guardasteis. Volveos a mí, y yo me volveré a vosotros, ha dicho Jehová de los ejércitos. Mas dijisteis: ¿En qué hemos de volvernos?"
+      },
+      {
+        "number": 8,
+        "text": "¿Robará el hombre a Dios? Pues vosotros me habéis robado. Y dijisteis: ¿En qué te hemos robado? En vuestros diezmos y ofrendas."
+      },
+      {
+        "number": 9,
+        "text": "Malditos sois con maldición, porque vosotros, la nación toda, me habéis robado."
+      },
+      {
+        "number": 10,
+        "text": "Traed todos los diezmos al alfolí y haya alimento en mi casa; y probadme ahora en esto, dice Jehová de los ejércitos, si no os abriré las ventanas de los cielos, y derramaré sobre vosotros bendición hasta que sobreabunde."
+      },
+      {
+        "number": 11,
+        "text": "Reprenderé también por vosotros al devorador, y no os destruirá el fruto de la tierra, ni vuestra vid en el campo será estéril, dice Jehová de los ejércitos."
+      },
+      {
+        "number": 12,
+        "text": "Y todas las naciones os dirán bienaventurados; porque seréis tierra deseable, dice Jehová de los ejércitos."
+      }
+    ],
+    "source": "RV1960",
+    "provider": "bolls"
+  },
+  "scripture-malaquias-3-6-6": {
+    "id": "scripture-malaquias-3-6-6",
+    "kind": "scripture",
+    "title": "Malaquías 3:6",
+    "subtitle": "Reina-Valera 1960",
+    "verses": [
+      {
+        "number": 6,
+        "text": "Porque yo Jehová no cambio; por esto, hijos de Jacob, no habéis sido consumidos."
+      }
+    ],
+    "source": "RV1960",
+    "provider": "bolls"
+  },
+  "scripture-malaquias-3-all-": {
+    "id": "scripture-malaquias-3-all-",
+    "kind": "scripture",
+    "title": "Malaquías 3",
+    "subtitle": "Reina-Valera 1960",
+    "verses": [
+      {
+        "number": 1,
+        "text": "He aquí, yo envío mi mensajero, el cual preparará el camino delante de mí; y vendrá súbitamente a su templo el Señor a quien vosotros buscáis, y el ángel del pacto, a quien deseáis vosotros. He aquí viene, ha dicho Jehová de los ejércitos."
+      },
+      {
+        "number": 2,
+        "text": "¿Y quién podrá soportar el tiempo de su venida? ¿o quién podrá estar en pie cuando él se manifieste? Porque él es como fuego purificador, y como jabón de lavadores."
+      },
+      {
+        "number": 3,
+        "text": "Y se sentará para afinar y limpiar la plata; porque limpiará a los hijos de Leví, los afinará como a oro y como a plata, y traerán a Jehová ofrenda en justicia."
+      },
+      {
+        "number": 4,
+        "text": "Y será grata a Jehová la ofrenda de Judá y de Jerusalén, como en los días pasados, y como en los años antiguos."
+      },
+      {
+        "number": 5,
+        "text": "Y vendré a vosotros para juicio; y seré pronto testigo contra los hechiceros y adúlteros, contra los que juran mentira, y los que defraudan en su salario al jornalero, a la viuda y al huérfano, y los que hacen injusticia al extranjero, no teniendo temor de mí, dice Jehová de los ejércitos."
+      },
+      {
+        "number": 6,
+        "text": "Porque yo Jehová no cambio; por esto, hijos de Jacob, no habéis sido consumidos."
+      },
+      {
+        "number": 7,
+        "text": "Desde los días de vuestros padres os habéis apartado de mis leyes, y no las guardasteis. Volveos a mí, y yo me volveré a vosotros, ha dicho Jehová de los ejércitos. Mas dijisteis: ¿En qué hemos de volvernos?"
+      },
+      {
+        "number": 8,
+        "text": "¿Robará el hombre a Dios? Pues vosotros me habéis robado. Y dijisteis: ¿En qué te hemos robado? En vuestros diezmos y ofrendas."
+      },
+      {
+        "number": 9,
+        "text": "Malditos sois con maldición, porque vosotros, la nación toda, me habéis robado."
+      },
+      {
+        "number": 10,
+        "text": "Traed todos los diezmos al alfolí y haya alimento en mi casa; y probadme ahora en esto, dice Jehová de los ejércitos, si no os abriré las ventanas de los cielos, y derramaré sobre vosotros bendición hasta que sobreabunde."
+      },
+      {
+        "number": 11,
+        "text": "Reprenderé también por vosotros al devorador, y no os destruirá el fruto de la tierra, ni vuestra vid en el campo será estéril, dice Jehová de los ejércitos."
+      },
+      {
+        "number": 12,
+        "text": "Y todas las naciones os dirán bienaventurados; porque seréis tierra deseable, dice Jehová de los ejércitos."
+      },
+      {
+        "number": 13,
+        "text": "Vuestras palabras contra mí han sido violentas, dice Jehová. Y dijisteis: ¿Qué hemos hablado contra ti?"
+      },
+      {
+        "number": 14,
+        "text": "Habéis dicho: Por demás es servir a Dios. ¿Qué aprovecha que guardemos su ley, y que andemos afligidos en presencia de Jehová de los ejércitos?"
+      },
+      {
+        "number": 15,
+        "text": "Decimos, pues, ahora: Bienaventurados son los soberbios, y los que hacen impiedad no sólo son prosperados, sino que tentaron a Dios y escaparon."
+      },
+      {
+        "number": 16,
+        "text": "Entonces los que temían a Jehová hablaron cada uno a su compañero; y Jehová escuchó y oyó, y fue escrito libro de memoria delante de él para los que temen a Jehová, y para los que piensan en su nombre."
+      },
+      {
+        "number": 17,
+        "text": "Y serán para mí especial tesoro, ha dicho Jehová de los ejércitos, en el día en que yo actúe; y los perdonaré, como el hombre que perdona a su hijo que le sirve."
+      },
+      {
+        "number": 18,
+        "text": "Entonces os volveréis, y discerniréis la diferencia entre el justo y el malo, entre el que sirve a Dios y el que no le sirve."
       }
     ],
     "source": "RV1960",
@@ -605,6 +1078,102 @@
     "apiUrl": "https://api.midvash.com/v1/rvr1960/romanos/8/28-39",
     "source": "RV1960",
     "externalUrl": "https://www.biblegateway.com/passage/?search=Romanos%208%3A28-39&version=RVR1960"
+  },
+  "scripture-salmos-1-all-": {
+    "id": "scripture-salmos-1-all-",
+    "kind": "scripture",
+    "title": "Salmo 1",
+    "subtitle": "Reina-Valera 1960",
+    "verses": [
+      {
+        "number": 1,
+        "text": "Bienaventurado el varón que no anduvo en consejo de malos, Ni estuvo en camino de pecadores, Ni en silla de escarnecedores se ha sentado;"
+      },
+      {
+        "number": 2,
+        "text": "Sino que en la ley de Jehová está su delicia, Y en su ley medita de día y de noche."
+      },
+      {
+        "number": 3,
+        "text": "Será como árbol plantado junto a corrientes de aguas, Que da su fruto en su tiempo, Y su hoja no cae; Y todo lo que hace, prosperará."
+      },
+      {
+        "number": 4,
+        "text": "No así los malos, Que son como el tamo que arrebata el viento."
+      },
+      {
+        "number": 5,
+        "text": "Por tanto, no se levantarán los malos en el juicio, Ni los pecadores en la congregación de los justos."
+      },
+      {
+        "number": 6,
+        "text": "Porque Jehová conoce el camino de los justos; Mas la senda de los malos perecerá."
+      }
+    ],
+    "source": "RV1960",
+    "provider": "bolls"
+  },
+  "scripture-salmos-103-1-13": {
+    "id": "scripture-salmos-103-1-13",
+    "kind": "scripture",
+    "title": "Salmo 103:1-13",
+    "subtitle": "Reina-Valera 1960",
+    "verses": [
+      {
+        "number": 1,
+        "text": "Bendice, alma mía, a Jehová, Y bendiga todo mi ser su santo nombre."
+      },
+      {
+        "number": 2,
+        "text": "Bendice, alma mía, a Jehová, Y no olvides ninguno de sus beneficios."
+      },
+      {
+        "number": 3,
+        "text": "El es quien perdona todas tus iniquidades, El que sana todas tus dolencias;"
+      },
+      {
+        "number": 4,
+        "text": "El que rescata del hoyo tu vida, El que te corona de favores y misericordias;"
+      },
+      {
+        "number": 5,
+        "text": "El que sacia de bien tu boca De modo que te rejuvenezcas como el águila."
+      },
+      {
+        "number": 6,
+        "text": "Jehová es el que hace justicia Y derecho a todos los que padecen violencia."
+      },
+      {
+        "number": 7,
+        "text": "Sus caminos notificó a Moisés, Y a los hijos de Israel sus obras."
+      },
+      {
+        "number": 8,
+        "text": "Misericordioso y clemente es Jehová; Lento para la ira, y grande en misericordia."
+      },
+      {
+        "number": 9,
+        "text": "No contenderá para siempre, Ni para siempre guardará el enojo."
+      },
+      {
+        "number": 10,
+        "text": "No ha hecho con nosotros conforme a nuestras iniquidades, Ni nos ha pagado conforme a nuestros pecados."
+      },
+      {
+        "number": 11,
+        "text": "Porque como la altura de los cielos sobre la tierra, Engrandeció su misericordia sobre los que le temen."
+      },
+      {
+        "number": 12,
+        "text": "Cuanto está lejos el oriente del occidente, Hizo alejar de nosotros nuestras rebeliones."
+      },
+      {
+        "number": 13,
+        "text": "Como el padre se compadece de los hijos, Se compadece Jehová de los que le temen."
+      }
+    ],
+    "source": "RV1960",
+    "provider": "bolls"
   },
   "scripture-salmos-116-12-13": {
     "id": "scripture-salmos-116-12-13",
@@ -774,6 +1343,64 @@
     "apiUrl": "https://api.midvash.com/v1/rvr1960/salmos/24",
     "source": "RV1960",
     "externalUrl": "https://www.biblegateway.com/passage/?search=Salmo%2024&version=RVR1960"
+  },
+  "scripture-salmos-26-all-": {
+    "id": "scripture-salmos-26-all-",
+    "kind": "scripture",
+    "title": "Salmo 26",
+    "subtitle": "Reina-Valera 1960",
+    "verses": [
+      {
+        "number": 1,
+        "text": "Júzgame, oh Jehová, porque yo en mi integridad he andado; He confiado asimismo en Jehová sin titubear."
+      },
+      {
+        "number": 2,
+        "text": "Escudríñame, oh Jehová, y pruébame; Examina mis íntimos pensamientos y mi corazón."
+      },
+      {
+        "number": 3,
+        "text": "Porque tu misericordia está delante de mis ojos, Y ando en tu verdad."
+      },
+      {
+        "number": 4,
+        "text": "No me he sentado con hombres hipócritas, Ni entré con los que andan simuladamente."
+      },
+      {
+        "number": 5,
+        "text": "Aborrecí la reunión de los malignos, Y con los impíos nunca me senté."
+      },
+      {
+        "number": 6,
+        "text": "Lavaré en inocencia mis manos, Y así andaré alrededor de tu altar, oh Jehová,"
+      },
+      {
+        "number": 7,
+        "text": "Para exclamar con voz de acción de gracias, Y para contar todas tus maravillas."
+      },
+      {
+        "number": 8,
+        "text": "Jehová, la habitación de tu casa he amado, Y el lugar de la morada de tu gloria."
+      },
+      {
+        "number": 9,
+        "text": "No arrebates con los pecadores mi alma, Ni mi vida con hombres sanguinarios,"
+      },
+      {
+        "number": 10,
+        "text": "En cuyas manos está el mal, Y su diestra está llena de sobornos."
+      },
+      {
+        "number": 11,
+        "text": "Mas yo andaré en mi integridad; Redímeme, y ten misericordia de mí."
+      },
+      {
+        "number": 12,
+        "text": "Mi pie ha estado en rectitud; En las congregaciones bendeciré a Jehová."
+      }
+    ],
+    "source": "RV1960",
+    "provider": "bolls"
   },
   "scripture-salmos-66-9-20": {
     "id": "scripture-salmos-66-9-20",
