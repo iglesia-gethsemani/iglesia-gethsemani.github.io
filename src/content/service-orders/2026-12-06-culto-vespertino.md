@@ -1,5 +1,5 @@
 ---
-title: 'Culto vespertino de adoración y'
+title: 'Culto vespertino de adoración y estudio bíblico'
 date: 2026-12-06T18:00:00-06:00
 time: '18:00'
 location: Templo Gethsemaní
@@ -8,8 +8,6 @@ sermonPassage: 'Génesis 28:10-22'
 preacher: 'Pbro. Antonio Rodríguez Álvarez'
 published: true
 elements:
-  - label: 'Estudio'
-    title: 'ESTUDIO BÍBLICO'
   - label: 'Preparación'
     title: 'Preludio'
   - label: 'Oración'
@@ -21,12 +19,16 @@ elements:
     detail: 'Mateo 7:13-14'
   - label: 'Comunidad'
     title: 'Saludos, bienvenida y oración pastoral'
-    detail: '· Momentos de oración · Tiempo de alabanzas (3 himnos a elegir)'
+  - label: 'Oración'
+    title: 'Momentos de oración'
+  - label: 'Adoración'
+    title: 'Tiempo de alabanzas (3 himnos a elegir)'
   - label: 'Palabra'
     title: 'Lectura bíblica'
     detail: 'Génesis 28:10-22'
   - label: 'Palabra'
     title: 'Mensaje “Dos caminos, dos destinos”'
+    detail: 'Pbro. Antonio Rodríguez Álvarez'
   - label: 'Adoración'
     title: 'Himno No. 442 “Lo nuestro tuyo es”'
   - label: 'Comunidad'
@@ -35,5 +37,6 @@ elements:
     title: 'Bendición pastoral'
   - label: 'Envío'
     title: 'Doxología No. 450 “Dios te bendiga”'
-    detail: 'Dirige: A.G. Efrén Haro Hernández CUMPLEAÑOS DE LA SEMANA · Miércoles 2 Bibiana Concepción Hernández Mendoza · Miércoles 9 David De León Amador · Miércoles 9 Ethan David De León Olivarez · Miércoles 9 Leonor Martínez Rivas · Viernes 11 Ismael Galicia Lozada y Sra. · Viernes 11 Katherine Joanna Rodea Rodríguez'
+  - label: 'Dirección'
+    title: 'A.G. Efrén Haro Hernández'
 ---
