@@ -1,8 +1,26 @@
 {
-  "slug": "2026-11-29-culto-12",
-  "director": "A.G. Israel Galicia Reyes",
+  "slug": "2026-12-06-culto-12",
+  "director": "",
   "preacher": "Pbro. Antonio Rodríguez Álvarez",
-  "sermonTitle": "Una iglesia bajo el examen de Dios",
-  "sermonPassage": "Malaquías 3:1-5",
-  "waitingTitle": "El culto comenzará en breve"
+  "sermonTitle": "La gracia y el llamado de Dios",
+  "sermonPassage": "Malaquias 3:6:12",
+  "waitingTitle": "El culto comenzará en breve",
+  "services": {
+    "2026-12-06-culto-12": {
+      "slug": "2026-12-06-culto-12",
+      "director": "",
+      "preacher": "Pbro. Antonio Rodríguez Álvarez",
+      "sermonTitle": "La gracia y el llamado de Dios",
+      "sermonPassage": "Malaquias 3:6:12",
+      "waitingTitle": "El culto comenzará en breve"
+    },
+    "2026-12-06-culto-vespertino": {
+      "slug": "2026-12-06-culto-vespertino",
+      "director": "",
+      "preacher": "Pbro. Antonio Rodríguez Álvarez",
+      "sermonTitle": "Dos caminos, dos destinos",
+      "sermonPassage": "Génesis 28:10-22",
+      "waitingTitle": "El culto comenzará en breve"
+    }
+  }
 }
