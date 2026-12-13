@@ -1,0 +1,37 @@
+---
+title: 'Escuela Dominical Superior “Antioquía”'
+date: 2026-12-13T10:30:00-06:00
+time: '10:30'
+location: Templo Gethsemaní
+theme: 'Guerra de palabras'
+sermonTitle: 'Clase 17 “La misión de Dios”'
+sermonPassage: '2 Corintios 5:17-21'
+preacher: 'Hna. Gladis Hernández Solís'
+published: true
+elements:
+  - label: 'Adoración'
+    title: 'Llamamiento a la adoración'
+    detail: 'Salmo 116'
+  - label: 'Oración'
+    title: 'Oración de ofrecimiento'
+  - label: 'Adoración'
+    title: 'Himno No. 112 “Suenen dulces himnos”'
+  - label: 'Palabra'
+    title: 'Lectura devocional'
+    detail: 'Isaías 1:16-20'
+  - label: 'Adoración'
+    title: '(1 himno a escoger)'
+  - label: 'Estudio'
+    title: 'Texto de estudio'
+    detail: '2 Corintios 5:17-21'
+  - label: 'Estudio'
+    title: 'Estudio'
+    detail: 'Clase 17 “La misión de Dios” · Hna. Gladis Hernández Solís'
+  - label: 'Comunidad'
+    title: 'Avisos'
+  - label: 'Envío'
+    title: 'Bendición'
+    detail: '2 Pedro 3:18'
+  - label: 'Dirección'
+    title: 'Diácono Roberto Gómez Valdez'
+---
