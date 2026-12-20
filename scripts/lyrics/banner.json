@@ -1,25 +1,25 @@
 {
-  "slug": "2026-12-13-culto-12",
-  "director": "A.G. Enrique Jiménez Monzalvo",
+  "slug": "2026-12-20-culto-12",
+  "director": "A.G. Hazael Cordova Ruiz",
   "preacher": "Pbro. Antonio Rodríguez Álvarez",
-  "sermonTitle": "Ha nacido el Sol de Justicia",
-  "sermonPassage": "Malaquías 4",
+  "sermonTitle": "El Rey buscado y adorado",
+  "sermonPassage": "Mateo 2:1-12",
   "waitingTitle": "El culto comenzará en breve",
   "services": {
-    "2026-12-13-culto-12": {
-      "slug": "2026-12-13-culto-12",
-      "director": "A.G. Enrique Jiménez Monzalvo",
+    "2026-12-20-culto-12": {
+      "slug": "2026-12-20-culto-12",
+      "director": "A.G. Hazael Cordova Ruiz",
       "preacher": "Pbro. Antonio Rodríguez Álvarez",
-      "sermonTitle": "Ha nacido el Sol de Justicia",
-      "sermonPassage": "Malaquías 4",
+      "sermonTitle": "El Rey buscado y adorado",
+      "sermonPassage": "Mateo 2:1-12",
       "waitingTitle": "El culto comenzará en breve"
     },
-    "2026-12-13-culto-vespertino": {
-      "slug": "2026-12-13-culto-vespertino",
-      "director": "A.G. Enrique Jiménez Monzalvo",
+    "2026-12-20-culto-vespertino": {
+      "slug": "2026-12-20-culto-vespertino",
+      "director": "A.G. Hazael Cordova Ruiz",
       "preacher": "Pbro. Antonio Rodríguez Álvarez",
-      "sermonTitle": "Otro camino, otro destino",
-      "sermonPassage": "Mateo 7:13-14",
+      "sermonTitle": "Cristo, la alegría de la navidad",
+      "sermonPassage": "1 Juan 1:1-4",
       "waitingTitle": "El culto comenzará en breve"
     }
   }

@@ -1,0 +1,37 @@
+---
+title: 'Escuela Dominical Superior “Antioquía”'
+date: 2026-12-20T10:30:00-06:00
+time: '10:30'
+location: Templo Gethsemaní
+theme: 'Guerra de palabras'
+sermonTitle: 'Clase 18 “Gran Comisión”'
+sermonPassage: 'Mateo 28:16-20'
+preacher: 'Hna. Gladis Hernández Solís'
+published: true
+elements:
+  - label: 'Adoración'
+    title: 'Llamamiento a la adoración'
+    detail: 'Salmo 105:1-5'
+  - label: 'Oración'
+    title: 'Oración de ofrecimiento'
+  - label: 'Adoración'
+    title: 'Himno No. 127 “Oíd un son en alta esfera”'
+  - label: 'Palabra'
+    title: 'Lectura devocional'
+    detail: 'Juan 20:21-23'
+  - label: 'Adoración'
+    title: 'Himno No. 136 “Ve, di en las montañas”'
+  - label: 'Estudio'
+    title: 'Texto de estudio'
+    detail: 'Mateo 28:16-20'
+  - label: 'Estudio'
+    title: 'Estudio'
+    detail: 'Clase 18 “Gran Comisión” · Hna. Gladis Hernández Solís'
+  - label: 'Comunidad'
+    title: 'Avisos'
+  - label: 'Envío'
+    title: 'Bendición'
+    detail: '2 Pedro 3:18'
+  - label: 'Dirección'
+    title: 'Rubén Marcelo Gregorio'
+---
