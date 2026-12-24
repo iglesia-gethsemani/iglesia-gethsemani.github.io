@@ -52,6 +52,11 @@ function orderTabLabel(title: string, time: string): string {
 const currentDateLabel = currentOrders[0]
   ? dateFormatter.format(currentOrders[0].data.date)
   : null;
+const currentIsSunday =
+  currentOrders[0] != null &&
+  new Intl.DateTimeFormat('en-US', { timeZone: 'America/Mexico_City', weekday: 'short' }).format(
+    currentOrders[0].data.date,
+  ) === 'Sun';
 const ogDescription = currentDateLabel
   ? `Orden del culto dominical del ${currentDateLabel}. Lecturas, himnos y oraciones de la Iglesia Presbiteriana Reformada Gethsemaní.`
   : 'Consulta el orden del culto dominical de la Iglesia Presbiteriana Reformada Gethsemaní.';
@@ -73,10 +78,10 @@ const ogDescription = currentDateLabel
   <header class="page-hero">
     <div>
       <p class="eyebrow">Adoremos juntos</p>
-      <h1>Orden del<br /><em>culto dominical.</em></h1>
+      <h1>Orden del<br /><em>{currentIsSunday ? 'culto dominical.' : 'culto especial.'}</em></h1>
     </div>
     <p>
-      Lecturas, himnos, oraciones y demás elementos que guían nuestra adoración congregacional cada domingo.
+      Lecturas, himnos, oraciones y demás elementos que guían nuestra adoración congregacional.
       <a class="arrow-link" href={pathFor('/boletin/')}>Ver el boletín de la semana <Icon name="arrow" /></a>
     </p>
   </header>

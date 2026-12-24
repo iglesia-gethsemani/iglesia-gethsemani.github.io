@@ -1,4 +1,30 @@
 {
+  "scripture-1-juan-1-1-4": {
+    "id": "scripture-1-juan-1-1-4",
+    "kind": "scripture",
+    "title": "1 Juan 1:1-4",
+    "subtitle": "Reina-Valera 1960",
+    "verses": [
+      {
+        "number": 1,
+        "text": "Lo que era desde el principio, lo que hemos oído, lo que hemos visto con nuestros ojos, lo que hemos contemplado, y palparon nuestras manos tocante al Verbo de vida"
+      },
+      {
+        "number": 2,
+        "text": "(porque la vida fue manifestada, y la hemos visto, y testificamos, y os anunciamos la vida eterna, la cual estaba con el Padre, y se nos manifestó);"
+      },
+      {
+        "number": 3,
+        "text": "lo que hemos visto y oído, eso os anunciamos, para que también vosotros tengáis comunión con nosotros; y nuestra comunión verdaderamente es con el Padre, y con su Hijo Jesucristo."
+      },
+      {
+        "number": 4,
+        "text": "Estas cosas os escribimos, para que vuestro gozo sea cumplido."
+      }
+    ],
+    "source": "RV1960",
+    "provider": "bolls"
+  },
   "scripture-1-juan-3-7-10": {
     "id": "scripture-1-juan-3-7-10",
     "kind": "scripture",
@@ -491,6 +517,68 @@
     "source": "RV1960",
     "provider": "bolls"
   },
+  "scripture-genesis-28-10-22": {
+    "id": "scripture-genesis-28-10-22",
+    "kind": "scripture",
+    "title": "Génesis 28:10-22",
+    "subtitle": "Reina-Valera 1960",
+    "verses": [
+      {
+        "number": 10,
+        "text": "Salió, pues, Jacob de Beerseba, y fue a Harán."
+      },
+      {
+        "number": 11,
+        "text": "Y llegó a un cierto lugar, y durmió allí, porque ya el sol se había puesto; y tomó de las piedras de aquel paraje y puso a su cabecera, y se acostó en aquel lugar."
+      },
+      {
+        "number": 12,
+        "text": "Y soñó: y he aquí una escalera que estaba apoyada en tierra, y su extremo tocaba en el cielo; y he aquí ángeles de Dios que subían y descendían por ella."
+      },
+      {
+        "number": 13,
+        "text": "Y he aquí, Jehová estaba en lo alto de ella, el cual dijo: Yo soy Jehová, el Dios de Abraham tu padre, y el Dios de Isaac; la tierra en que estás acostado te la daré a ti y a tu descendencia."
+      },
+      {
+        "number": 14,
+        "text": "Será tu descendencia como el polvo de la tierra, y te extenderás al occidente, al oriente, al norte y al sur; y todas las familias de la tierra serán benditas en ti y en tu simiente."
+      },
+      {
+        "number": 15,
+        "text": "He aquí, yo estoy contigo, y te guardaré por dondequiera que fueres, y volveré a traerte a esta tierra; porque no te dejaré hasta que haya hecho lo que te he dicho."
+      },
+      {
+        "number": 16,
+        "text": "Y despertó Jacob de su sueño, y dijo: Ciertamente Jehová está en este lugar, y yo no lo sabía."
+      },
+      {
+        "number": 17,
+        "text": "Y tuvo miedo, y dijo: ¡Cuán terrible es este lugar! No es otra cosa que casa de Dios, y puerta del cielo."
+      },
+      {
+        "number": 18,
+        "text": "Y se levantó Jacob de mañana, y tomó la piedra que había puesto de cabecera, y la alzó por señal, y derramó aceite encima de ella."
+      },
+      {
+        "number": 19,
+        "text": "Y llamó el nombre de aquel lugar Bet-el, aunque Luz era el nombre de la ciudad primero."
+      },
+      {
+        "number": 20,
+        "text": "E hizo Jacob voto, diciendo: Si fuere Dios conmigo, y me guardare en este viaje en que voy, y me diere pan para comer y vestido para vestir,"
+      },
+      {
+        "number": 21,
+        "text": "y si volviere en paz a casa de mi padre, Jehová será mi Dios."
+      },
+      {
+        "number": 22,
+        "text": "Y esta piedra que he puesto por señal, será casa de Dios; y de todo lo que me dieres, el diezmo apartaré para ti."
+      }
+    ],
+    "source": "RV1960",
+    "provider": "bolls"
+  },
   "scripture-genesis-3-1-24": {
     "id": "scripture-genesis-3-1-24",
     "kind": "scripture",
@@ -673,6 +761,32 @@
     "source": "RV1960",
     "externalUrl": "https://www.biblegateway.com/passage/?search=G%C3%A9nesis%2031%3A1-16&version=RVR1960"
   },
+  "scripture-isaias-52-7-10": {
+    "id": "scripture-isaias-52-7-10",
+    "kind": "scripture",
+    "title": "Isaías 52:7-10",
+    "subtitle": "Reina-Valera 1960",
+    "verses": [
+      {
+        "number": 7,
+        "text": "¡Cuán hermosos son sobre los montes los pies del que trae alegres nuevas, del que anuncia la paz, del que trae nuevas del bien, del que publica salvación, del que dice a Sion: ¡Tu Dios reina!"
+      },
+      {
+        "number": 8,
+        "text": "¡Voz de tus atalayas! Alzarán la voz, juntamente darán voces de júbilo; porque ojo a ojo verán que Jehová vuelve a traer a Sion."
+      },
+      {
+        "number": 9,
+        "text": "Cantad alabanzas, alegraos juntamente, soledades de Jerusalén; porque Jehová ha consolado a su pueblo, a Jerusalén ha redimido."
+      },
+      {
+        "number": 10,
+        "text": "Jehová desnudó su santo brazo ante los ojos de todas las naciones, y todos los confines de la tierra verán la salvación del Dios nuestro."
+      }
+    ],
+    "source": "RV1960",
+    "provider": "bolls"
+  },
   "scripture-isaias-53-4-6": {
     "id": "scripture-isaias-53-4-6",
     "kind": "scripture",
@@ -733,6 +847,74 @@
     "source": "RV1960",
     "provider": "bolls"
   },
+  "scripture-isaias-60-1-6": {
+    "id": "scripture-isaias-60-1-6",
+    "kind": "scripture",
+    "title": "Isaías 60:1-6",
+    "subtitle": "Reina-Valera 1960",
+    "verses": [
+      {
+        "number": 1,
+        "text": "Levántate, resplandece; porque ha venido tu luz, y la gloria de Jehová ha nacido sobre ti."
+      },
+      {
+        "number": 2,
+        "text": "Porque he aquí que tinieblas cubrirán la tierra, y oscuridad las naciones; mas sobre ti amanecerá Jehová, y sobre ti será vista su gloria."
+      },
+      {
+        "number": 3,
+        "text": "Y andarán las naciones a tu luz, y los reyes al resplandor de tu nacimiento."
+      },
+      {
+        "number": 4,
+        "text": "Alza tus ojos alrededor y mira, todos éstos se han juntado, vinieron a ti; tus hijos vendrán de lejos, y tus hijas serán llevadas en brazos."
+      },
+      {
+        "number": 5,
+        "text": "Entonces verás, y resplandecerás; se maravillará y ensanchará tu corazón, porque se haya vuelto a ti la multitud del mar, y las riquezas de las naciones hayan venido a ti."
+      },
+      {
+        "number": 6,
+        "text": "Multitud de camellos te cubrirá; dromedarios de Madián y de Efa; vendrán todos los de Sabá; traerán oro e incienso, y publicarán alabanzas de Jehová."
+      }
+    ],
+    "source": "RV1960",
+    "provider": "bolls"
+  },
+  "scripture-isaias-9-2-7": {
+    "id": "scripture-isaias-9-2-7",
+    "kind": "scripture",
+    "title": "Isaías 9:2-7",
+    "subtitle": "Reina-Valera 1960",
+    "verses": [
+      {
+        "number": 2,
+        "text": "El pueblo que andaba en tinieblas vio gran luz; los que moraban en tierra de sombra de muerte, luz resplandeció sobre ellos."
+      },
+      {
+        "number": 3,
+        "text": "Multiplicaste la gente, y aumentaste la alegría. Se alegrarán delante de ti como se alegran en la siega, como se gozan cuando reparten despojos."
+      },
+      {
+        "number": 4,
+        "text": "Porque tú quebraste su pesado yugo, y la vara de su hombro, y el cetro de su opresor, como en el día de Madián."
+      },
+      {
+        "number": 5,
+        "text": "Porque todo calzado que lleva el guerrero en el tumulto de la batalla, y todo manto revolcado en sangre, serán quemados, pasto del fuego."
+      },
+      {
+        "number": 6,
+        "text": "Porque un niño nos es nacido, hijo nos es dado, y el principado sobre su hombro; y se llamará su nombre Admirable, Consejero, Dios Fuerte, Padre Eterno, Príncipe de Paz."
+      },
+      {
+        "number": 7,
+        "text": "Lo dilatado de su imperio y la paz no tendrán límite, sobre el trono de David y sobre su reino, disponiéndolo y confirmándolo en juicio y en justicia desde ahora y para siempre. El celo de Jehová de los ejércitos hará esto."
+      }
+    ],
+    "source": "RV1960",
+    "provider": "bolls"
+  },
   "scripture-levitico-19-1-2": {
     "id": "scripture-levitico-19-1-2",
     "kind": "scripture",
@@ -751,6 +933,106 @@
     "apiUrl": "https://api.midvash.com/v1/rvr1960/levitico/19/1-2",
     "source": "RV1960",
     "externalUrl": "https://www.biblegateway.com/passage/?search=Lev%C3%ADtico%2019%3A1-2&version=RVR1960"
+  },
+  "scripture-lucas-2-8-14": {
+    "id": "scripture-lucas-2-8-14",
+    "kind": "scripture",
+    "title": "Lucas 2:8-14",
+    "subtitle": "Reina-Valera 1960",
+    "verses": [
+      {
+        "number": 8,
+        "text": "Había pastores en la misma región, que velaban y guardaban las vigilias de la noche sobre su rebaño."
+      },
+      {
+        "number": 9,
+        "text": "Y he aquí, se les presentó un ángel del Señor, y la gloria del Señor los rodeó de resplandor; y tuvieron gran temor."
+      },
+      {
+        "number": 10,
+        "text": "Pero el ángel les dijo: No temáis; porque he aquí os doy nuevas de gran gozo, que será para todo el pueblo:"
+      },
+      {
+        "number": 11,
+        "text": "que os ha nacido hoy, en la ciudad de David, un Salvador, que es CRISTO el Señor."
+      },
+      {
+        "number": 12,
+        "text": "Esto os servirá de señal: Hallaréis al niño envuelto en pañales, acostado en un pesebre."
+      },
+      {
+        "number": 13,
+        "text": "Y repentinamente apareció con el ángel una multitud de las huestes celestiales, que alababan a Dios, y decían:"
+      },
+      {
+        "number": 14,
+        "text": "¡Gloria a Dios en las alturas, Y en la tierra paz, buena voluntad para con los hombres!"
+      }
+    ],
+    "source": "RV1960",
+    "provider": "bolls"
+  },
+  "scripture-lucas-2-8-20": {
+    "id": "scripture-lucas-2-8-20",
+    "kind": "scripture",
+    "title": "Lucas 2:8-20",
+    "subtitle": "Reina-Valera 1960",
+    "verses": [
+      {
+        "number": 8,
+        "text": "Había pastores en la misma región, que velaban y guardaban las vigilias de la noche sobre su rebaño."
+      },
+      {
+        "number": 9,
+        "text": "Y he aquí, se les presentó un ángel del Señor, y la gloria del Señor los rodeó de resplandor; y tuvieron gran temor."
+      },
+      {
+        "number": 10,
+        "text": "Pero el ángel les dijo: No temáis; porque he aquí os doy nuevas de gran gozo, que será para todo el pueblo:"
+      },
+      {
+        "number": 11,
+        "text": "que os ha nacido hoy, en la ciudad de David, un Salvador, que es CRISTO el Señor."
+      },
+      {
+        "number": 12,
+        "text": "Esto os servirá de señal: Hallaréis al niño envuelto en pañales, acostado en un pesebre."
+      },
+      {
+        "number": 13,
+        "text": "Y repentinamente apareció con el ángel una multitud de las huestes celestiales, que alababan a Dios, y decían:"
+      },
+      {
+        "number": 14,
+        "text": "¡Gloria a Dios en las alturas, Y en la tierra paz, buena voluntad para con los hombres!"
+      },
+      {
+        "number": 15,
+        "text": "Sucedió que cuando los ángeles su fueron de ellos al cielo, los pastores se dijeron unos a otros: Pasemos, pues, hasta Belén, y veamos esto que ha sucedido, y que el Señor nos ha manifestado."
+      },
+      {
+        "number": 16,
+        "text": "Vinieron, pues, apresuradamente, y hallaron a María y a José, y al niño acostado en el pesebre."
+      },
+      {
+        "number": 17,
+        "text": "Y al verlo, dieron a conocer lo que se les había dicho acerca del niño."
+      },
+      {
+        "number": 18,
+        "text": "Y todos los que oyeron, se maravillaron de lo que los pastores les decían."
+      },
+      {
+        "number": 19,
+        "text": "Pero María guardaba todas estas cosas, meditándolas en su corazón."
+      },
+      {
+        "number": 20,
+        "text": "Y volvieron los pastores glorificando y alabando a Dios por todas las cosas que habían oído y visto, como se les había dicho."
+      }
+    ],
+    "source": "RV1960",
+    "provider": "bolls"
   },
   "scripture-malaquias-1-all-": {
     "id": "scripture-malaquias-1-all-",
@@ -1020,6 +1302,116 @@
     "source": "RV1960",
     "provider": "bolls"
   },
+  "scripture-malaquias-4-all-": {
+    "id": "scripture-malaquias-4-all-",
+    "kind": "scripture",
+    "title": "Malaquías 4",
+    "subtitle": "Reina-Valera 1960",
+    "verses": [
+      {
+        "number": 1,
+        "text": "Porque he aquí, viene el día ardiente como un horno, y todos los soberbios y todos los que hacen maldad serán estopa; aquel día que vendrá los abrasará, ha dicho Jehová de los ejércitos, y no les dejará ni raíz ni rama."
+      },
+      {
+        "number": 2,
+        "text": "Mas a vosotros los que teméis mi nombre, nacerá el Sol de justicia, y en sus alas traerá salvación; y saldréis, y saltaréis como becerros de la manada."
+      },
+      {
+        "number": 3,
+        "text": "Hollaréis a los malos, los cuales serán ceniza bajo las plantas de vuestros pies, en el día en que yo actúe, ha dicho Jehová de los ejércitos."
+      },
+      {
+        "number": 4,
+        "text": "Acordaos de la ley de Moisés mi siervo, al cual encargué en Horeb ordenanzas y leyes para todo Israel."
+      },
+      {
+        "number": 5,
+        "text": "He aquí, yo os envío el profeta Elías, antes que venga el día de Jehová, grande y terrible."
+      },
+      {
+        "number": 6,
+        "text": "El hará volver el corazón de los padres hacia los hijos, y el corazón de los hijos hacia los padres, no sea que yo venga y hiera la tierra con maldición."
+      }
+    ],
+    "source": "RV1960",
+    "provider": "bolls"
+  },
+  "scripture-mateo-2-1-12": {
+    "id": "scripture-mateo-2-1-12",
+    "kind": "scripture",
+    "title": "Mateo 2:1-12",
+    "subtitle": "Reina-Valera 1960",
+    "verses": [
+      {
+        "number": 1,
+        "text": "Cuando Jesús nació en Belén de Judea en días del rey Herodes, vinieron del oriente a Jerusalén unos magos,"
+      },
+      {
+        "number": 2,
+        "text": "diciendo: ¿Dónde está el rey de los judíos, que ha nacido? Porque su estrella hemos visto en el oriente, y venimos a adorarle."
+      },
+      {
+        "number": 3,
+        "text": "Oyendo esto, el rey Herodes se turbó, y toda Jerusalén con él."
+      },
+      {
+        "number": 4,
+        "text": "Y convocados todos los principales sacerdotes, y los escribas del pueblo, les preguntó dónde había de nacer el Cristo."
+      },
+      {
+        "number": 5,
+        "text": "Ellos le dijeron: En Belén de Judea; porque así está escrito por el profeta:"
+      },
+      {
+        "number": 6,
+        "text": "Y tú, Belén, de la tierra de Judá, No eres la más pequeña entre los príncipes de Judá; Porque de ti saldrá un guiador, Que apacentará a mi pueblo Israel."
+      },
+      {
+        "number": 7,
+        "text": "Entonces Herodes, llamando en secreto a los magos, indagó de ellos diligentemente el tiempo de la aparición de la estrella;"
+      },
+      {
+        "number": 8,
+        "text": "y enviándolos a Belén, dijo: Id allá y averiguad con diligencia acerca del niño; y cuando le halléis, hacédmelo saber, para que yo también vaya y le adore."
+      },
+      {
+        "number": 9,
+        "text": "Ellos, habiendo oído al rey, se fueron; y he aquí la estrella que habían visto en el oriente iba delante de ellos, hasta que llegando, se detuvo sobre donde estaba el niño."
+      },
+      {
+        "number": 10,
+        "text": "Y al ver la estrella, se regocijaron con muy grande gozo."
+      },
+      {
+        "number": 11,
+        "text": "Y al entrar en la casa, vieron al niño con su madre María, y postrándose, lo adoraron; y abriendo sus tesoros, le ofrecieron presentes: oro, incienso y mirra."
+      },
+      {
+        "number": 12,
+        "text": "Pero siendo avisados por revelación en sueños que no volviesen a Herodes, regresaron a su tierra por otro camino."
+      }
+    ],
+    "source": "RV1960",
+    "provider": "bolls"
+  },
+  "scripture-mateo-7-13-14": {
+    "id": "scripture-mateo-7-13-14",
+    "kind": "scripture",
+    "title": "Mateo 7:13-14",
+    "subtitle": "Reina-Valera 1960",
+    "verses": [
+      {
+        "number": 13,
+        "text": "Entrad por la puerta estrecha; porque ancha es la puerta, y espacioso el camino que lleva a la perdición, y muchos son los que entran por ella;"
+      },
+      {
+        "number": 14,
+        "text": "porque estrecha es la puerta, y angosto el camino que lleva a la vida, y pocos son los que la hallan."
+      }
+    ],
+    "source": "RV1960",
+    "provider": "bolls"
+  },
   "scripture-romanos-8-28-39": {
     "id": "scripture-romanos-8-28-39",
     "kind": "scripture",
@@ -1113,6 +1505,36 @@
     "source": "RV1960",
     "provider": "bolls"
   },
+  "scripture-salmos-100-all-": {
+    "id": "scripture-salmos-100-all-",
+    "kind": "scripture",
+    "title": "Salmo 100",
+    "subtitle": "Reina-Valera 1960",
+    "verses": [
+      {
+        "number": 1,
+        "text": "Cantad alegres a Dios, habitantes de toda la tierra."
+      },
+      {
+        "number": 2,
+        "text": "Servid a Jehová con alegría; Venid ante su presencia con regocijo."
+      },
+      {
+        "number": 3,
+        "text": "Reconoced que Jehová es Dios; El nos hizo, y no nosotros a nosotros mismos; Pueblo suyo somos, y ovejas de su prado."
+      },
+      {
+        "number": 4,
+        "text": "Entrad por sus puertas con acción de gracias, Por sus atrios con alabanza; Alabadle, bendecid su nombre."
+      },
+      {
+        "number": 5,
+        "text": "Porque Jehová es bueno; para siempre es su misericordia, Y su verdad por todas las generaciones."
+      }
+    ],
+    "source": "RV1960",
+    "provider": "bolls"
+  },
   "scripture-salmos-103-1-13": {
     "id": "scripture-salmos-103-1-13",
     "kind": "scripture",
@@ -1170,6 +1592,104 @@
       {
         "number": 13,
         "text": "Como el padre se compadece de los hijos, Se compadece Jehová de los que le temen."
+      }
+    ],
+    "source": "RV1960",
+    "provider": "bolls"
+  },
+  "scripture-salmos-103-all-": {
+    "id": "scripture-salmos-103-all-",
+    "kind": "scripture",
+    "title": "Salmos 103",
+    "subtitle": "Reina-Valera 1960",
+    "verses": [
+      {
+        "number": 1,
+        "text": "Bendice, alma mía, a Jehová, Y bendiga todo mi ser su santo nombre."
+      },
+      {
+        "number": 2,
+        "text": "Bendice, alma mía, a Jehová, Y no olvides ninguno de sus beneficios."
+      },
+      {
+        "number": 3,
+        "text": "El es quien perdona todas tus iniquidades, El que sana todas tus dolencias;"
+      },
+      {
+        "number": 4,
+        "text": "El que rescata del hoyo tu vida, El que te corona de favores y misericordias;"
+      },
+      {
+        "number": 5,
+        "text": "El que sacia de bien tu boca De modo que te rejuvenezcas como el águila."
+      },
+      {
+        "number": 6,
+        "text": "Jehová es el que hace justicia Y derecho a todos los que padecen violencia."
+      },
+      {
+        "number": 7,
+        "text": "Sus caminos notificó a Moisés, Y a los hijos de Israel sus obras."
+      },
+      {
+        "number": 8,
+        "text": "Misericordioso y clemente es Jehová; Lento para la ira, y grande en misericordia."
+      },
+      {
+        "number": 9,
+        "text": "No contenderá para siempre, Ni para siempre guardará el enojo."
+      },
+      {
+        "number": 10,
+        "text": "No ha hecho con nosotros conforme a nuestras iniquidades, Ni nos ha pagado conforme a nuestros pecados."
+      },
+      {
+        "number": 11,
+        "text": "Porque como la altura de los cielos sobre la tierra, Engrandeció su misericordia sobre los que le temen."
+      },
+      {
+        "number": 12,
+        "text": "Cuanto está lejos el oriente del occidente, Hizo alejar de nosotros nuestras rebeliones."
+      },
+      {
+        "number": 13,
+        "text": "Como el padre se compadece de los hijos, Se compadece Jehová de los que le temen."
+      },
+      {
+        "number": 14,
+        "text": "Porque él conoce nuestra condición; Se acuerda de que somos polvo."
+      },
+      {
+        "number": 15,
+        "text": "El hombre, como la hierba son sus días; Florece como la flor del campo,"
+      },
+      {
+        "number": 16,
+        "text": "Que pasó el viento por ella, y pereció, Y su lugar no la conocerá más."
+      },
+      {
+        "number": 17,
+        "text": "Mas la misericordia de Jehová es desde la eternidad y hasta la eternidad sobre los que le temen, Y su justicia sobre los hijos de los hijos;"
+      },
+      {
+        "number": 18,
+        "text": "Sobre los que guardan su pacto, Y los que se acuerdan de sus mandamientos para ponerlos por obra."
+      },
+      {
+        "number": 19,
+        "text": "Jehová estableció en los cielos su trono, Y su reino domina sobre todos."
+      },
+      {
+        "number": 20,
+        "text": "Bendecid a Jehová, vosotros sus ángeles, Poderosos en fortaleza, que ejecutáis su palabra, Obedeciendo a la voz de su precepto."
+      },
+      {
+        "number": 21,
+        "text": "Bendecid a Jehová, vosotros todos sus ejércitos, Ministros suyos, que hacéis su voluntad."
+      },
+      {
+        "number": 22,
+        "text": "Bendecid a Jehová, vosotras todas sus obras, En todos los lugares de su señorío. Bendice, alma mía, a Jehová."
       }
     ],
     "source": "RV1960",
@@ -1525,6 +2045,168 @@
       {
         "number": 15,
         "text": "Para anunciar que Jehová mi fortaleza es recto, Y que en él no hay injusticia."
+      }
+    ],
+    "source": "RV1960",
+    "provider": "bolls"
+  },
+  "scripture-salmos-95-all-": {
+    "id": "scripture-salmos-95-all-",
+    "kind": "scripture",
+    "title": "Salmo 95",
+    "subtitle": "Reina-Valera 1960",
+    "verses": [
+      {
+        "number": 1,
+        "text": "Venid, aclamemos alegremente a Jehová; Cantemos con júbilo a la roca de nuestra salvación."
+      },
+      {
+        "number": 2,
+        "text": "Lleguemos ante su presencia con alabanza; Aclamémosle con cánticos."
+      },
+      {
+        "number": 3,
+        "text": "Porque Jehová es Dios grande, Y Rey grande sobre todos los dioses."
+      },
+      {
+        "number": 4,
+        "text": "Porque en su mano están las profundidades de la tierra, Y las alturas de los montes son suyas."
+      },
+      {
+        "number": 5,
+        "text": "Suyo también el mar, pues él lo hizo; Y sus manos formaron la tierra seca."
+      },
+      {
+        "number": 6,
+        "text": "Venid, adoremos y postrémonos; Arrodillémonos delante de Jehová nuestro Hacedor."
+      },
+      {
+        "number": 7,
+        "text": "Porque él es nuestro Dios; Nosotros el pueblo de su prado, y ovejas de su mano. Si oyereis hoy su voz,"
+      },
+      {
+        "number": 8,
+        "text": "No endurezcáis vuestro corazón, como en Meriba, Como en el día de Masah en el desierto,"
+      },
+      {
+        "number": 9,
+        "text": "Donde me tentaron vuestros padres, Me probaron, y vieron mis obras."
+      },
+      {
+        "number": 10,
+        "text": "Cuarenta años estuve disgustado con la nación, Y dije: Pueblo es que divaga de corazón, Y no han conocido mis caminos."
+      },
+      {
+        "number": 11,
+        "text": "Por tanto, juré en mi furor Que no entrarían en mi reposo."
+      }
+    ],
+    "source": "RV1960",
+    "provider": "bolls"
+  },
+  "scripture-salmos-96-all-": {
+    "id": "scripture-salmos-96-all-",
+    "kind": "scripture",
+    "title": "Salmo 96",
+    "subtitle": "Reina-Valera 1960",
+    "verses": [
+      {
+        "number": 1,
+        "text": "Cantad a Jehová cántico nuevo; Cantad a Jehová, toda la tierra."
+      },
+      {
+        "number": 2,
+        "text": "Cantad a Jehová, bendecid su nombre; Anunciad de día en día su salvación."
+      },
+      {
+        "number": 3,
+        "text": "Proclamad entre las naciones su gloria, En todos los pueblos sus maravillas."
+      },
+      {
+        "number": 4,
+        "text": "Porque grande es Jehová, y digno de suprema alabanza; Temible sobre todos los dioses."
+      },
+      {
+        "number": 5,
+        "text": "Porque todos los dioses de los pueblos son ídolos; Pero Jehová hizo los cielos."
+      },
+      {
+        "number": 6,
+        "text": "Alabanza y magnificencia delante de él; Poder y gloria en su santuario."
+      },
+      {
+        "number": 7,
+        "text": "Tributad a Jehová, oh familias de los pueblos, Dad a Jehová la gloria y el poder."
+      },
+      {
+        "number": 8,
+        "text": "Dad a Jehová la honra debida a su nombre; Traed ofrendas, y venid a sus atrios."
+      },
+      {
+        "number": 9,
+        "text": "Adorad a Jehová en la hermosura de la santidad; Temed delante de él, toda la tierra."
+      },
+      {
+        "number": 10,
+        "text": "Decid entre las naciones: Jehová reina. También afirmó el mundo, no será conmovido; Juzgará a los pueblos en justicia."
+      },
+      {
+        "number": 11,
+        "text": "Alégrense los cielos, y gócese la tierra; Brame el mar y su plenitud."
+      },
+      {
+        "number": 12,
+        "text": "Regocíjese el campo, y todo lo que en él está; Entonces todos los árboles del bosque rebosarán de contento,"
+      },
+      {
+        "number": 13,
+        "text": "Delante de Jehová que vino; Porque vino a juzgar la tierra. Juzgará al mundo con justicia, Y a los pueblos con su verdad."
+      }
+    ],
+    "source": "RV1960",
+    "provider": "bolls"
+  },
+  "scripture-salmos-98-all-": {
+    "id": "scripture-salmos-98-all-",
+    "kind": "scripture",
+    "title": "Salmo 98",
+    "subtitle": "Reina-Valera 1960",
+    "verses": [
+      {
+        "number": 1,
+        "text": "Cantad a Jehová cántico nuevo, Porque ha hecho maravillas; Su diestra lo ha salvado, y su santo brazo."
+      },
+      {
+        "number": 2,
+        "text": "Jehová ha hecho notoria su salvación; A vista de las naciones ha descubierto su justicia."
+      },
+      {
+        "number": 3,
+        "text": "Se ha acordado de su misericordia y de su verdad para con la casa de Israel; Todos los términos de la tierra han visto la salvación de nuestro Dios."
+      },
+      {
+        "number": 4,
+        "text": "Cantad alegres a Jehová, toda la tierra; Levantad la voz, y aplaudid, y cantad salmos."
+      },
+      {
+        "number": 5,
+        "text": "Cantad salmos a Jehová con arpa; Con arpa y voz de cántico."
+      },
+      {
+        "number": 6,
+        "text": "Aclamad con trompetas y sonidos de bocina, Delante del rey Jehová."
+      },
+      {
+        "number": 7,
+        "text": "Brame el mar y su plenitud, El mundo y los que en él habitan;"
+      },
+      {
+        "number": 8,
+        "text": "Los ríos batan las manos, Los montes todos hagan regocijo"
+      },
+      {
+        "number": 9,
+        "text": "Delante de Jehová, porque vino a juzgar la tierra. Juzgará al mundo con justicia, Y a los pueblos con rectitud."
       }
     ],
     "source": "RV1960",
