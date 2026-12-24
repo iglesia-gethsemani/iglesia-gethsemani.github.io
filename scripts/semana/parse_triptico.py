@@ -6,6 +6,7 @@ from datetime import date
 import pymupdf
 
 from .modelos import Aviso, Boletin, Elemento, Flores, Orden
+from .parse_reflexion import leer_reflexion
 from .referencias import (
     extraer_referencia,
     extraer_referencia_final,
@@ -55,7 +56,7 @@ def leer_boletin(ruta: str) -> Boletin:
     ordenes.sort(key=lambda orden: orden.time)
     if not ordenes:
         raise ValueError("No encontré un orden de culto en el tríptico.")
-    return Boletin(fecha, ordenes, avisos, flores, cumpleanos)
+    return Boletin(fecha, ordenes, avisos, flores, cumpleanos, leer_reflexion(ruta))
 
 
 def _lineas(pagina) -> list[list[str]]:

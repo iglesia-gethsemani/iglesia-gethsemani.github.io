@@ -10,7 +10,7 @@ from pathlib import Path
 import pymupdf
 from PIL import Image
 
-from .modelos import Boletin, Cumpleanos, Orden
+from .modelos import Boletin, Cumpleanos, Orden, Reflexion
 
 ANCHO_SERMON = 1280
 
@@ -73,6 +73,7 @@ def escribir_sitio(
     avisos = raiz / "src/content/announcements" / f"{boletin.fecha.isoformat()}.md"
     avisos.parent.mkdir(parents=True, exist_ok=True)
     avisos.write_text(_markdown_avisos(boletin, cumpleanos), encoding="utf-8")
+    reflexion = _escribir_reflexion(raiz, boletin)
     _boletin_publico(raiz, triptico, boletin)
     og = _imagen_og(raiz)
     return {
@@ -80,6 +81,7 @@ def escribir_sitio(
         "avisos": len(boletin.avisos),
         "imagen": ruta_imagen,
         "cumpleanos": cumpleanos.month if cumpleanos else None,
+        "reflexion": reflexion,
         "og": og,
     }
 
@@ -181,6 +183,55 @@ def _markdown_avisos(boletin: Boletin, cumpleanos: Cumpleanos | None) -> str:
         if cumpleanos.reference:
             lineas.append(f"  reference: {_yaml(cumpleanos.reference)}")
     lineas.append("---")
+    lineas.append("")
+    return "\n".join(lineas)
+
+
+def _escribir_reflexion(raiz: Path, boletin: Boletin) -> str | None:
+    if not boletin.reflexion:
+        return None
+    carpeta = raiz / "src/content/reflections"
+    carpeta.mkdir(parents=True, exist_ok=True)
+    destino = _archivo_reflexion(carpeta, boletin)
+    destino.write_text(_markdown_reflexion(boletin, boletin.reflexion), encoding="utf-8")
+    return boletin.reflexion.title
+
+
+def _archivo_reflexion(carpeta: Path, boletin: Boletin) -> Path:
+    fecha = boletin.fecha.isoformat()
+    for archivo in carpeta.glob("*.md"):
+        texto = archivo.read_text(encoding="utf-8")
+        if re.search(rf"^date:\s*{re.escape(fecha)}", texto, re.MULTILINE):
+            return archivo
+    base = _slug(boletin.reflexion.title if boletin.reflexion else fecha)
+    destino = carpeta / f"{base}.md"
+    if destino.exists():
+        return carpeta / f"{base}-{fecha}.md"
+    return destino
+
+
+def _markdown_reflexion(boletin: Boletin, reflexion: Reflexion) -> str:
+    lineas = [
+        "---",
+        f"title: {_yaml(reflexion.title)}",
+        f"date: {boletin.fecha.isoformat()}T12:00:00-06:00",
+        f"description: {_yaml(reflexion.description)}",
+    ]
+    if reflexion.passage:
+        lineas.append(f"passage: {_yaml(reflexion.passage)}")
+    lineas.extend(
+        [
+            "author: Boletín Vida Abundante",
+            "published: true",
+            "---",
+            "",
+        ]
+    )
+    lineas.append("\n\n".join(reflexion.paragraphs))
+    if reflexion.practice:
+        lineas.extend(["", f"**Para pensar y practicar:** {reflexion.practice}"])
+    if reflexion.prayer:
+        lineas.extend(["", f"**Oración:** {reflexion.prayer}"])
     lineas.append("")
     return "\n".join(lineas)
 

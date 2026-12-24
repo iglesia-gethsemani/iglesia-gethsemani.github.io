@@ -257,6 +257,48 @@ def sin_acentos(texto: str) -> str:
     return "".join(c for c in normal if unicodedata.category(c) != "Mn")
 
 
+class ReflexionTest(unittest.TestCase):
+    def test_lee_la_reflexion_del_boletin(self):
+        from semana.parse_reflexion import leer_reflexion
+
+        ruta = Path(__file__).resolve().parents[1] / "public/docs/boletin/boletin-2026-12-20.pdf"
+        reflexion = leer_reflexion(str(ruta))
+        self.assertIsNotNone(reflexion)
+        self.assertEqual(reflexion.title, "No temas: ha nacido el Salvador")
+        self.assertIn("Lucas 2:11", reflexion.passage or "")
+        self.assertGreaterEqual(len(reflexion.paragraphs), 4)
+        self.assertIn("pastores", reflexion.paragraphs[0])
+        self.assertIn("temor", reflexion.practice or "")
+        self.assertIn("Amén", reflexion.prayer or "")
+
+    def test_publica_la_reflexion_en_el_sitio(self):
+        from datetime import date
+
+        from semana.modelos import Boletin, Orden, Reflexion
+        from semana.render_sitio import _escribir_reflexion
+
+        boletin = Boletin(
+            fecha=date(2026, 12, 20),
+            ordenes=[Orden(time="12:00", title="Solemne culto de adoración")],
+            avisos=[],
+            reflexion=Reflexion(
+                title="No temas: ha nacido el Salvador",
+                passage="“Hoy les ha nacido” — Lucas 2:11",
+                paragraphs=["El anuncio llega a pastores en medio de la noche."],
+                practice="¿Qué temor necesitas presentar al Salvador?",
+                prayer="Salvador, afirma mi corazón. Amén.",
+            ),
+        )
+        with tempfile.TemporaryDirectory() as carpeta:
+            raiz = Path(carpeta)
+            _escribir_reflexion(raiz, boletin)
+            texto = (raiz / "src/content/reflections/no-temas-ha-nacido-el-salvador.md").read_text(encoding="utf-8")
+        self.assertIn("title: 'No temas: ha nacido el Salvador'", texto)
+        self.assertIn("date: 2026-12-20T12:00:00-06:00", texto)
+        self.assertIn("**Para pensar y practicar:**", texto)
+        self.assertIn("**Oración:**", texto)
+
+
 class CumpleanosTest(unittest.TestCase):
     def test_pdf_del_correo(self):
         with tempfile.TemporaryDirectory() as carpeta:

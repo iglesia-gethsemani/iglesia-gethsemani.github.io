@@ -114,6 +114,7 @@ def resumen(resultado: dict) -> str:
         f"Domingo {boletin.fecha.isoformat()}",
         f"Órdenes: {horas}",
         f"Avisos: {resultado['sitio']['avisos']}",
+        f"Reflexión: {resultado['sitio'].get('reflexion') or 'no encontré la reflexión en el boletín'}",
         f"Cumpleaños: {resultado['cumpleanos']}"
         + (f" ({resultado['sitio']['cumpleanos']})" if resultado["sitio"]["cumpleanos"] else ""),
         f"Imagen de la predicación: {'sí' if resultado['imagen'] else 'no se actualizó'}",

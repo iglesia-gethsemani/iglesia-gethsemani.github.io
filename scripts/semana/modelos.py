@@ -57,9 +57,31 @@ class Cumpleanos:
 
 
 @dataclass
+class Reflexion:
+    title: str
+    passage: str | None
+    paragraphs: list[str]
+    practice: str | None = None
+    prayer: str | None = None
+
+    @property
+    def description(self) -> str:
+        if not self.paragraphs:
+            return self.title
+        primero = self.paragraphs[0]
+        if len(primero) <= 240:
+            return primero
+        corte = primero.find(". ")
+        if 40 <= corte <= 240:
+            return primero[: corte + 1]
+        return primero[:237].rstrip() + "…"
+
+
+@dataclass
 class Boletin:
     fecha: date
     ordenes: list[Orden]
     avisos: list[Aviso]
     flores: Flores | None = None
     cumpleanos_semana: list[tuple[int, str]] = field(default_factory=list)
+    reflexion: Reflexion | None = None

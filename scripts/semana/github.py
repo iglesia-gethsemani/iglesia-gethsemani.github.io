@@ -7,6 +7,7 @@ from .modelos import Boletin
 
 RUTAS = [
     "src/content/announcements",
+    "src/content/reflections",
     "src/content/service-orders",
     "src/data/bulletin.json",
     "public/docs/boletin",
