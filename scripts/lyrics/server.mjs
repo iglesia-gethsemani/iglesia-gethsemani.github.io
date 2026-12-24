@@ -392,7 +392,7 @@ function todayStamp() {
 
 function isMainService(order) {
   const hour = new Date(order.ts).getHours();
-  return hour === 12 || hour === 18 || /culto-12|culto-vespertino/i.test(order.slug || order.file || '');
+  return hour === 12 || hour === 17 || hour === 18 || /culto-12|culto-vespertino|navidad|especial/i.test(order.slug || order.file || '');
 }
 
 function pickOrder(orders) {
@@ -431,6 +431,7 @@ function shortServiceName(order) {
   const slug = String(order?.slug || order?.file || '');
   if (/escuela/i.test(title) || /escuela/i.test(slug)) return 'Escuela bíblica';
   if (/vespertino/i.test(title) || /vespertino/i.test(slug)) return 'Culto vespertino';
+  if (/navidad|especial/i.test(title) || /navidad|especial/i.test(slug)) return title || 'Culto especial';
   if (/solemne|adoraci[oó]n/i.test(title) || /culto-12/i.test(slug)) return 'Culto de adoración';
   return title || slug;
 }

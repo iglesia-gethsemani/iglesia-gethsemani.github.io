@@ -59,11 +59,14 @@ const sermonImageSrc = sermonImage
   : null;
 const sermonImageWebpSrc = sermonImageWebpSrcset(sermonImage, base);
 const sermonImageWebp = sermonImageWebpSrc ? { srcset: sermonImageWebpSrc } : null;
+const isSunday =
+  new Intl.DateTimeFormat('en-US', { timeZone: 'America/Mexico_City', weekday: 'short' }).format(date) ===
+  'Sun';
 ---
 
 <article class="service-order" data-service-order>
   <header class="service-order-header">
-    <p class="overline blue">Culto dominical</p>
+    <p class="overline blue">{isSunday ? 'Culto dominical' : 'Culto especial'}</p>
     <Heading>{title}</Heading>
     <div class="service-order-meta">
       <span><Icon name="clock" /> {dateFormatter.format(date)} · {time} h</span>

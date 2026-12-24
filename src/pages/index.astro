@@ -13,9 +13,28 @@ const featuredThumbnail = getYouTubeThumbnail(featuredVideoUrl);
 const latestReflection = (await getCollection('reflections'))
   .filter((reflection) => reflection.data.published)
   .sort((a, b) => b.data.date.getTime() - a.data.date.getTime())[0];
-const featuredService = (await getCollection('serviceOrders'))
-  .filter((order) => order.data.published && order.data.time === '12:00')
-  .sort((a, b) => b.data.date.getTime() - a.data.date.getTime())[0];
+const dayKey = (date: Date) =>
+  new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'America/Mexico_City',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  }).format(date);
+const worshipOrders = (await getCollection('serviceOrders'))
+  .filter((order) => order.data.published && !/escuela/i.test(order.data.title))
+  .sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
+const latestWorshipDay = worshipOrders[0] ? dayKey(worshipOrders[0].data.date) : null;
+const worshipOnLatestDay = latestWorshipDay
+  ? worshipOrders.filter((order) => dayKey(order.data.date) === latestWorshipDay)
+  : [];
+const featuredService =
+  worshipOnLatestDay.find((order) => order.data.time === '12:00') ??
+  [...worshipOnLatestDay].sort((a, b) => a.data.time.localeCompare(b.data.time))[0];
+const featuredIsSunday =
+  featuredService != null &&
+  new Intl.DateTimeFormat('en-US', { timeZone: 'America/Mexico_City', weekday: 'short' }).format(
+    featuredService.data.date,
+  ) === 'Sun';
 const featuredServiceDate = featuredService
   ? new Intl.DateTimeFormat('es-MX', {
       timeZone: 'America/Mexico_City',
@@ -116,7 +135,7 @@ const announcementItems = latestAnnouncements?.data.items.slice(0, 4) ?? [];
         )}
         <div class="sermon-invitation-copy">
           <div class="sermon-invitation-meta">
-            <p class="overline blue">Este domingo</p>
+            <p class="overline blue">{featuredIsSunday ? 'Este domingo' : featuredService.data.title}</p>
             <time datetime={featuredService.data.date.toISOString()}>
               {featuredServiceDate} · {featuredService.data.time} h
             </time>
@@ -263,7 +282,7 @@ const announcementItems = latestAnnouncements?.data.items.slice(0, 4) ?? [];
       </a>
       <a href={pathFor('/orden-del-culto/')}>
         <span class="icon-badge" aria-hidden="true"><Icon name="church" /></span>
-        <div><small>Este domingo</small><strong>Orden del culto</strong></div>
+        <div><small>{featuredIsSunday ? 'Este domingo' : 'Culto especial'}</small><strong>Orden del culto</strong></div>
         <b aria-hidden="true">→</b>
       </a>
       <a href={pathFor('/recursos/')}>
