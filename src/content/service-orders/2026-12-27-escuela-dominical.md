@@ -1,6 +1,6 @@
 ---
 title: 'Escuela Dominical Superior “Antioquía”'
-date: 2026-01-01T10:30:00-06:00
+date: 2026-12-27T10:30:00-06:00
 time: '10:30'
 location: Templo Gethsemaní
 theme: 'Guerra de palabras'

@@ -262,6 +262,8 @@ class ReflexionTest(unittest.TestCase):
         from semana.parse_reflexion import leer_reflexion
 
         ruta = Path(__file__).resolve().parents[1] / "public/docs/boletin/boletin-2026-12-20.pdf"
+        if not ruta.exists():
+            self.skipTest("No está el PDF del 20 de diciembre")
         reflexion = leer_reflexion(str(ruta))
         self.assertIsNotNone(reflexion)
         self.assertEqual(reflexion.title, "No temas: ha nacido el Salvador")
@@ -297,6 +299,23 @@ class ReflexionTest(unittest.TestCase):
         self.assertIn("date: 2026-12-20T12:00:00-06:00", texto)
         self.assertIn("**Para pensar y practicar:**", texto)
         self.assertIn("**Oración:**", texto)
+
+
+class FechaDelBoletinTest(unittest.TestCase):
+    def test_toma_la_fecha_de_la_portada_y_no_la_de_un_aviso(self):
+        ruta = Path.home() / "Desktop" / "2026-12-27.pdf"
+        if not ruta.exists():
+            self.skipTest("No está el PDF del 27 de diciembre")
+        boletin = leer_boletin(str(ruta))
+        self.assertEqual(boletin.fecha, date(2026, 12, 27))
+        cuando = [aviso.when for aviso in boletin.avisos]
+        self.assertIn("31 de diciembre", cuando)
+        self.assertIn("1 de enero", cuando)
+        self.assertIn("3 de enero", cuando)
+        self.assertIsNotNone(boletin.reflexion)
+        self.assertIn("Gálatas 4:4-7", boletin.reflexion.passage or "")
+        self.assertGreaterEqual(len(boletin.reflexion.paragraphs), 4)
+        self.assertIn("Amén", boletin.reflexion.prayer or "")
 
 
 class CumpleanosTest(unittest.TestCase):

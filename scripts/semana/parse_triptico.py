@@ -77,15 +77,17 @@ def _lineas(pagina) -> list[list[str]]:
 
 def _fecha(paginas: list[list[list[str]]]) -> date:
     texto = "\n".join(linea for columnas in paginas for columna in columnas for linea in columna)
-    encontrado = re.search(
-        r"(\d{1,2}) de (enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre)",
+    meses = "enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre"
+    # La portada dice «BOLETÍN SEMANAL / 27 de diciembre / 2026». Los avisos
+    # pueden nombrar antes otra fecha, como «1 de enero».
+    portada = re.search(
+        rf"bolet[ií]n\s+semanal\s+(\d{{1,2}})\s+de\s+({meses})\s+(20\d{{2}})",
         texto,
         re.IGNORECASE,
     )
-    anio = re.search(r"\b(20\d{2})\b", texto)
-    if not encontrado or not anio:
-        raise ValueError("No encontré la fecha del boletín (por ejemplo, «29 de noviembre 2026»).")
-    return date(int(anio.group(1)), MESES[encontrado.group(2).casefold()], int(encontrado.group(1)))
+    if not portada:
+        raise ValueError("No encontré la fecha del boletín (por ejemplo, «27 de diciembre 2026»).")
+    return date(int(portada.group(3)), MESES[portada.group(2).casefold()], int(portada.group(1)))
 
 
 def _contiene(columna: list[str], encabezado: str) -> bool:
@@ -471,6 +473,20 @@ def _aviso(texto: str, fecha: date, mes: int) -> Aviso:
         if "vespertino" in cuerpo.casefold():
             return Aviso("Sin culto vespertino", cuando, "No se celebrará el Culto Vespertino de Adoración de las 18:00.")
         return Aviso(titulo, cuando, f"No se celebrará {cuerpo}.")
+    con_mes = re.match(
+        rf"(?:{'|'.join(DIAS)})\s+(\d{{1,2}})\s+de\s+({'|'.join(MESES)})"
+        rf"(?:\s+a las\s+(\d{{1,2}}:\d{{2}})\s*horas?)?"
+        rf"\s*(?:[–\-—]\s*)?(.+)$",
+        texto,
+        re.IGNORECASE,
+    )
+    if con_mes:
+        dia = int(con_mes.group(1))
+        mes_nombre = sin_acentos(con_mes.group(2)).casefold()
+        hora = con_mes.group(3)
+        evento = con_mes.group(4).strip(" –-—")
+        titulo, detalle = _titulo_evento(evento, hora)
+        return Aviso(titulo, f"{dia} de {MES_POR_NUMERO[MESES[mes_nombre]]}", detalle)
     calendario = re.match(
         rf"({'|'.join(DIAS)})\s+(\d{{1,2}})\s*(?:a las\s+(\d{{1,2}}:\d{{2}})\s*horas?)?\s*[–\-—]\s*(.+)$",
         texto,
