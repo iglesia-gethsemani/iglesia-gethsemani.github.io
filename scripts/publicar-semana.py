@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import sys
 import webbrowser
 from email import message_from_bytes
@@ -23,16 +24,32 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(RAIZ / "scripts"))
 
-from semana.github import publicar_en_github
+from semana.github import actualizar_para_publicar, publicar_en_github
 from semana.publicar import publicar, resumen  # noqa: E402
 
 CONFIG = RAIZ / "scripts" / "semana" / "config.local.json"
 PUERTO = 8765
 
 
+def _usar_lector_actual() -> None:
+    """Baja main y reinicia para no publicar con un lector viejo."""
+    if os.environ.get("PUBLICAR_SEMANA_ACTUALIZADO") == "1":
+        return
+    try:
+        cambio = actualizar_para_publicar(RAIZ)
+    except RuntimeError as error:
+        print(error)
+        raise SystemExit(1) from error
+    os.environ["PUBLICAR_SEMANA_ACTUALIZADO"] = "1"
+    if cambio:
+        os.execv(sys.executable, [sys.executable, str(Path(__file__).resolve()), *sys.argv[1:]])
+
+
 def main() -> None:
     argumentos = _argumentos()
     if argumentos.triptico:
+        if not argumentos.sin_publicar:
+            _usar_lector_actual()
         resultado = publicar(
             RAIZ,
             Path(argumentos.triptico),
@@ -59,6 +76,7 @@ def _argumentos() -> argparse.Namespace:
 
 
 def _servir() -> None:
+    _usar_lector_actual()
     servidor = ThreadingHTTPServer(("127.0.0.1", PUERTO), Solicitud)
     url = f"http://127.0.0.1:{PUERTO}/"
     print(f"Listo. Abre {url} y pulsa Publicar.")

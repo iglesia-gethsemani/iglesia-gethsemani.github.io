@@ -318,6 +318,66 @@ class FechaDelBoletinTest(unittest.TestCase):
         self.assertIn("Amén", boletin.reflexion.prayer or "")
 
 
+class ActualizarParaPublicarTest(unittest.TestCase):
+    def _repo(self, carpeta: str) -> tuple[Path, Path]:
+        base = Path(carpeta)
+        raiz = base / "sitio"
+        remoto = base / "remoto.git"
+        raiz.mkdir()
+        subprocess = __import__("subprocess")
+        entorno = {
+            **__import__("os").environ,
+            "GIT_AUTHOR_NAME": "Prueba",
+            "GIT_AUTHOR_EMAIL": "prueba@example.com",
+            "GIT_COMMITTER_NAME": "Prueba",
+            "GIT_COMMITTER_EMAIL": "prueba@example.com",
+        }
+        subprocess.run(["git", "init", "-b", "main"], cwd=raiz, check=True, capture_output=True)
+        (raiz / "lector.txt").write_text("viejo\n", encoding="utf-8")
+        subprocess.run(["git", "add", "lector.txt"], cwd=raiz, check=True)
+        subprocess.run(["git", "commit", "-m", "inicio"], cwd=raiz, check=True, capture_output=True, env=entorno)
+        subprocess.run(["git", "clone", "--bare", str(raiz), str(remoto)], check=True, capture_output=True)
+        subprocess.run(["git", "remote", "add", "origin", str(remoto)], cwd=raiz, check=True)
+        subprocess.run(["git", "fetch", "origin", "main"], cwd=raiz, check=True, capture_output=True)
+        return raiz, remoto
+
+    def _publicar_lector_nuevo(self, remoto: Path, carpeta: str) -> None:
+        subprocess = __import__("subprocess")
+        clon = Path(carpeta) / "otro"
+        entorno = {
+            **__import__("os").environ,
+            "GIT_AUTHOR_NAME": "Prueba",
+            "GIT_AUTHOR_EMAIL": "prueba@example.com",
+            "GIT_COMMITTER_NAME": "Prueba",
+            "GIT_COMMITTER_EMAIL": "prueba@example.com",
+        }
+        subprocess.run(["git", "clone", str(remoto), str(clon)], check=True, capture_output=True)
+        (clon / "lector.txt").write_text("nuevo\n", encoding="utf-8")
+        subprocess.run(["git", "add", "lector.txt"], cwd=clon, check=True)
+        subprocess.run(["git", "commit", "-m", "lector nuevo"], cwd=clon, check=True, capture_output=True, env=entorno)
+        subprocess.run(["git", "push", "origin", "main"], cwd=clon, check=True, capture_output=True)
+
+    def test_adelanta_main_si_github_tiene_el_lector_nuevo(self):
+        from semana.github import actualizar_para_publicar
+
+        with tempfile.TemporaryDirectory() as carpeta:
+            raiz, remoto = self._repo(carpeta)
+            self._publicar_lector_nuevo(remoto, carpeta)
+            self.assertTrue(actualizar_para_publicar(raiz))
+            self.assertEqual((raiz / "lector.txt").read_text(encoding="utf-8"), "nuevo\n")
+
+    def test_no_pisa_cambios_locales_si_hay_que_actualizar(self):
+        from semana.github import actualizar_para_publicar
+
+        with tempfile.TemporaryDirectory() as carpeta:
+            raiz, remoto = self._repo(carpeta)
+            self._publicar_lector_nuevo(remoto, carpeta)
+            (raiz / "lector.txt").write_text("cambio local\n", encoding="utf-8")
+            with self.assertRaises(RuntimeError):
+                actualizar_para_publicar(raiz)
+            self.assertEqual((raiz / "lector.txt").read_text(encoding="utf-8"), "cambio local\n")
+
+
 class CumpleanosTest(unittest.TestCase):
     def test_pdf_del_correo(self):
         with tempfile.TemporaryDirectory() as carpeta:
