@@ -1,6 +1,6 @@
 ---
 title: 'Culto vespertino de adoración y estudio bíblico'
-date: 2026-01-01T18:00:00-06:00
+date: 2026-12-27T18:00:00-06:00
 time: '18:00'
 location: Templo Gethsemaní
 sermonTitle: 'El Rey cuyo reino no tendrá fin'

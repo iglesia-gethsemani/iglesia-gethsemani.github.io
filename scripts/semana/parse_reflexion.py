@@ -22,8 +22,16 @@ def leer_reflexion(ruta: str) -> Reflexion | None:
         if inicio is None:
             return None
         paginas = [portada[inicio + 1 :]]
-        if documento.page_count > 1:
-            paginas.append(_lineas(documento[1], derecha=False))
+        siguiente = next(
+            (
+                pagina
+                for pagina in documento[1:]
+                if len(pagina.get_text().strip()) > 40
+            ),
+            None,
+        )
+        if siguiente is not None:
+            paginas.append(_lineas(siguiente, derecha=False))
     finally:
         documento.close()
     return reflexion_desde_lineas(paginas)
@@ -185,7 +193,17 @@ def _cita_y_referencia(texto: str) -> tuple[str | None, str | None]:
     referencia = None
     citada = re.search(r"\(([^)]+)\)", texto)
     if citada:
-        referencia = re.sub(r",\s*NBLA\.?$", "", citada.group(1).strip(), flags=re.IGNORECASE).strip(" .")
+        referencia = citada.group(1).strip()
+    else:
+        suelta = re.search(
+            r"((?:[1-3]\s*)?[A-ZÁÉÍÓÚÑ][A-Za-záéíóúñü]+\s+\d+:\d+(?:\s*[–-]\s*\d+)?)",
+            texto,
+        )
+        if suelta:
+            referencia = suelta.group(1)
+    if referencia:
+        referencia = re.sub(r"(?:,|\s*·\s*)\s*NBLA\.?$", "", referencia, flags=re.IGNORECASE)
+        referencia = referencia.replace("–", "-").replace("—", "-").strip(" .")
     return cita, referencia
 
 

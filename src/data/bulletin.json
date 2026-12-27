@@ -1,15 +1,15 @@
 {
-  "date": "2026-01-01",
-  "label": "1 de enero de 2026",
-  "pdf": "/docs/boletin/boletin-2026-01-01.pdf",
+  "date": "2026-12-27",
+  "label": "27 de diciembre de 2026",
+  "pdf": "/docs/boletin/boletin-2026-12-27.pdf",
   "panelWidth": 807,
   "panelHeight": 1870,
   "panels": {
-    "outsideLeft": "/images/bulletin/2026-01-01-outside-left.webp",
-    "outsideCenter": "/images/bulletin/2026-01-01-outside-center.webp",
-    "outsideRight": "/images/bulletin/2026-01-01-outside-right.webp",
-    "insideLeft": "/images/bulletin/2026-01-01-inside-left.webp",
-    "insideCenter": "/images/bulletin/2026-01-01-inside-center.webp",
-    "insideRight": "/images/bulletin/2026-01-01-inside-right.webp"
+    "outsideLeft": "/images/bulletin/2026-12-27-outside-left.webp",
+    "outsideCenter": "/images/bulletin/2026-12-27-outside-center.webp",
+    "outsideRight": "/images/bulletin/2026-12-27-outside-right.webp",
+    "insideLeft": "/images/bulletin/2026-12-27-inside-left.webp",
+    "insideCenter": "/images/bulletin/2026-12-27-inside-center.webp",
+    "insideRight": "/images/bulletin/2026-12-27-inside-right.webp"
   }
 }
