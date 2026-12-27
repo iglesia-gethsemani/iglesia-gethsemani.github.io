@@ -1,34 +1,25 @@
 {
-  "slug": "2026-12-24-culto-navidad",
-  "director": "H. Consistorio",
+  "slug": "2026-01-01-culto-12",
+  "director": "A.G. Israel Galicia Reyes",
   "preacher": "Pbro. Antonio Rodríguez Álvarez",
-  "sermonTitle": "La buena noticia que produce gozo y paz",
-  "sermonPassage": "Lucas 2:8-20",
+  "sermonTitle": "Razones para alabar a Dios",
+  "sermonPassage": "Lucas 1:67-79",
   "waitingTitle": "El culto comenzará en breve",
   "services": {
-    "2026-12-20-culto-12": {
-      "slug": "2026-12-20-culto-12",
-      "director": "A.G. Hazael Cordova Ruiz",
+    "2026-01-01-culto-12": {
+      "slug": "2026-01-01-culto-12",
+      "director": "A.G. Israel Galicia Reyes",
       "preacher": "Pbro. Antonio Rodríguez Álvarez",
-      "sermonTitle": "El Rey buscado y adorado",
-      "sermonPassage": "Mateo 2:1-12",
-      "waitingTitle": "El culto comenzará en breve",
-      "announcementsText": "Este domingo – Participación especial del Departamento Infantil — 20 de diciembre\nCulto especial de Navidad — 24 de diciembre — Participación del Coro Sión.\nCulto especial de Fin de Año — 31 de diciembre — A las 17:00."
-    },
-    "2026-12-20-culto-vespertino": {
-      "slug": "2026-12-20-culto-vespertino",
-      "director": "A.G. Hazael Cordova Ruiz",
-      "preacher": "Pbro. Antonio Rodríguez Álvarez",
-      "sermonTitle": "Cristo, la alegría de la navidad",
-      "sermonPassage": "1 Juan 1:1-4",
+      "sermonTitle": "Razones para alabar a Dios",
+      "sermonPassage": "Lucas 1:67-79",
       "waitingTitle": "El culto comenzará en breve"
     },
-    "2026-12-24-culto-navidad": {
-      "slug": "2026-12-24-culto-navidad",
-      "director": "H. Consistorio",
+    "2026-01-01-culto-vespertino": {
+      "slug": "2026-01-01-culto-vespertino",
+      "director": "A.G. Israel Galicia Reyes",
       "preacher": "Pbro. Antonio Rodríguez Álvarez",
-      "sermonTitle": "La buena noticia que produce gozo y paz",
-      "sermonPassage": "Lucas 2:8-20",
+      "sermonTitle": "El Rey cuyo reino no tendrá fin",
+      "sermonPassage": "Salmo 72",
       "waitingTitle": "El culto comenzará en breve"
     }
   }

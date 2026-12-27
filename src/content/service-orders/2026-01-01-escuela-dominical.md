@@ -1,0 +1,37 @@
+---
+title: 'Escuela Dominical Superior “Antioquía”'
+date: 2026-01-01T10:30:00-06:00
+time: '10:30'
+location: Templo Gethsemaní
+theme: 'Guerra de palabras'
+sermonTitle: 'Clase 19 “Pasos para el cambio (Parte I)”'
+sermonPassage: 'Colosenses 1:3-14'
+preacher: 'Hna. Gladis Hernández Solís'
+published: true
+elements:
+  - label: 'Adoración'
+    title: 'Llamamiento a la adoración'
+    detail: 'Salmo 97'
+  - label: 'Oración'
+    title: 'Oración de ofrecimiento'
+  - label: 'Adoración'
+    title: 'Himno No. 541 “¿Qué te daré, Maestro?”'
+  - label: 'Palabra'
+    title: 'Lectura devocional'
+    detail: 'Efesios 4:29-32'
+  - label: 'Adoración'
+    title: 'Himno a elegir'
+  - label: 'Estudio'
+    title: 'Texto de estudio'
+    detail: 'Colosenses 1:3-14'
+  - label: 'Estudio'
+    title: 'Estudio'
+    detail: 'Clase 19 “Pasos para el cambio (Parte I)” · Hna. Gladis Hernández Solís'
+  - label: 'Comunidad'
+    title: 'Avisos'
+  - label: 'Envío'
+    title: 'Bendición'
+    detail: '2 Pedro 3:18'
+  - label: 'Dirección'
+    title: 'Edith Álvarez Ambriz'
+---
